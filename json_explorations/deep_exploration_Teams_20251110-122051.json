@@ -1,0 +1,1570 @@
+{
+  "identifier": "Teams",
+  "timestamp": "20251110-122051",
+  "exploration_type": "deep_recursive",
+  "configuration": {
+    "max_depth": 40,
+    "max_interactions": 5000,
+    "delay": 0.2,
+    "timeout": 120
+  },
+  "statistics": {
+    "total_interactions": 12,
+    "elements_visited": 52,
+    "exploration_duration": 35.92,
+    "elements_per_second": 1.45,
+    "interactions_per_minute": 20.05
+  },
+  "exploration_log": [
+    "[12:20:31] Exploring Button 'Back' at depth 16",
+    "[12:20:31] Interacting with Button: 'Back'",
+    "[12:20:32] ✓ Clicked Button: 'Back'",
+    "[12:20:33] Exploring Group '' at depth 16",
+    "[12:20:33] Exploring Group '' at depth 17",
+    "[12:20:33] Exploring ComboBox 'Search (Ctrl+E)' at depth 18",
+    "[12:20:33] Interacting with ComboBox: 'Search (Ctrl+E)'",
+    "[12:20:34] Exploring Button 'Settings and more' at depth 16",
+    "[12:20:34] 🎯 Found major navigation: 'Settings and more' (Section: settings)",
+    "[12:20:34] Interacting with Button: 'Settings and more'",
+    "[12:20:35] ✓ Clicked Button: 'Settings and more'",
+    "[12:20:35] Exploring Button 'Your profile, status Available ' at depth 16",
+    "[12:20:35] 🎯 Found major navigation: 'Your profile, status Available ' (Section: profile)",
+    "[12:20:35] Interacting with Button: 'Your profile, status Available '",
+    "[12:20:36] ✓ Clicked Button: 'Your profile, status Available '",
+    "[12:20:38] Exploring Group '' at depth 16",
+    "[12:20:38] Exploring Group ' This is a card message. Hi Arshdeep 👋 Welcome to Workday for Microsoft Teams! To start using this app and see what I can help you do, connect to Workday. ✨ Log in once and you will be good to go Connect to Workday Workday 10 October 2025 09:30.' at depth 17",
+    "[12:20:38] Exploring Button 'More message options' at depth 18",
+    "[12:20:38] Interacting with Button: 'More message options'",
+    "[12:20:38] ✓ Clicked Button: 'More message options'",
+    "[12:20:39] ✓ Interaction revealed 1 new elements",
+    "[12:20:39] Exploring Group '' at depth 18",
+    "[12:20:39] Exploring List '' at depth 19",
+    "[12:20:39] Exploring ListItem 'Hi Arshdeep 👋 Welcome to Workday for Microsoft Teams!To start using this app and see what I can help you do, connect to Workday.✨ Log in once and you will be good to goConnect to Workday' at depth 20",
+    "[12:20:39] Interacting with ListItem: 'Hi Arshdeep 👋 Welcome to Workday for Microsoft Teams!To start using this app and see what I can help you do, connect to Workday.✨ Log in once and you will be good to goConnect to Workday'",
+    "[12:20:39] ✓ Clicked ListItem: 'Hi Arshdeep 👋 Welcome to Workday for Microsoft Teams!To start using this app and see what I can help you do, connect to Workday.✨ Log in once and you will be good to goConnect to Workday'",
+    "[12:20:40] Exploring Group ' This is a card message. ' at depth 21",
+    "[12:20:40] Exploring Group '' at depth 22",
+    "[12:20:40] Exploring Text 'Hi Arshdeep 👋 Welcome to Workday for Microsoft Teams!' at depth 23",
+    "[12:20:40] Interacting with Text: 'Hi Arshdeep 👋 Welcome to Workday for Microsoft Teams!'",
+    "[12:20:40] ✓ Focused Text: 'Hi Arshdeep 👋 Welcome to Workday for Microsoft Teams!'",
+    "[12:20:41] Exploring Text 'To start using this app and see what I can help you do, connect to Workday.' at depth 23",
+    "[12:20:41] Interacting with Text: 'To start using this app and see what I can help you do, connect to Workday.'",
+    "[12:20:41] ✓ Focused Text: 'To start using this app and see what I can help you do, connect to Workday.'",
+    "[12:20:42] Exploring Text '✨ Log in once and you will be good to go' at depth 23",
+    "[12:20:42] Interacting with Text: '✨ Log in once and you will be good to go'",
+    "[12:20:42] ✓ Focused Text: '✨ Log in once and you will be good to go'",
+    "[12:20:43] Exploring Button 'Connect to Workday' at depth 23",
+    "[12:20:43] Interacting with Button: 'Connect to Workday'",
+    "[12:20:43] ✓ Clicked Button: 'Connect to Workday'",
+    "[12:20:47] Exploring Pane '' at depth 5",
+    "[12:20:47] 🚀 Beginning systematic exploration of 2 major navigation sections",
+    "[12:20:47] 🎯 Exploring major section: 'Settings and more' (settings)",
+    "[12:20:48] ✅ Successfully navigated to 'Settings and more' section",
+    "[12:20:49] Exploring Window 'Chat | Workday | Microsoft Teams' at depth 0",
+    "[12:20:49] Completed exploration of 'Settings and more' section content",
+    "[12:20:49] 🎯 Exploring major section: 'Your profile, status Available ' (profile)",
+    "[12:20:50] ✅ Successfully navigated to 'Your profile, status Available ' section",
+    "[12:20:51] Completed exploration of 'Your profile, status Available ' section content",
+    "[12:20:51] ✅ Completed systematic navigation exploration. Visited 2 sections"
+  ],
+  "root": {
+    "control_type": "Window",
+    "name": "Activity | Rai, Dilip Kumar | Microsoft Teams",
+    "automation_id": "",
+    "class_name": "TeamsWebView",
+    "process_id": 20440,
+    "runtime_id": [
+      42,
+      329196
+    ],
+    "framework_id": "Win32",
+    "rectangle": {
+      "left": 413,
+      "top": 24,
+      "right": 1845,
+      "bottom": 1025
+    },
+    "is_enabled": true,
+    "is_visible": true,
+    "handle": 329196,
+    "interactions_performed": [],
+    "children_revealed": 0,
+    "depth": 0,
+    "exploration_signature": "Window|Activity | Rai, Dilip Kumar | Microsoft Teams||TeamsWebView|(42, 329196)",
+    "children": [
+      {
+        "control_type": "Pane",
+        "name": "",
+        "automation_id": "",
+        "class_name": "TeamsOverlay",
+        "process_id": 20440,
+        "runtime_id": [
+          42,
+          198004
+        ],
+        "framework_id": "Win32",
+        "rectangle": {
+          "left": 422,
+          "top": 24,
+          "right": 1836,
+          "bottom": 89
+        },
+        "is_enabled": true,
+        "is_visible": true,
+        "handle": 198004,
+        "interactions_performed": [],
+        "children_revealed": 0,
+        "depth": 1,
+        "exploration_signature": "Pane|||TeamsOverlay|(42, 198004)",
+        "children": []
+      },
+      {
+        "control_type": "Pane",
+        "name": "",
+        "automation_id": "",
+        "class_name": "Chrome_WidgetWin_0",
+        "process_id": 20440,
+        "runtime_id": [
+          42,
+          263738
+        ],
+        "framework_id": "Win32",
+        "rectangle": {
+          "left": 422,
+          "top": 24,
+          "right": 1836,
+          "bottom": 1016
+        },
+        "is_enabled": true,
+        "is_visible": true,
+        "handle": 263738,
+        "interactions_performed": [],
+        "children_revealed": 0,
+        "depth": 1,
+        "exploration_signature": "Pane|||Chrome_WidgetWin_0|(42, 263738)",
+        "children": [
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "Chrome_WidgetWin_0",
+            "process_id": 20440,
+            "runtime_id": [
+              42,
+              263866
+            ],
+            "framework_id": "Win32",
+            "rectangle": {
+              "left": 422,
+              "top": 84,
+              "right": 1837,
+              "bottom": 89
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 263866,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Pane|||Chrome_WidgetWin_0|(42, 263866)",
+            "children": []
+          },
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "Chrome_WidgetWin_0",
+            "process_id": 20440,
+            "runtime_id": [
+              42,
+              132792
+            ],
+            "framework_id": "Win32",
+            "rectangle": {
+              "left": 1651,
+              "top": 79,
+              "right": 1837,
+              "bottom": 84
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 132792,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Pane|||Chrome_WidgetWin_0|(42, 132792)",
+            "children": []
+          },
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "Chrome_WidgetWin_0",
+            "process_id": 20440,
+            "runtime_id": [
+              42,
+              263636
+            ],
+            "framework_id": "Win32",
+            "rectangle": {
+              "left": 422,
+              "top": 79,
+              "right": 1583,
+              "bottom": 84
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 263636,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Pane|||Chrome_WidgetWin_0|(42, 263636)",
+            "children": []
+          },
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "Chrome_WidgetWin_0",
+            "process_id": 20440,
+            "runtime_id": [
+              42,
+              132788
+            ],
+            "framework_id": "Win32",
+            "rectangle": {
+              "left": 1651,
+              "top": 78,
+              "right": 1837,
+              "bottom": 79
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 132788,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Pane|||Chrome_WidgetWin_0|(42, 132788)",
+            "children": []
+          },
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "Chrome_WidgetWin_0",
+            "process_id": 20440,
+            "runtime_id": [
+              42,
+              132786
+            ],
+            "framework_id": "Win32",
+            "rectangle": {
+              "left": 1448,
+              "top": 78,
+              "right": 1583,
+              "bottom": 79
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 132786,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Pane|||Chrome_WidgetWin_0|(42, 132786)",
+            "children": []
+          },
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "Chrome_WidgetWin_0",
+            "process_id": 20440,
+            "runtime_id": [
+              42,
+              132784
+            ],
+            "framework_id": "Win32",
+            "rectangle": {
+              "left": 422,
+              "top": 78,
+              "right": 807,
+              "bottom": 79
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 132784,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Pane|||Chrome_WidgetWin_0|(42, 132784)",
+            "children": []
+          },
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "Chrome_WidgetWin_0",
+            "process_id": 20440,
+            "runtime_id": [
+              42,
+              67230
+            ],
+            "framework_id": "Win32",
+            "rectangle": {
+              "left": 1651,
+              "top": 35,
+              "right": 1837,
+              "bottom": 78
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 67230,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Pane|||Chrome_WidgetWin_0|(42, 67230)",
+            "children": []
+          },
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "Chrome_WidgetWin_0",
+            "process_id": 20440,
+            "runtime_id": [
+              42,
+              67228
+            ],
+            "framework_id": "Win32",
+            "rectangle": {
+              "left": 1582,
+              "top": 35,
+              "right": 1583,
+              "bottom": 78
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 67228,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Pane|||Chrome_WidgetWin_0|(42, 67228)",
+            "children": []
+          },
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "Chrome_WidgetWin_0",
+            "process_id": 20440,
+            "runtime_id": [
+              42,
+              67226
+            ],
+            "framework_id": "Win32",
+            "rectangle": {
+              "left": 1448,
+              "top": 35,
+              "right": 1540,
+              "bottom": 78
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 67226,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Pane|||Chrome_WidgetWin_0|(42, 67226)",
+            "children": []
+          },
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "Chrome_WidgetWin_0",
+            "process_id": 20440,
+            "runtime_id": [
+              42,
+              67224
+            ],
+            "framework_id": "Win32",
+            "rectangle": {
+              "left": 752,
+              "top": 35,
+              "right": 807,
+              "bottom": 78
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 67224,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Pane|||Chrome_WidgetWin_0|(42, 67224)",
+            "children": []
+          },
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "Chrome_WidgetWin_0",
+            "process_id": 20440,
+            "runtime_id": [
+              42,
+              67222
+            ],
+            "framework_id": "Win32",
+            "rectangle": {
+              "left": 422,
+              "top": 35,
+              "right": 710,
+              "bottom": 78
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 67222,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Pane|||Chrome_WidgetWin_0|(42, 67222)",
+            "children": []
+          },
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "Chrome_WidgetWin_0",
+            "process_id": 20440,
+            "runtime_id": [
+              42,
+              132756
+            ],
+            "framework_id": "Win32",
+            "rectangle": {
+              "left": 1651,
+              "top": 29,
+              "right": 1837,
+              "bottom": 35
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 132756,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Pane|||Chrome_WidgetWin_0|(42, 132756)",
+            "children": []
+          },
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "Chrome_WidgetWin_0",
+            "process_id": 20440,
+            "runtime_id": [
+              42,
+              525390
+            ],
+            "framework_id": "Win32",
+            "rectangle": {
+              "left": 422,
+              "top": 29,
+              "right": 1583,
+              "bottom": 35
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 525390,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Pane|||Chrome_WidgetWin_0|(42, 525390)",
+            "children": []
+          },
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "Chrome_WidgetWin_0",
+            "process_id": 20440,
+            "runtime_id": [
+              42,
+              262274
+            ],
+            "framework_id": "Win32",
+            "rectangle": {
+              "left": 422,
+              "top": 24,
+              "right": 1837,
+              "bottom": 29
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 262274,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Pane|||Chrome_WidgetWin_0|(42, 262274)",
+            "children": []
+          },
+          {
+            "control_type": "Pane",
+            "name": "Activity | Rai, Dilip Kumar | Microsoft Teams",
+            "automation_id": "",
+            "class_name": "Chrome_WidgetWin_1",
+            "process_id": 20216,
+            "runtime_id": [
+              42,
+              329162
+            ],
+            "framework_id": "Win32",
+            "rectangle": {
+              "left": 422,
+              "top": 24,
+              "right": 1836,
+              "bottom": 1016
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 329162,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Pane|Activity | Rai, Dilip Kumar | Microsoft Teams||Chrome_WidgetWin_1|(42, 329162)",
+            "children": [
+              {
+                "control_type": "Pane",
+                "name": "",
+                "automation_id": "",
+                "class_name": "Intermediate D3D Window",
+                "process_id": 20568,
+                "runtime_id": [
+                  42,
+                  67214
+                ],
+                "framework_id": "Win32",
+                "rectangle": {
+                  "left": 422,
+                  "top": 24,
+                  "right": 1836,
+                  "bottom": 1016
+                },
+                "is_enabled": false,
+                "is_visible": true,
+                "handle": 67214,
+                "interactions_performed": [],
+                "children_revealed": 0,
+                "depth": 3,
+                "exploration_signature": "Pane|||Intermediate D3D Window|(42, 67214)",
+                "children": []
+              },
+              {
+                "control_type": "Pane",
+                "name": "Activity | Rai, Dilip Kumar | Microsoft Teams - Web content - Profile 2",
+                "automation_id": "",
+                "class_name": "BrowserRootView",
+                "process_id": 20216,
+                "runtime_id": [
+                  42,
+                  329162,
+                  4,
+                  0,
+                  0,
+                  529
+                ],
+                "framework_id": "Chrome",
+                "rectangle": {
+                  "left": 421,
+                  "top": 23,
+                  "right": 1836,
+                  "bottom": 1016
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "interactions_performed": [],
+                "children_revealed": 0,
+                "depth": 3,
+                "exploration_signature": "Pane|Activity | Rai, Dilip Kumar | Microsoft Teams - Web content - Profile 2||BrowserRootView|(42, 329162, 4, 0, 0, 529)",
+                "children": [
+                  {
+                    "control_type": "Pane",
+                    "name": "",
+                    "automation_id": "",
+                    "class_name": "NonClientView",
+                    "process_id": 20216,
+                    "runtime_id": [
+                      42,
+                      329162,
+                      4,
+                      0,
+                      0,
+                      531
+                    ],
+                    "framework_id": "Chrome",
+                    "rectangle": {
+                      "left": 421,
+                      "top": 23,
+                      "right": 1836,
+                      "bottom": 1016
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "interactions_performed": [],
+                    "children_revealed": 0,
+                    "depth": 4,
+                    "exploration_signature": "Pane|||NonClientView|(42, 329162, 4, 0, 0, 531)",
+                    "children": [
+                      {
+                        "control_type": "Pane",
+                        "name": "",
+                        "automation_id": "",
+                        "class_name": "EmbeddedBrowserFrameView",
+                        "process_id": 20216,
+                        "runtime_id": [
+                          42,
+                          329162,
+                          4,
+                          0,
+                          0,
+                          963
+                        ],
+                        "framework_id": "Chrome",
+                        "rectangle": {
+                          "left": 421,
+                          "top": 23,
+                          "right": 1836,
+                          "bottom": 1016
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "Pane|||EmbeddedBrowserFrameView|(42, 329162, 4, 0, 0, 963)",
+                        "children": [
+                          {
+                            "control_type": "Pane",
+                            "name": "",
+                            "automation_id": "",
+                            "class_name": "BrowserView",
+                            "process_id": 20216,
+                            "runtime_id": [
+                              42,
+                              329162,
+                              4,
+                              0,
+                              0,
+                              451
+                            ],
+                            "framework_id": "Chrome",
+                            "rectangle": {
+                              "left": 421,
+                              "top": 23,
+                              "right": 1836,
+                              "bottom": 1016
+                            },
+                            "is_enabled": true,
+                            "is_visible": true,
+                            "handle": null,
+                            "interactions_performed": [],
+                            "children_revealed": 0,
+                            "depth": 6,
+                            "exploration_signature": "Pane|||BrowserView|(42, 329162, 4, 0, 0, 451)",
+                            "children": [
+                              {
+                                "control_type": "Pane",
+                                "name": "",
+                                "automation_id": "",
+                                "class_name": "View",
+                                "process_id": 20216,
+                                "runtime_id": [
+                                  42,
+                                  329162,
+                                  4,
+                                  0,
+                                  0,
+                                  511
+                                ],
+                                "framework_id": "Chrome",
+                                "rectangle": {
+                                  "left": 421,
+                                  "top": 23,
+                                  "right": 1836,
+                                  "bottom": 1016
+                                },
+                                "is_enabled": true,
+                                "is_visible": true,
+                                "handle": null,
+                                "interactions_performed": [],
+                                "children_revealed": 0,
+                                "depth": 7,
+                                "exploration_signature": "Pane|||View|(42, 329162, 4, 0, 0, 511)",
+                                "children": [
+                                  {
+                                    "control_type": "Pane",
+                                    "name": "",
+                                    "automation_id": "",
+                                    "class_name": "SidebarContentsSplitView",
+                                    "process_id": 20216,
+                                    "runtime_id": [
+                                      42,
+                                      329162,
+                                      4,
+                                      0,
+                                      0,
+                                      521
+                                    ],
+                                    "framework_id": "Chrome",
+                                    "rectangle": {
+                                      "left": 421,
+                                      "top": 23,
+                                      "right": 1836,
+                                      "bottom": 1016
+                                    },
+                                    "is_enabled": true,
+                                    "is_visible": true,
+                                    "handle": null,
+                                    "interactions_performed": [],
+                                    "children_revealed": 0,
+                                    "depth": 8,
+                                    "exploration_signature": "Pane|||SidebarContentsSplitView|(42, 329162, 4, 0, 0, 521)",
+                                    "children": [
+                                      {
+                                        "control_type": "Pane",
+                                        "name": "",
+                                        "automation_id": "",
+                                        "class_name": "SidebarContentsSplitView",
+                                        "process_id": 20216,
+                                        "runtime_id": [
+                                          42,
+                                          329162,
+                                          4,
+                                          0,
+                                          0,
+                                          514
+                                        ],
+                                        "framework_id": "Chrome",
+                                        "rectangle": {
+                                          "left": 421,
+                                          "top": 23,
+                                          "right": 1836,
+                                          "bottom": 1016
+                                        },
+                                        "is_enabled": true,
+                                        "is_visible": true,
+                                        "handle": null,
+                                        "interactions_performed": [],
+                                        "children_revealed": 0,
+                                        "depth": 9,
+                                        "exploration_signature": "Pane|||SidebarContentsSplitView|(42, 329162, 4, 0, 0, 514)",
+                                        "children": [
+                                          {
+                                            "control_type": "Pane",
+                                            "name": "",
+                                            "automation_id": "",
+                                            "class_name": "View",
+                                            "process_id": 20216,
+                                            "runtime_id": [
+                                              42,
+                                              329162,
+                                              4,
+                                              0,
+                                              0,
+                                              504
+                                            ],
+                                            "framework_id": "Chrome",
+                                            "rectangle": {
+                                              "left": 421,
+                                              "top": 23,
+                                              "right": 1836,
+                                              "bottom": 1016
+                                            },
+                                            "is_enabled": true,
+                                            "is_visible": true,
+                                            "handle": null,
+                                            "interactions_performed": [],
+                                            "children_revealed": 0,
+                                            "depth": 10,
+                                            "exploration_signature": "Pane|||View|(42, 329162, 4, 0, 0, 504)",
+                                            "children": [
+                                              {
+                                                "control_type": "Pane",
+                                                "name": "",
+                                                "automation_id": "",
+                                                "class_name": "View",
+                                                "process_id": 20216,
+                                                "runtime_id": [
+                                                  42,
+                                                  329162,
+                                                  4,
+                                                  0,
+                                                  0,
+                                                  495
+                                                ],
+                                                "framework_id": "Chrome",
+                                                "rectangle": {
+                                                  "left": 421,
+                                                  "top": 23,
+                                                  "right": 1836,
+                                                  "bottom": 1016
+                                                },
+                                                "is_enabled": true,
+                                                "is_visible": true,
+                                                "handle": null,
+                                                "interactions_performed": [],
+                                                "children_revealed": 0,
+                                                "depth": 11,
+                                                "exploration_signature": "Pane|||View|(42, 329162, 4, 0, 0, 495)",
+                                                "children": [
+                                                  {
+                                                    "control_type": "Document",
+                                                    "name": "Activity | Rai, Dilip Kumar | Microsoft Teams",
+                                                    "automation_id": "RootWebArea",
+                                                    "class_name": "",
+                                                    "process_id": 20216,
+                                                    "runtime_id": [
+                                                      42,
+                                                      67218,
+                                                      4,
+                                                      6,
+                                                      9,
+                                                      2
+                                                    ],
+                                                    "framework_id": "Chrome",
+                                                    "rectangle": {
+                                                      "left": 421,
+                                                      "top": 23,
+                                                      "right": 1836,
+                                                      "bottom": 1016
+                                                    },
+                                                    "is_enabled": true,
+                                                    "is_visible": true,
+                                                    "handle": null,
+                                                    "interactions_performed": [],
+                                                    "children_revealed": 0,
+                                                    "depth": 12,
+                                                    "exploration_signature": "Document|Activity | Rai, Dilip Kumar | Microsoft Teams|RootWebArea||(42, 67218, 4, 6, 9, 2)",
+                                                    "children": [
+                                                      {
+                                                        "control_type": "Group",
+                                                        "name": "",
+                                                        "automation_id": "",
+                                                        "class_name": "ms-Fabric--isFocusHidden",
+                                                        "process_id": 20216,
+                                                        "runtime_id": [
+                                                          42,
+                                                          67218,
+                                                          4,
+                                                          6,
+                                                          9,
+                                                          139
+                                                        ],
+                                                        "framework_id": "Chrome",
+                                                        "rectangle": {
+                                                          "left": 421,
+                                                          "top": 23,
+                                                          "right": 1836,
+                                                          "bottom": 1016
+                                                        },
+                                                        "is_enabled": true,
+                                                        "is_visible": true,
+                                                        "handle": null,
+                                                        "interactions_performed": [],
+                                                        "children_revealed": 0,
+                                                        "depth": 13,
+                                                        "exploration_signature": "Group|||ms-Fabric--isFocusHidden|(42, 67218, 4, 6, 9, 139)",
+                                                        "children": [
+                                                          {
+                                                            "control_type": "Group",
+                                                            "name": "",
+                                                            "automation_id": "app",
+                                                            "class_name": "",
+                                                            "process_id": 20216,
+                                                            "runtime_id": [
+                                                              42,
+                                                              67218,
+                                                              4,
+                                                              6,
+                                                              9,
+                                                              146
+                                                            ],
+                                                            "framework_id": "Chrome",
+                                                            "rectangle": {
+                                                              "left": 421,
+                                                              "top": 23,
+                                                              "right": 1836,
+                                                              "bottom": 1016
+                                                            },
+                                                            "is_enabled": true,
+                                                            "is_visible": true,
+                                                            "handle": null,
+                                                            "interactions_performed": [],
+                                                            "children_revealed": 0,
+                                                            "depth": 14,
+                                                            "exploration_signature": "Group||app||(42, 67218, 4, 6, 9, 146)",
+                                                            "children": [
+                                                              {
+                                                                "control_type": "Group",
+                                                                "name": "",
+                                                                "automation_id": "",
+                                                                "class_name": "fui-AppLayout ___1yyq2ua f1ewtqcl f13qh94s f1l02sjl f1immsc2 f6dzj5z f10pi13n fly5x3f f1eay3tv f1uxznzt",
+                                                                "process_id": 20216,
+                                                                "runtime_id": [
+                                                                  42,
+                                                                  67218,
+                                                                  4,
+                                                                  6,
+                                                                  9,
+                                                                  149
+                                                                ],
+                                                                "framework_id": "Chrome",
+                                                                "rectangle": {
+                                                                  "left": 421,
+                                                                  "top": 23,
+                                                                  "right": 1836,
+                                                                  "bottom": 1016
+                                                                },
+                                                                "is_enabled": true,
+                                                                "is_visible": true,
+                                                                "handle": null,
+                                                                "interactions_performed": [],
+                                                                "children_revealed": 0,
+                                                                "depth": 15,
+                                                                "exploration_signature": "Group|||fui-AppLayout ___1yyq2ua f1ewtqcl f13qh94s f1l02sjl f1immsc2 f6dzj5z f10pi13n fly5x3f f1eay3tv f1uxznzt|(42, 67218, 4, 6, 9, 149)",
+                                                                "children": [
+                                                                  {
+                                                                    "control_type": "Button",
+                                                                    "name": "Back",
+                                                                    "automation_id": "menur63",
+                                                                    "class_name": "fui-Button r1alrhcs fui-MenuButton ___d9qk3w0 f3rmtva f1p3nwhy f11589ue f1q5o8ev f1pdflbu f11d4kpn f146ro5n f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fwiml72 f1h0usnq fs4ktlq f16h9ulv fx2bmrt f1fg1p5m f1dfjoow f1j98vj9 f1tme0vf f4xjyn1 f18onu3q f9ddjv3 f18ktai2 fwbmr0d f44c6la fbmy5og fkam630 f12awlo f1fig6q3 f1h878h",
+                                                                    "process_id": 20216,
+                                                                    "runtime_id": [
+                                                                      42,
+                                                                      67218,
+                                                                      4,
+                                                                      6,
+                                                                      9,
+                                                                      167
+                                                                    ],
+                                                                    "framework_id": "Chrome",
+                                                                    "rectangle": {
+                                                                      "left": 708,
+                                                                      "top": 33,
+                                                                      "right": 753,
+                                                                      "bottom": 78
+                                                                    },
+                                                                    "is_enabled": true,
+                                                                    "is_visible": true,
+                                                                    "handle": null,
+                                                                    "interactions_performed": [
+                                                                      "expanded/activated"
+                                                                    ],
+                                                                    "children_revealed": 0,
+                                                                    "depth": 16,
+                                                                    "exploration_signature": "Button|Back|menur63|fui-Button r1alrhcs fui-MenuButton ___d9qk3w0 f3rmtva f1p3nwhy f11589ue f1q5o8ev f1pdflbu f11d4kpn f146ro5n f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fwiml72 f1h0usnq fs4ktlq f16h9ulv fx2bmrt f1fg1p5m f1dfjoow f1j98vj9 f1tme0vf f4xjyn1 f18onu3q f9ddjv3 f18ktai2 fwbmr0d f44c6la fbmy5og fkam630 f12awlo f1fig6q3 f1h878h|(42, 67218, 4, 6, 9, 167)",
+                                                                    "children": []
+                                                                  },
+                                                                  {
+                                                                    "control_type": "Group",
+                                                                    "name": "",
+                                                                    "automation_id": "",
+                                                                    "class_name": "",
+                                                                    "process_id": 20216,
+                                                                    "runtime_id": [
+                                                                      42,
+                                                                      67218,
+                                                                      4,
+                                                                      6,
+                                                                      9,
+                                                                      190
+                                                                    ],
+                                                                    "framework_id": "Chrome",
+                                                                    "rectangle": {
+                                                                      "left": 804,
+                                                                      "top": 33,
+                                                                      "right": 1449,
+                                                                      "bottom": 78
+                                                                    },
+                                                                    "is_enabled": true,
+                                                                    "is_visible": true,
+                                                                    "handle": null,
+                                                                    "interactions_performed": [],
+                                                                    "children_revealed": 0,
+                                                                    "depth": 16,
+                                                                    "exploration_signature": "Group||||(42, 67218, 4, 6, 9, 190)",
+                                                                    "children": [
+                                                                      {
+                                                                        "control_type": "Group",
+                                                                        "name": "",
+                                                                        "automation_id": "",
+                                                                        "class_name": "___16jv2k8 ft85np5 f22iagw f122n59 fly5x3f faabnot",
+                                                                        "process_id": 20216,
+                                                                        "runtime_id": [
+                                                                          42,
+                                                                          67218,
+                                                                          4,
+                                                                          6,
+                                                                          9,
+                                                                          3
+                                                                        ],
+                                                                        "framework_id": "Chrome",
+                                                                        "rectangle": {
+                                                                          "left": 804,
+                                                                          "top": 33,
+                                                                          "right": 1449,
+                                                                          "bottom": 78
+                                                                        },
+                                                                        "is_enabled": true,
+                                                                        "is_visible": true,
+                                                                        "handle": null,
+                                                                        "interactions_performed": [],
+                                                                        "children_revealed": 0,
+                                                                        "depth": 17,
+                                                                        "exploration_signature": "Group|||___16jv2k8 ft85np5 f22iagw f122n59 fly5x3f faabnot|(42, 67218, 4, 6, 9, 3)",
+                                                                        "children": [
+                                                                          {
+                                                                            "control_type": "ComboBox",
+                                                                            "name": "Search (Ctrl+E)",
+                                                                            "automation_id": "ms-searchux-input",
+                                                                            "class_name": "___19aapo2 fj25m7a f5ogflp f1hqa2wf f1f09k3d finvdd3 fzkkow9 fcdblym fg706s2 fjik90z f1p3nwhy f11589ue f1q5o8ev f1pdflbu f3rmtva f1ym3bx4 f1mo0ibp fjoy568 f22iagw fly5x3f f1l02sjl f177v4lu fcoa6sg fwyc1cq fe8842h f1062oeo",
+                                                                            "process_id": 20216,
+                                                                            "runtime_id": [
+                                                                              42,
+                                                                              67218,
+                                                                              4,
+                                                                              6,
+                                                                              9,
+                                                                              5
+                                                                            ],
+                                                                            "framework_id": "Chrome",
+                                                                            "rectangle": {
+                                                                              "left": 874,
+                                                                              "top": 33,
+                                                                              "right": 1449,
+                                                                              "bottom": 78
+                                                                            },
+                                                                            "is_enabled": true,
+                                                                            "is_visible": true,
+                                                                            "handle": null,
+                                                                            "interactions_performed": [
+                                                                              "expanded/activated",
+                                                                              "collapsed"
+                                                                            ],
+                                                                            "children_revealed": 0,
+                                                                            "depth": 18,
+                                                                            "exploration_signature": "ComboBox|Search (Ctrl+E)|ms-searchux-input|___19aapo2 fj25m7a f5ogflp f1hqa2wf f1f09k3d finvdd3 fzkkow9 fcdblym fg706s2 fjik90z f1p3nwhy f11589ue f1q5o8ev f1pdflbu f3rmtva f1ym3bx4 f1mo0ibp fjoy568 f22iagw fly5x3f f1l02sjl f177v4lu fcoa6sg fwyc1cq fe8842h f1062oeo|(42, 67218, 4, 6, 9, 5)",
+                                                                            "children": []
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  },
+                                                                  {
+                                                                    "control_type": "Button",
+                                                                    "name": "Settings and more",
+                                                                    "automation_id": "more-options-header",
+                                                                    "class_name": "fui-Button r1alrhcs ___1tbxa1d fhovq9v f1p3nwhy f11589ue f1q5o8ev f1pdflbu f11d4kpn f146ro5n f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fy5bs14 fsv2rcd f1h0usnq fs4ktlq f16h9ulv fx2bmrt f1omzyqd f1dfjoow f1j98vj9 fj8yq94 f4xjyn1 f1et0tmh f9ddjv3 f1wi8ngl f18ktai2 fwbmr0d f44c6la f10pi13n f1gl81tg fbmy5og fkam630 f12awlo f1tvt47b f1fig6q3 f1h878h",
+                                                                    "process_id": 20216,
+                                                                    "runtime_id": [
+                                                                      42,
+                                                                      67218,
+                                                                      4,
+                                                                      6,
+                                                                      9,
+                                                                      8
+                                                                    ],
+                                                                    "framework_id": "Chrome",
+                                                                    "rectangle": {
+                                                                      "left": 1537,
+                                                                      "top": 33,
+                                                                      "right": 1582,
+                                                                      "bottom": 78
+                                                                    },
+                                                                    "is_enabled": true,
+                                                                    "is_visible": true,
+                                                                    "handle": null,
+                                                                    "interactions_performed": [
+                                                                      "expanded/activated"
+                                                                    ],
+                                                                    "children_revealed": 0,
+                                                                    "depth": 16,
+                                                                    "exploration_signature": "Button|Settings and more|more-options-header|fui-Button r1alrhcs ___1tbxa1d fhovq9v f1p3nwhy f11589ue f1q5o8ev f1pdflbu f11d4kpn f146ro5n f1s2uweq fr80ssc f1ukrpxl fecsdlb f139oj5f ft1hn21 fuxngvv fy5bs14 fsv2rcd f1h0usnq fs4ktlq f16h9ulv fx2bmrt f1omzyqd f1dfjoow f1j98vj9 fj8yq94 f4xjyn1 f1et0tmh f9ddjv3 f1wi8ngl f18ktai2 fwbmr0d f44c6la f10pi13n f1gl81tg fbmy5og fkam630 f12awlo f1tvt47b f1fig6q3 f1h878h|(42, 67218, 4, 6, 9, 8)",
+                                                                    "children": []
+                                                                  },
+                                                                  {
+                                                                    "control_type": "Button",
+                                                                    "name": "Your profile, status Available ",
+                                                                    "automation_id": "idna-me-control-avatar-trigger",
+                                                                    "class_name": "fui-Button r1alrhcs ___1ow4orj fhovq9v fghlq4f f1gn591s fb073pr fjscplz fkfq4zb f146ro5n f1s2uweq fr80ssc f1ukrpxl fecsdlb fnwyq0v ft1hn21 fuxngvv fy5bs14 fsv2rcd f1h0usnq fs4ktlq f16h9ulv fx2bmrt f1omzyqd f1dfjoow f1j98vj9 fj8yq94 f4xjyn1 f1et0tmh f9ddjv3 f1wi8ngl f44lkw9 f1gou5sz fanj13w foeb2x fulf6x3 f1062rbf f1hu3pq6 fq02s40 f19f4twv f1f7bkv5 f1g0x7ka fhxju0i f1qch9an f1cnd47f f5ogflp f1hqa2wf f1f09k3d finvdd3 f14lrs7s f1w5jphr f12clzc2 f13rz2uq fxa983u faaauo3 f14dplew ff4w5z6 f1slf1ze fsap1ud f33ndkz f17t0x8g f194v5ow f1qgg65p fk7jm04",
+                                                                    "process_id": 20216,
+                                                                    "runtime_id": [
+                                                                      42,
+                                                                      67218,
+                                                                      4,
+                                                                      6,
+                                                                      9,
+                                                                      220
+                                                                    ],
+                                                                    "framework_id": "Chrome",
+                                                                    "rectangle": {
+                                                                      "left": 1588,
+                                                                      "top": 28,
+                                                                      "right": 1644,
+                                                                      "bottom": 83
+                                                                    },
+                                                                    "is_enabled": true,
+                                                                    "is_visible": true,
+                                                                    "handle": null,
+                                                                    "interactions_performed": [
+                                                                      "expanded/activated"
+                                                                    ],
+                                                                    "children_revealed": 0,
+                                                                    "depth": 16,
+                                                                    "exploration_signature": "Button|Your profile, status Available |idna-me-control-avatar-trigger|fui-Button r1alrhcs ___1ow4orj fhovq9v fghlq4f f1gn591s fb073pr fjscplz fkfq4zb f146ro5n f1s2uweq fr80ssc f1ukrpxl fecsdlb fnwyq0v ft1hn21 fuxngvv fy5bs14 fsv2rcd f1h0usnq fs4ktlq f16h9ulv fx2bmrt f1omzyqd f1dfjoow f1j98vj9 fj8yq94 f4xjyn1 f1et0tmh f9ddjv3 f1wi8ngl f44lkw9 f1gou5sz fanj13w foeb2x fulf6x3 f1062rbf f1hu3pq6 fq02s40 f19f4twv f1f7bkv5 f1g0x7ka fhxju0i f1qch9an f1cnd47f f5ogflp f1hqa2wf f1f09k3d finvdd3 f14lrs7s f1w5jphr f12clzc2 f13rz2uq fxa983u faaauo3 f14dplew ff4w5z6 f1slf1ze fsap1ud f33ndkz f17t0x8g f194v5ow f1qgg65p fk7jm04|(42, 67218, 4, 6, 9, 220)",
+                                                                    "children": []
+                                                                  },
+                                                                  {
+                                                                    "control_type": "Group",
+                                                                    "name": "",
+                                                                    "automation_id": "message-pane-layout-a11y",
+                                                                    "class_name": "ui-flex p dm dn do dp dq dr ds vdi-occlusion",
+                                                                    "process_id": 20216,
+                                                                    "runtime_id": [
+                                                                      42,
+                                                                      67218,
+                                                                      4,
+                                                                      6,
+                                                                      9,
+                                                                      18582
+                                                                    ],
+                                                                    "framework_id": "Chrome",
+                                                                    "rectangle": {
+                                                                      "left": 899,
+                                                                      "top": 172,
+                                                                      "right": 1836,
+                                                                      "bottom": 1016
+                                                                    },
+                                                                    "is_enabled": true,
+                                                                    "is_visible": true,
+                                                                    "handle": null,
+                                                                    "interactions_performed": [],
+                                                                    "children_revealed": 0,
+                                                                    "depth": 16,
+                                                                    "exploration_signature": "Group||message-pane-layout-a11y|ui-flex p dm dn do dp dq dr ds vdi-occlusion|(42, 67218, 4, 6, 9, 18582)",
+                                                                    "children": [
+                                                                      {
+                                                                        "control_type": "Group",
+                                                                        "name": " This is a card message. Hi Arshdeep 👋 Welcome to Workday for Microsoft Teams! To start using this app and see what I can help you do, connect to Workday. ✨ Log in once and you will be good to go Connect to Workday Workday 10 October 2025 09:30.",
+                                                                        "automation_id": "message-body-1760068812566",
+                                                                        "class_name": "fui-ChatMessage__body r7802u9 ___1om215x f10pi13n ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f57olzd f4stah7 f480a47 fs1por5 fk6fouc figsok6 fkhj508 f19n0e5 f9ijwd5 f12wztu7 fxowb0n f11ghf3q f13aoclr flypziy f10kwr27 fquw1qa fftr39l f13lathq f15hsm81 f2ss68y ffb60jq f8nuap2 f13nk4fk f7jacry fq08z5q fd9af6s fr74w9q fcl9uv6 f13sm7pj f1u6qqly f16wpxbl faim3u9 f6cs3qo fa2w2z3 fd39nx6 f10gn8j9 frcqmxy f1w9ws4k f1ddxkqj fd10euv fvuz61 f1nbc6gw",
+                                                                        "process_id": 20216,
+                                                                        "runtime_id": [
+                                                                          42,
+                                                                          67218,
+                                                                          4,
+                                                                          6,
+                                                                          9,
+                                                                          19496
+                                                                        ],
+                                                                        "framework_id": "Chrome",
+                                                                        "rectangle": {
+                                                                          "left": 976,
+                                                                          "top": 599,
+                                                                          "right": 1472,
+                                                                          "bottom": 874
+                                                                        },
+                                                                        "is_enabled": true,
+                                                                        "is_visible": true,
+                                                                        "handle": null,
+                                                                        "interactions_performed": [],
+                                                                        "children_revealed": 0,
+                                                                        "depth": 17,
+                                                                        "exploration_signature": "Group| This is a card message. Hi Arshdeep 👋 Welcome to Workday for Microsoft Teams! To start using this app and see what I can help you do, connect to Workday. ✨ Log in once and you will be good to go Connect to Workday Workday 10 October 2025 09:30.|message-body-1760068812566|fui-ChatMessage__body r7802u9 ___1om215x f10pi13n ftqa4ok f2hkw1w f8hki3x f1d2448m f1bjia2o ffh67wi f1j6vpng f1pniga2 f987i1v f1ffjurs f15bsgw9 f14e48fq f18yb2kv fd6o370 ffwy5si f3znvyf f57olzd f4stah7 f480a47 fs1por5 fk6fouc figsok6 fkhj508 f19n0e5 f9ijwd5 f12wztu7 fxowb0n f11ghf3q f13aoclr flypziy f10kwr27 fquw1qa fftr39l f13lathq f15hsm81 f2ss68y ffb60jq f8nuap2 f13nk4fk f7jacry fq08z5q fd9af6s fr74w9q fcl9uv6 f13sm7pj f1u6qqly f16wpxbl faim3u9 f6cs3qo fa2w2z3 fd39nx6 f10gn8j9 frcqmxy f1w9ws4k f1ddxkqj fd10euv fvuz61 f1nbc6gw|(42, 67218, 4, 6, 9, 19496)",
+                                                                        "children": [
+                                                                          {
+                                                                            "control_type": "Button",
+                                                                            "name": "More message options",
+                                                                            "automation_id": "",
+                                                                            "class_name": "fui-Primitive rrd10u0",
+                                                                            "process_id": 20216,
+                                                                            "runtime_id": [
+                                                                              42,
+                                                                              67218,
+                                                                              4,
+                                                                              6,
+                                                                              9,
+                                                                              19493
+                                                                            ],
+                                                                            "framework_id": "Chrome",
+                                                                            "rectangle": {
+                                                                              "left": 975,
+                                                                              "top": 598,
+                                                                              "right": 980,
+                                                                              "bottom": 603
+                                                                            },
+                                                                            "is_enabled": true,
+                                                                            "is_visible": true,
+                                                                            "handle": null,
+                                                                            "interactions_performed": [
+                                                                              "expanded/activated"
+                                                                            ],
+                                                                            "children_revealed": 0,
+                                                                            "depth": 18,
+                                                                            "exploration_signature": "Button|More message options||fui-Primitive rrd10u0|(42, 67218, 4, 6, 9, 19493)",
+                                                                            "children": []
+                                                                          },
+                                                                          {
+                                                                            "control_type": "Group",
+                                                                            "name": "",
+                                                                            "automation_id": "content-1760068812566",
+                                                                            "class_name": "fui-Primitive ___16zla5h f1oy3dpc fqtknz5 fyvcxda",
+                                                                            "process_id": 20216,
+                                                                            "runtime_id": [
+                                                                              42,
+                                                                              67218,
+                                                                              4,
+                                                                              6,
+                                                                              9,
+                                                                              19494
+                                                                            ],
+                                                                            "framework_id": "Chrome",
+                                                                            "rectangle": {
+                                                                              "left": 973,
+                                                                              "top": 597,
+                                                                              "right": 1475,
+                                                                              "bottom": 877
+                                                                            },
+                                                                            "is_enabled": true,
+                                                                            "is_visible": true,
+                                                                            "handle": null,
+                                                                            "interactions_performed": [],
+                                                                            "children_revealed": 0,
+                                                                            "depth": 18,
+                                                                            "exploration_signature": "Group||content-1760068812566|fui-Primitive ___16zla5h f1oy3dpc fqtknz5 fyvcxda|(42, 67218, 4, 6, 9, 19494)",
+                                                                            "children": [
+                                                                              {
+                                                                                "control_type": "List",
+                                                                                "name": "",
+                                                                                "automation_id": "",
+                                                                                "class_name": "ui-list cd pc v w x y r s t u",
+                                                                                "process_id": 20216,
+                                                                                "runtime_id": [
+                                                                                  42,
+                                                                                  67218,
+                                                                                  4,
+                                                                                  6,
+                                                                                  9,
+                                                                                  19491
+                                                                                ],
+                                                                                "framework_id": "Chrome",
+                                                                                "rectangle": {
+                                                                                  "left": 976,
+                                                                                  "top": 599,
+                                                                                  "right": 1472,
+                                                                                  "bottom": 874
+                                                                                },
+                                                                                "is_enabled": true,
+                                                                                "is_visible": true,
+                                                                                "handle": null,
+                                                                                "interactions_performed": [],
+                                                                                "children_revealed": 0,
+                                                                                "depth": 19,
+                                                                                "exploration_signature": "List|||ui-list cd pc v w x y r s t u|(42, 67218, 4, 6, 9, 19491)",
+                                                                                "children": [
+                                                                                  {
+                                                                                    "control_type": "ListItem",
+                                                                                    "name": "Hi Arshdeep 👋 Welcome to Workday for Microsoft Teams!To start using this app and see what I can help you do, connect to Workday.✨ Log in once and you will be good to goConnect to Workday",
+                                                                                    "automation_id": "",
+                                                                                    "class_name": "ui-list__item p ev ey v w x y pd pe pf pg ph pi",
+                                                                                    "process_id": 20216,
+                                                                                    "runtime_id": [
+                                                                                      42,
+                                                                                      67218,
+                                                                                      4,
+                                                                                      6,
+                                                                                      9,
+                                                                                      19490
+                                                                                    ],
+                                                                                    "framework_id": "Chrome",
+                                                                                    "rectangle": {
+                                                                                      "left": 976,
+                                                                                      "top": 599,
+                                                                                      "right": 1472,
+                                                                                      "bottom": 874
+                                                                                    },
+                                                                                    "is_enabled": true,
+                                                                                    "is_visible": true,
+                                                                                    "handle": null,
+                                                                                    "interactions_performed": [
+                                                                                      "expanded/activated"
+                                                                                    ],
+                                                                                    "children_revealed": 0,
+                                                                                    "depth": 20,
+                                                                                    "exploration_signature": "ListItem|Hi Arshdeep 👋 Welcome to Workday for Microsoft Teams!To start using this app and see what I can help you do, connect to Workday.✨ Log in once and you will be good to goConnect to Workday||ui-list__item p ev ey v w x y pd pe pf pg ph pi|(42, 67218, 4, 6, 9, 19490)",
+                                                                                    "children": [
+                                                                                      {
+                                                                                        "control_type": "Group",
+                                                                                        "name": " This is a card message. ",
+                                                                                        "automation_id": "",
+                                                                                        "class_name": "fui-Flex ___5zz7g20 f22iagw f1vx9l62 fd7ph1c",
+                                                                                        "process_id": 20216,
+                                                                                        "runtime_id": [
+                                                                                          42,
+                                                                                          67218,
+                                                                                          4,
+                                                                                          6,
+                                                                                          9,
+                                                                                          19482
+                                                                                        ],
+                                                                                        "framework_id": "Chrome",
+                                                                                        "rectangle": {
+                                                                                          "left": 1001,
+                                                                                          "top": 624,
+                                                                                          "right": 1447,
+                                                                                          "bottom": 850
+                                                                                        },
+                                                                                        "is_enabled": true,
+                                                                                        "is_visible": true,
+                                                                                        "handle": null,
+                                                                                        "interactions_performed": [],
+                                                                                        "children_revealed": 0,
+                                                                                        "depth": 21,
+                                                                                        "exploration_signature": "Group| This is a card message. ||fui-Flex ___5zz7g20 f22iagw f1vx9l62 fd7ph1c|(42, 67218, 4, 6, 9, 19482)",
+                                                                                        "children": [
+                                                                                          {
+                                                                                            "control_type": "Group",
+                                                                                            "name": "",
+                                                                                            "automation_id": "",
+                                                                                            "class_name": "ac-container ac-adaptiveCard",
+                                                                                            "process_id": 20216,
+                                                                                            "runtime_id": [
+                                                                                              42,
+                                                                                              67218,
+                                                                                              4,
+                                                                                              6,
+                                                                                              9,
+                                                                                              19479
+                                                                                            ],
+                                                                                            "framework_id": "Chrome",
+                                                                                            "rectangle": {
+                                                                                              "left": 979,
+                                                                                              "top": 602,
+                                                                                              "right": 1469,
+                                                                                              "bottom": 872
+                                                                                            },
+                                                                                            "is_enabled": true,
+                                                                                            "is_visible": true,
+                                                                                            "handle": null,
+                                                                                            "interactions_performed": [],
+                                                                                            "children_revealed": 0,
+                                                                                            "depth": 22,
+                                                                                            "exploration_signature": "Group|||ac-container ac-adaptiveCard|(42, 67218, 4, 6, 9, 19479)",
+                                                                                            "children": [
+                                                                                              {
+                                                                                                "control_type": "Text",
+                                                                                                "name": "Hi Arshdeep 👋 Welcome to Workday for Microsoft Teams!",
+                                                                                                "automation_id": "",
+                                                                                                "class_name": "",
+                                                                                                "process_id": 20216,
+                                                                                                "runtime_id": [
+                                                                                                  42,
+                                                                                                  67218,
+                                                                                                  4,
+                                                                                                  6,
+                                                                                                  9,
+                                                                                                  20118
+                                                                                                ],
+                                                                                                "framework_id": "Chrome",
+                                                                                                "rectangle": {
+                                                                                                  "left": 1001,
+                                                                                                  "top": 624,
+                                                                                                  "right": 1441,
+                                                                                                  "bottom": 678
+                                                                                                },
+                                                                                                "is_enabled": true,
+                                                                                                "is_visible": true,
+                                                                                                "handle": null,
+                                                                                                "interactions_performed": [
+                                                                                                  "expanded/activated"
+                                                                                                ],
+                                                                                                "children_revealed": 0,
+                                                                                                "depth": 23,
+                                                                                                "exploration_signature": "Text|Hi Arshdeep 👋 Welcome to Workday for Microsoft Teams!|||(42, 67218, 4, 6, 9, 20118)",
+                                                                                                "children": []
+                                                                                              },
+                                                                                              {
+                                                                                                "control_type": "Text",
+                                                                                                "name": "To start using this app and see what I can help you do, connect to Workday.",
+                                                                                                "automation_id": "",
+                                                                                                "class_name": "",
+                                                                                                "process_id": 20216,
+                                                                                                "runtime_id": [
+                                                                                                  42,
+                                                                                                  67218,
+                                                                                                  4,
+                                                                                                  6,
+                                                                                                  9,
+                                                                                                  20119
+                                                                                                ],
+                                                                                                "framework_id": "Chrome",
+                                                                                                "rectangle": {
+                                                                                                  "left": 1001,
+                                                                                                  "top": 696,
+                                                                                                  "right": 1430,
+                                                                                                  "bottom": 750
+                                                                                                },
+                                                                                                "is_enabled": true,
+                                                                                                "is_visible": true,
+                                                                                                "handle": null,
+                                                                                                "interactions_performed": [
+                                                                                                  "expanded/activated"
+                                                                                                ],
+                                                                                                "children_revealed": 0,
+                                                                                                "depth": 23,
+                                                                                                "exploration_signature": "Text|To start using this app and see what I can help you do, connect to Workday.|||(42, 67218, 4, 6, 9, 20119)",
+                                                                                                "children": []
+                                                                                              },
+                                                                                              {
+                                                                                                "control_type": "Text",
+                                                                                                "name": "✨ Log in once and you will be good to go",
+                                                                                                "automation_id": "",
+                                                                                                "class_name": "",
+                                                                                                "process_id": 20216,
+                                                                                                "runtime_id": [
+                                                                                                  42,
+                                                                                                  67218,
+                                                                                                  4,
+                                                                                                  6,
+                                                                                                  9,
+                                                                                                  20120
+                                                                                                ],
+                                                                                                "framework_id": "Chrome",
+                                                                                                "rectangle": {
+                                                                                                  "left": 1001,
+                                                                                                  "top": 767,
+                                                                                                  "right": 1315,
+                                                                                                  "bottom": 790
+                                                                                                },
+                                                                                                "is_enabled": true,
+                                                                                                "is_visible": true,
+                                                                                                "handle": null,
+                                                                                                "interactions_performed": [
+                                                                                                  "expanded/activated"
+                                                                                                ],
+                                                                                                "children_revealed": 0,
+                                                                                                "depth": 23,
+                                                                                                "exploration_signature": "Text|✨ Log in once and you will be good to go|||(42, 67218, 4, 6, 9, 20120)",
+                                                                                                "children": []
+                                                                                              },
+                                                                                              {
+                                                                                                "control_type": "Button",
+                                                                                                "name": "Connect to Workday",
+                                                                                                "automation_id": "",
+                                                                                                "class_name": "fui-Button r1alrhcs ___iftw2k0 fy77jfu f1l02sjl fnj4x2l flolrav",
+                                                                                                "process_id": 20216,
+                                                                                                "runtime_id": [
+                                                                                                  42,
+                                                                                                  67218,
+                                                                                                  4,
+                                                                                                  6,
+                                                                                                  9,
+                                                                                                  19473
+                                                                                                ],
+                                                                                                "framework_id": "Chrome",
+                                                                                                "rectangle": {
+                                                                                                  "left": 1001,
+                                                                                                  "top": 806,
+                                                                                                  "right": 1216,
+                                                                                                  "bottom": 850
+                                                                                                },
+                                                                                                "is_enabled": true,
+                                                                                                "is_visible": true,
+                                                                                                "handle": null,
+                                                                                                "interactions_performed": [
+                                                                                                  "expanded/activated"
+                                                                                                ],
+                                                                                                "children_revealed": 0,
+                                                                                                "depth": 23,
+                                                                                                "exploration_signature": "Button|Connect to Workday||fui-Button r1alrhcs ___iftw2k0 fy77jfu f1l02sjl fnj4x2l flolrav|(42, 67218, 4, 6, 9, 19473)",
+                                                                                                "children": []
+                                                                                              }
+                                                                                            ]
+                                                                                          }
+                                                                                        ]
+                                                                                      }
+                                                                                    ]
+                                                                                  }
+                                                                                ]
+                                                                              }
+                                                                            ]
+                                                                          }
+                                                                        ]
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                ]
+                                                              }
+                                                            ]
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "control_type": "Pane",
+                        "name": "",
+                        "automation_id": "",
+                        "class_name": "TopContainerOverlayView",
+                        "process_id": 20216,
+                        "runtime_id": [
+                          42,
+                          329162,
+                          4,
+                          0,
+                          0,
+                          867
+                        ],
+                        "framework_id": "Chrome",
+                        "rectangle": {
+                          "left": 421,
+                          "top": 23,
+                          "right": 1836,
+                          "bottom": 1016
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "Pane|||TopContainerOverlayView|(42, 329162, 4, 0, 0, 867)",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

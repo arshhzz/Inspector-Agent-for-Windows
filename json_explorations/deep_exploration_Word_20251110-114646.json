@@ -1,0 +1,2249 @@
+{
+  "identifier": "Word",
+  "timestamp": "20251110-114646",
+  "exploration_type": "deep_recursive",
+  "configuration": {
+    "max_depth": 30,
+    "max_interactions": 2000,
+    "delay": 0.3,
+    "timeout": 60
+  },
+  "statistics": {
+    "total_interactions": 5,
+    "elements_visited": 74,
+    "exploration_duration": 12.21,
+    "elements_per_second": 6.06,
+    "interactions_per_minute": 24.57
+  },
+  "exploration_log": [
+    "[11:46:38] Exploring ListItem 'Info' at depth 5",
+    "[11:46:38] Exploring ListItem 'Save' at depth 5",
+    "[11:46:38] Exploring ListItem 'Save As' at depth 5",
+    "[11:46:38] Exploring ListItem 'Print' at depth 5",
+    "[11:46:38] Exploring ListItem 'Export' at depth 5",
+    "[11:46:39] Exploring ListItem 'Close' at depth 5",
+    "[11:46:39] Exploring ListItem 'Account' at depth 5",
+    "[11:46:39] Exploring ListItem 'Options' at depth 5",
+    "[11:46:39] Exploring Pane 'Backstage view' at depth 3",
+    "[11:46:39] Exploring Pane '' at depth 4",
+    "[11:46:39] Exploring ScrollBar '' at depth 5",
+    "[11:46:39] Exploring Group 'Home' at depth 4",
+    "[11:46:39] Exploring Group '' at depth 5",
+    "[11:46:39] Exploring Group ' ' at depth 6",
+    "[11:46:39] Exploring Button 'New document' at depth 7",
+    "[11:46:39] Interacting with Button: 'New document'",
+    "[11:46:39] Skipping potentially unsafe button: 'New document'",
+    "[11:46:39] Exploring Button 'Find a Philips template' at depth 7",
+    "[11:46:39] Interacting with Button: 'Find a Philips template'",
+    "[11:46:39] Skipping potentially unsafe button: 'Find a Philips template'",
+    "[11:46:39] Exploring Group '' at depth 6",
+    "[11:46:39] Exploring Group '' at depth 6",
+    "[11:46:40] Exploring Group '' at depth 6",
+    "[11:46:40] Exploring Group '' at depth 6",
+    "[11:46:40] Exploring Group '' at depth 6",
+    "[11:46:40] Exploring Group '' at depth 6",
+    "[11:46:40] Exploring Group 'Search' at depth 5",
+    "[11:46:40] Exploring Edit 'Search' at depth 6",
+    "[11:46:40] Exploring Group 'Open' at depth 5",
+    "[11:46:40] Exploring Tab '' at depth 6",
+    "[11:46:40] Exploring TabItem 'Recent' at depth 7",
+    "[11:46:40] Interacting with TabItem: 'Recent'",
+    "[11:46:41] Exploring TabItem 'Favorites' at depth 7",
+    "[11:46:41] Interacting with TabItem: 'Favorites'",
+    "[11:46:42] Exploring TabItem 'Shared with Me' at depth 7",
+    "[11:46:42] Interacting with TabItem: 'Shared with Me'",
+    "[11:46:43] Exploring Text 'Documents shared with you will appear here.' at depth 6",
+    "[11:46:43] Exploring Hyperlink 'More documents' at depth 6",
+    "[11:46:44] Exploring Group '' at depth 5",
+    "[11:46:44] Exploring Group '' at depth 5",
+    "[11:46:44] Exploring Group '' at depth 5",
+    "[11:46:44] Exploring Group '' at depth 5",
+    "[11:46:44] Exploring ScrollBar '' at depth 5",
+    "[11:46:44] Exploring TitleBar '' at depth 1",
+    "[11:46:44] Exploring MenuBar 'System' at depth 2",
+    "[11:46:44] Exploring MenuItem 'System' at depth 3",
+    "[11:46:44] Interacting with MenuItem: 'System'",
+    "[11:46:46] Exploring Button 'Minimize' at depth 2",
+    "[11:46:46] Exploring Button 'Restore' at depth 2",
+    "[11:46:46] Exploring Button 'Close' at depth 2"
+  ],
+  "root": {
+    "control_type": "Window",
+    "name": "Document1 - Word",
+    "automation_id": "",
+    "class_name": "OpusApp",
+    "process_id": 19836,
+    "runtime_id": [
+      42,
+      655498
+    ],
+    "framework_id": "Win32",
+    "rectangle": {
+      "left": -9,
+      "top": -9,
+      "right": 1929,
+      "bottom": 1029
+    },
+    "is_enabled": true,
+    "is_visible": true,
+    "handle": 655498,
+    "interactions_performed": [],
+    "children_revealed": 0,
+    "depth": 0,
+    "exploration_signature": "Window|Document1 - Word||OpusApp|(42, 655498)",
+    "children": [
+      {
+        "control_type": "Pane",
+        "name": "",
+        "automation_id": "",
+        "class_name": "FullpageUIHost",
+        "process_id": 19836,
+        "runtime_id": [
+          42,
+          460538
+        ],
+        "framework_id": "Win32",
+        "rectangle": {
+          "left": 0,
+          "top": 0,
+          "right": 1920,
+          "bottom": 1020
+        },
+        "is_enabled": true,
+        "is_visible": true,
+        "handle": 460538,
+        "interactions_performed": [],
+        "children_revealed": 0,
+        "depth": 1,
+        "exploration_signature": "Pane|||FullpageUIHost|(42, 460538)",
+        "children": [
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "NetUIFullpageUIWindow",
+            "process_id": 19836,
+            "runtime_id": [
+              42,
+              525408
+            ],
+            "framework_id": "Win32",
+            "rectangle": {
+              "left": 0,
+              "top": 0,
+              "right": 1920,
+              "bottom": 1020
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 525408,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Pane|||NetUIFullpageUIWindow|(42, 525408)",
+            "children": [
+              {
+                "control_type": "TitleBar",
+                "name": "‪Document1‬  -  Word  -  No Label",
+                "automation_id": "",
+                "class_name": "NetUIOfficeCaption",
+                "process_id": 19836,
+                "runtime_id": [
+                  42,
+                  525408,
+                  4,
+                  -2071748544,
+                  530
+                ],
+                "framework_id": "Win32",
+                "rectangle": {
+                  "left": 53,
+                  "top": 0,
+                  "right": 987,
+                  "bottom": 60
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "interactions_performed": [],
+                "children_revealed": 0,
+                "depth": 3,
+                "exploration_signature": "TitleBar|‪Document1‬  -  Word  -  No Label||NetUIOfficeCaption|(42, 525408, 4, -2071748544, 530)",
+                "children": []
+              },
+              {
+                "control_type": "MenuItem",
+                "name": "Singh, Arshdeep",
+                "automation_id": "MeControlWidget",
+                "class_name": "NetUIAnchor",
+                "process_id": 19836,
+                "runtime_id": [
+                  42,
+                  525408,
+                  4,
+                  -2036229552,
+                  530
+                ],
+                "framework_id": "Win32",
+                "rectangle": {
+                  "left": 1557,
+                  "top": 0,
+                  "right": 1620,
+                  "bottom": 60
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "interactions_performed": [
+                  "expanded/activated"
+                ],
+                "children_revealed": 1,
+                "depth": 3,
+                "exploration_signature": "MenuItem|Singh, Arshdeep|MeControlWidget|NetUIAnchor|(42, 525408, 4, -2036229552, 530)",
+                "children": [
+                  {
+                    "control_type": "Image",
+                    "name": "Singh, Arshdeep",
+                    "automation_id": "PersonaPicture",
+                    "class_name": "NetUIImage",
+                    "process_id": 19836,
+                    "runtime_id": [
+                      42,
+                      525408,
+                      4,
+                      -665182224,
+                      530
+                    ],
+                    "framework_id": "Win32",
+                    "rectangle": {
+                      "left": 1575,
+                      "top": 15,
+                      "right": 1605,
+                      "bottom": 45
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "interactions_performed": [],
+                    "children_revealed": 0,
+                    "depth": 4,
+                    "exploration_signature": "Image|Singh, Arshdeep|PersonaPicture|NetUIImage|(42, 525408, 4, -665182224, 530)",
+                    "children": []
+                  },
+                  {
+                    "control_type": "Menu",
+                    "name": "Singh, Arshdeep",
+                    "automation_id": "",
+                    "class_name": "NetUIToolWindow",
+                    "process_id": 19836,
+                    "runtime_id": [
+                      42,
+                      1312746
+                    ],
+                    "framework_id": "Win32",
+                    "rectangle": {
+                      "left": 1195,
+                      "top": 60,
+                      "right": 1620,
+                      "bottom": 345
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": 1312746,
+                    "interactions_performed": [],
+                    "children_revealed": 0,
+                    "depth": 4,
+                    "exploration_signature": "Menu|Singh, Arshdeep||NetUIToolWindow|(42, 1312746)",
+                    "children": [
+                      {
+                        "control_type": "Group",
+                        "name": "",
+                        "automation_id": "",
+                        "class_name": "NetUIElement",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          1312746,
+                          4,
+                          -620150288,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 1196,
+                          "top": 61,
+                          "right": 1619,
+                          "bottom": 344
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "Group|||NetUIElement|(42, 1312746, 4, -620150288, 530)",
+                        "children": [
+                          {
+                            "control_type": "Group",
+                            "name": "",
+                            "automation_id": "",
+                            "class_name": "NetUIElement",
+                            "process_id": 19836,
+                            "runtime_id": [
+                              42,
+                              1312746,
+                              4,
+                              -620148720,
+                              530
+                            ],
+                            "framework_id": "Win32",
+                            "rectangle": {
+                              "left": 1196,
+                              "top": 61,
+                              "right": 1619,
+                              "bottom": 344
+                            },
+                            "is_enabled": true,
+                            "is_visible": true,
+                            "handle": null,
+                            "interactions_performed": [],
+                            "children_revealed": 0,
+                            "depth": 6,
+                            "exploration_signature": "Group|||NetUIElement|(42, 1312746, 4, -620148720, 530)",
+                            "children": [
+                              {
+                                "control_type": "Group",
+                                "name": "",
+                                "automation_id": "",
+                                "class_name": "NetUIElement",
+                                "process_id": 19836,
+                                "runtime_id": [
+                                  42,
+                                  1312746,
+                                  4,
+                                  -620256240,
+                                  530
+                                ],
+                                "framework_id": "Win32",
+                                "rectangle": {
+                                  "left": 1214,
+                                  "top": 61,
+                                  "right": 1268,
+                                  "bottom": 121
+                                },
+                                "is_enabled": true,
+                                "is_visible": true,
+                                "handle": null,
+                                "interactions_performed": [],
+                                "children_revealed": 0,
+                                "depth": 7,
+                                "exploration_signature": "Group|||NetUIElement|(42, 1312746, 4, -620256240, 530)",
+                                "children": [
+                                  {
+                                    "control_type": "Text",
+                                    "name": "Philips",
+                                    "automation_id": "",
+                                    "class_name": "NetUILabel",
+                                    "process_id": 19836,
+                                    "runtime_id": [
+                                      42,
+                                      1312746,
+                                      4,
+                                      -620259152,
+                                      530
+                                    ],
+                                    "framework_id": "Win32",
+                                    "rectangle": {
+                                      "left": 1214,
+                                      "top": 79,
+                                      "right": 1268,
+                                      "bottom": 103
+                                    },
+                                    "is_enabled": true,
+                                    "is_visible": true,
+                                    "handle": null,
+                                    "interactions_performed": [],
+                                    "children_revealed": 0,
+                                    "depth": 8,
+                                    "exploration_signature": "Text|Philips||NetUILabel|(42, 1312746, 4, -620259152, 530)",
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "control_type": "Button",
+                                "name": "Arshdeep Singh",
+                                "automation_id": "",
+                                "class_name": "NetUIPersona",
+                                "process_id": 19836,
+                                "runtime_id": [
+                                  42,
+                                  1312746,
+                                  4,
+                                  -665023616,
+                                  530
+                                ],
+                                "framework_id": "Win32",
+                                "rectangle": {
+                                  "left": 1216,
+                                  "top": 126,
+                                  "right": 1326,
+                                  "bottom": 236
+                                },
+                                "is_enabled": true,
+                                "is_visible": true,
+                                "handle": null,
+                                "interactions_performed": [],
+                                "children_revealed": 0,
+                                "depth": 7,
+                                "exploration_signature": "Button|Arshdeep Singh||NetUIPersona|(42, 1312746, 4, -665023616, 530)",
+                                "children": []
+                              },
+                              {
+                                "control_type": "Text",
+                                "name": "Singh, Arshdeep",
+                                "automation_id": "Current_Account_Display_Name",
+                                "class_name": "NetUILabel",
+                                "process_id": 19836,
+                                "runtime_id": [
+                                  42,
+                                  1312746,
+                                  4,
+                                  -620254000,
+                                  530
+                                ],
+                                "framework_id": "Win32",
+                                "rectangle": {
+                                  "left": 1351,
+                                  "top": 126,
+                                  "right": 1529,
+                                  "bottom": 157
+                                },
+                                "is_enabled": true,
+                                "is_visible": true,
+                                "handle": null,
+                                "interactions_performed": [],
+                                "children_revealed": 0,
+                                "depth": 7,
+                                "exploration_signature": "Text|Singh, Arshdeep|Current_Account_Display_Name|NetUILabel|(42, 1312746, 4, -620254000, 530)",
+                                "children": []
+                              },
+                              {
+                                "control_type": "Text",
+                                "name": "Arshdeep.Singh@philips.com",
+                                "automation_id": "Current_Account_Email",
+                                "class_name": "NetUILabel",
+                                "process_id": 19836,
+                                "runtime_id": [
+                                  42,
+                                  1312746,
+                                  4,
+                                  -620259600,
+                                  530
+                                ],
+                                "framework_id": "Win32",
+                                "rectangle": {
+                                  "left": 1351,
+                                  "top": 164,
+                                  "right": 1557,
+                                  "bottom": 186
+                                },
+                                "is_enabled": true,
+                                "is_visible": true,
+                                "handle": null,
+                                "interactions_performed": [],
+                                "children_revealed": 0,
+                                "depth": 7,
+                                "exploration_signature": "Text|Arshdeep.Singh@philips.com|Current_Account_Email|NetUILabel|(42, 1312746, 4, -620259600, 530)",
+                                "children": []
+                              },
+                              {
+                                "control_type": "Hyperlink",
+                                "name": "View account",
+                                "automation_id": "",
+                                "class_name": "NetUISimpleButton",
+                                "process_id": 19836,
+                                "runtime_id": [
+                                  42,
+                                  1312746,
+                                  4,
+                                  -620247504,
+                                  530
+                                ],
+                                "framework_id": "Win32",
+                                "rectangle": {
+                                  "left": 1351,
+                                  "top": 194,
+                                  "right": 1442,
+                                  "bottom": 216
+                                },
+                                "is_enabled": true,
+                                "is_visible": true,
+                                "handle": null,
+                                "interactions_performed": [],
+                                "children_revealed": 0,
+                                "depth": 7,
+                                "exploration_signature": "Hyperlink|View account||NetUISimpleButton|(42, 1312746, 4, -620247504, 530)",
+                                "children": []
+                              },
+                              {
+                                "control_type": "Hyperlink",
+                                "name": "Office user info",
+                                "automation_id": "",
+                                "class_name": "NetUISimpleButton",
+                                "process_id": 19836,
+                                "runtime_id": [
+                                  42,
+                                  1312746,
+                                  4,
+                                  -620232048,
+                                  530
+                                ],
+                                "framework_id": "Win32",
+                                "rectangle": {
+                                  "left": 1351,
+                                  "top": 216,
+                                  "right": 1455,
+                                  "bottom": 238
+                                },
+                                "is_enabled": true,
+                                "is_visible": true,
+                                "handle": null,
+                                "interactions_performed": [],
+                                "children_revealed": 0,
+                                "depth": 7,
+                                "exploration_signature": "Hyperlink|Office user info||NetUISimpleButton|(42, 1312746, 4, -620232048, 530)",
+                                "children": []
+                              },
+                              {
+                                "control_type": "Button",
+                                "name": "Sign out of this account",
+                                "automation_id": "",
+                                "class_name": "NetUIElement",
+                                "process_id": 19836,
+                                "runtime_id": [
+                                  42,
+                                  1312746,
+                                  4,
+                                  -620258704,
+                                  530
+                                ],
+                                "framework_id": "Win32",
+                                "rectangle": {
+                                  "left": 1519,
+                                  "top": 61,
+                                  "right": 1619,
+                                  "bottom": 121
+                                },
+                                "is_enabled": true,
+                                "is_visible": true,
+                                "handle": null,
+                                "interactions_performed": [],
+                                "children_revealed": 0,
+                                "depth": 7,
+                                "exploration_signature": "Button|Sign out of this account||NetUIElement|(42, 1312746, 4, -620258704, 530)",
+                                "children": [
+                                  {
+                                    "control_type": "Text",
+                                    "name": "Sign Out",
+                                    "automation_id": "",
+                                    "class_name": "NetUILabel",
+                                    "process_id": 19836,
+                                    "runtime_id": [
+                                      42,
+                                      1312746,
+                                      4,
+                                      -620249744,
+                                      530
+                                    ],
+                                    "framework_id": "Win32",
+                                    "rectangle": {
+                                      "left": 1537,
+                                      "top": 80,
+                                      "right": 1601,
+                                      "bottom": 102
+                                    },
+                                    "is_enabled": true,
+                                    "is_visible": true,
+                                    "handle": null,
+                                    "interactions_performed": [],
+                                    "children_revealed": 0,
+                                    "depth": 8,
+                                    "exploration_signature": "Text|Sign Out||NetUILabel|(42, 1312746, 4, -620249744, 530)",
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "control_type": "Pane",
+                                "name": "",
+                                "automation_id": "",
+                                "class_name": "NetUIScrollViewer",
+                                "process_id": 19836,
+                                "runtime_id": [
+                                  42,
+                                  1312746,
+                                  4,
+                                  -623512656,
+                                  530
+                                ],
+                                "framework_id": "Win32",
+                                "rectangle": {
+                                  "left": 1196,
+                                  "top": 264,
+                                  "right": 1619,
+                                  "bottom": 344
+                                },
+                                "is_enabled": true,
+                                "is_visible": true,
+                                "handle": null,
+                                "interactions_performed": [],
+                                "children_revealed": 0,
+                                "depth": 7,
+                                "exploration_signature": "Pane|||NetUIScrollViewer|(42, 1312746, 4, -623512656, 530)",
+                                "children": [
+                                  {
+                                    "control_type": "Button",
+                                    "name": "Add a new account or sign in to a different account",
+                                    "automation_id": "",
+                                    "class_name": "NetUIElement",
+                                    "process_id": 19836,
+                                    "runtime_id": [
+                                      42,
+                                      1312746,
+                                      4,
+                                      -620258256,
+                                      530
+                                    ],
+                                    "framework_id": "Win32",
+                                    "rectangle": {
+                                      "left": 1196,
+                                      "top": 264,
+                                      "right": 1619,
+                                      "bottom": 344
+                                    },
+                                    "is_enabled": true,
+                                    "is_visible": true,
+                                    "handle": null,
+                                    "interactions_performed": [],
+                                    "children_revealed": 0,
+                                    "depth": 8,
+                                    "exploration_signature": "Button|Add a new account or sign in to a different account||NetUIElement|(42, 1312746, 4, -620258256, 530)",
+                                    "children": [
+                                      {
+                                        "control_type": "Text",
+                                        "name": "Add an account",
+                                        "automation_id": "",
+                                        "class_name": "NetUILabel",
+                                        "process_id": 19836,
+                                        "runtime_id": [
+                                          42,
+                                          1312746,
+                                          4,
+                                          -620258480,
+                                          530
+                                        ],
+                                        "framework_id": "Win32",
+                                        "rectangle": {
+                                          "left": 1270,
+                                          "top": 291,
+                                          "right": 1598,
+                                          "bottom": 315
+                                        },
+                                        "is_enabled": true,
+                                        "is_visible": true,
+                                        "handle": null,
+                                        "interactions_performed": [],
+                                        "children_revealed": 0,
+                                        "depth": 9,
+                                        "exploration_signature": "Text|Add an account||NetUILabel|(42, 1312746, 4, -620258480, 530)",
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "control_type": "Button",
+                "name": "Help",
+                "automation_id": "",
+                "class_name": "NetUIAppFrameHelper",
+                "process_id": 19836,
+                "runtime_id": [
+                  42,
+                  525408,
+                  4,
+                  -2036173728,
+                  530
+                ],
+                "framework_id": "Win32",
+                "rectangle": {
+                  "left": 1680,
+                  "top": 0,
+                  "right": 1740,
+                  "bottom": 60
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "interactions_performed": [],
+                "children_revealed": 0,
+                "depth": 3,
+                "exploration_signature": "Button|Help||NetUIAppFrameHelper|(42, 525408, 4, -2036173728, 530)",
+                "children": []
+              },
+              {
+                "control_type": "Button",
+                "name": "Minimize",
+                "automation_id": "",
+                "class_name": "NetUIAppFrameHelper",
+                "process_id": 19836,
+                "runtime_id": [
+                  42,
+                  525408,
+                  4,
+                  -2036171088,
+                  530
+                ],
+                "framework_id": "Win32",
+                "rectangle": {
+                  "left": 1740,
+                  "top": 0,
+                  "right": 1800,
+                  "bottom": 60
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "interactions_performed": [],
+                "children_revealed": 0,
+                "depth": 3,
+                "exploration_signature": "Button|Minimize||NetUIAppFrameHelper|(42, 525408, 4, -2036171088, 530)",
+                "children": []
+              },
+              {
+                "control_type": "Button",
+                "name": "Restore Down",
+                "automation_id": "",
+                "class_name": "NetUIAppFrameHelper",
+                "process_id": 19836,
+                "runtime_id": [
+                  42,
+                  525408,
+                  4,
+                  -2036174448,
+                  530
+                ],
+                "framework_id": "Win32",
+                "rectangle": {
+                  "left": 1800,
+                  "top": 0,
+                  "right": 1860,
+                  "bottom": 60
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "interactions_performed": [],
+                "children_revealed": 0,
+                "depth": 3,
+                "exploration_signature": "Button|Restore Down||NetUIAppFrameHelper|(42, 525408, 4, -2036174448, 530)",
+                "children": []
+              },
+              {
+                "control_type": "Button",
+                "name": "Close",
+                "automation_id": "",
+                "class_name": "NetUIAppFrameHelper",
+                "process_id": 19836,
+                "runtime_id": [
+                  42,
+                  525408,
+                  4,
+                  -2036174208,
+                  530
+                ],
+                "framework_id": "Win32",
+                "rectangle": {
+                  "left": 1860,
+                  "top": 0,
+                  "right": 1920,
+                  "bottom": 60
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "interactions_performed": [],
+                "children_revealed": 0,
+                "depth": 3,
+                "exploration_signature": "Button|Close||NetUIAppFrameHelper|(42, 525408, 4, -2036174208, 530)",
+                "children": []
+              },
+              {
+                "control_type": "Pane",
+                "name": "",
+                "automation_id": "OutSpaceNavBar",
+                "class_name": "NetUIScrollViewer",
+                "process_id": 19836,
+                "runtime_id": [
+                  42,
+                  525408,
+                  4,
+                  -2079806832,
+                  530
+                ],
+                "framework_id": "Win32",
+                "rectangle": {
+                  "left": 0,
+                  "top": 60,
+                  "right": 175,
+                  "bottom": 1020
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "interactions_performed": [],
+                "children_revealed": 0,
+                "depth": 3,
+                "exploration_signature": "Pane||OutSpaceNavBar|NetUIScrollViewer|(42, 525408, 4, -2079806832, 530)",
+                "children": [
+                  {
+                    "control_type": "List",
+                    "name": "File",
+                    "automation_id": "NavBarMenu",
+                    "class_name": "NetUIKeyboardTabElement",
+                    "process_id": 19836,
+                    "runtime_id": [
+                      42,
+                      525408,
+                      4,
+                      -665181104,
+                      530
+                    ],
+                    "framework_id": "Win32",
+                    "rectangle": {
+                      "left": 0,
+                      "top": 60,
+                      "right": 175,
+                      "bottom": 1020
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "interactions_performed": [],
+                    "children_revealed": 0,
+                    "depth": 4,
+                    "exploration_signature": "List|File|NavBarMenu|NetUIKeyboardTabElement|(42, 525408, 4, -665181104, 530)",
+                    "children": [
+                      {
+                        "control_type": "ListItem",
+                        "name": "Back",
+                        "automation_id": "FileTabButton",
+                        "class_name": "NetUISimpleButton",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -665172592,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 0,
+                          "top": 60,
+                          "right": 175,
+                          "bottom": 116
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "ListItem|Back|FileTabButton|NetUISimpleButton|(42, 525408, 4, -665172592, 530)",
+                        "children": []
+                      },
+                      {
+                        "control_type": "ListItem",
+                        "name": "Home",
+                        "automation_id": "",
+                        "class_name": "NetUIRibbonTab",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -663979952,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 0,
+                          "top": 116,
+                          "right": 175,
+                          "bottom": 166
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "ListItem|Home||NetUIRibbonTab|(42, 525408, 4, -663979952, 530)",
+                        "children": []
+                      },
+                      {
+                        "control_type": "ListItem",
+                        "name": "MS Themes",
+                        "automation_id": "",
+                        "class_name": "NetUIRibbonTab",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -663974784,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 0,
+                          "top": 166,
+                          "right": 175,
+                          "bottom": 216
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "ListItem|MS Themes||NetUIRibbonTab|(42, 525408, 4, -663974784, 530)",
+                        "children": []
+                      },
+                      {
+                        "control_type": "ListItem",
+                        "name": "Open",
+                        "automation_id": "",
+                        "class_name": "NetUIRibbonTab",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -663975328,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 0,
+                          "top": 216,
+                          "right": 175,
+                          "bottom": 266
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "ListItem|Open||NetUIRibbonTab|(42, 525408, 4, -663975328, 530)",
+                        "children": []
+                      },
+                      {
+                        "control_type": "ListItem",
+                        "name": "Share",
+                        "automation_id": "",
+                        "class_name": "NetUIOutSpaceButton",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -665282112,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 0,
+                          "top": 266,
+                          "right": 175,
+                          "bottom": 316
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "ListItem|Share||NetUIOutSpaceButton|(42, 525408, 4, -665282112, 530)",
+                        "children": []
+                      },
+                      {
+                        "control_type": "ListItem",
+                        "name": "Info",
+                        "automation_id": "",
+                        "class_name": "NetUIRibbonTab",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -663979136,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 0,
+                          "top": 336,
+                          "right": 175,
+                          "bottom": 386
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "ListItem|Info||NetUIRibbonTab|(42, 525408, 4, -663979136, 530)",
+                        "children": []
+                      },
+                      {
+                        "control_type": "ListItem",
+                        "name": "Save",
+                        "automation_id": "",
+                        "class_name": "NetUIOutSpaceButton",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -665276960,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 0,
+                          "top": 386,
+                          "right": 175,
+                          "bottom": 436
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "ListItem|Save||NetUIOutSpaceButton|(42, 525408, 4, -665276960, 530)",
+                        "children": []
+                      },
+                      {
+                        "control_type": "ListItem",
+                        "name": "Save As",
+                        "automation_id": "",
+                        "class_name": "NetUIRibbonTab",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -663981584,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 0,
+                          "top": 436,
+                          "right": 175,
+                          "bottom": 486
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "ListItem|Save As||NetUIRibbonTab|(42, 525408, 4, -663981584, 530)",
+                        "children": []
+                      },
+                      {
+                        "control_type": "ListItem",
+                        "name": "Print",
+                        "automation_id": "",
+                        "class_name": "NetUIRibbonTab",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -663978320,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 0,
+                          "top": 486,
+                          "right": 175,
+                          "bottom": 536
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "ListItem|Print||NetUIRibbonTab|(42, 525408, 4, -663978320, 530)",
+                        "children": []
+                      },
+                      {
+                        "control_type": "ListItem",
+                        "name": "Export",
+                        "automation_id": "",
+                        "class_name": "NetUIRibbonTab",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -663977776,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 0,
+                          "top": 536,
+                          "right": 175,
+                          "bottom": 586
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "ListItem|Export||NetUIRibbonTab|(42, 525408, 4, -663977776, 530)",
+                        "children": []
+                      },
+                      {
+                        "control_type": "ListItem",
+                        "name": "Close",
+                        "automation_id": "",
+                        "class_name": "NetUIOutSpaceButton",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -662912112,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 0,
+                          "top": 586,
+                          "right": 175,
+                          "bottom": 636
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "ListItem|Close||NetUIOutSpaceButton|(42, 525408, 4, -662912112, 530)",
+                        "children": []
+                      },
+                      {
+                        "control_type": "ListItem",
+                        "name": "Account",
+                        "automation_id": "",
+                        "class_name": "NetUIRibbonTab",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -663976688,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 0,
+                          "top": 900,
+                          "right": 175,
+                          "bottom": 950
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "ListItem|Account||NetUIRibbonTab|(42, 525408, 4, -663976688, 530)",
+                        "children": []
+                      },
+                      {
+                        "control_type": "ListItem",
+                        "name": "Options",
+                        "automation_id": "",
+                        "class_name": "NetUIOutSpaceButton",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -663648256,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 0,
+                          "top": 950,
+                          "right": 175,
+                          "bottom": 1000
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "ListItem|Options||NetUIOutSpaceButton|(42, 525408, 4, -663648256, 530)",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "control_type": "Pane",
+                "name": "Backstage view",
+                "automation_id": "BackstageView",
+                "class_name": "NetUIScrollViewer",
+                "process_id": 19836,
+                "runtime_id": [
+                  42,
+                  525408,
+                  4,
+                  -2079808032,
+                  530
+                ],
+                "framework_id": "Win32",
+                "rectangle": {
+                  "left": 175,
+                  "top": 60,
+                  "right": 1920,
+                  "bottom": 1020
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "interactions_performed": [],
+                "children_revealed": 0,
+                "depth": 3,
+                "exploration_signature": "Pane|Backstage view|BackstageView|NetUIScrollViewer|(42, 525408, 4, -2079808032, 530)",
+                "children": [
+                  {
+                    "control_type": "Pane",
+                    "name": "",
+                    "automation_id": "HeaderContentScrollViewerToSyncWithMainContent",
+                    "class_name": "NetUIScrollViewer",
+                    "process_id": 19836,
+                    "runtime_id": [
+                      42,
+                      525408,
+                      4,
+                      -2078835168,
+                      530
+                    ],
+                    "framework_id": "Win32",
+                    "rectangle": {
+                      "left": 175,
+                      "top": 60,
+                      "right": 1920,
+                      "bottom": 116
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "interactions_performed": [],
+                    "children_revealed": 0,
+                    "depth": 4,
+                    "exploration_signature": "Pane||HeaderContentScrollViewerToSyncWithMainContent|NetUIScrollViewer|(42, 525408, 4, -2078835168, 530)",
+                    "children": [
+                      {
+                        "control_type": "ScrollBar",
+                        "name": "",
+                        "automation_id": "",
+                        "class_name": "NetUIScrollBar",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -2141309232,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 1899,
+                          "top": 60,
+                          "right": 1920,
+                          "bottom": 116
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "ScrollBar|||NetUIScrollBar|(42, 525408, 4, -2141309232, 530)",
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "control_type": "Group",
+                    "name": "Home",
+                    "automation_id": "PlaceTabHomeContent",
+                    "class_name": "NetUIScrollViewer",
+                    "process_id": 19836,
+                    "runtime_id": [
+                      42,
+                      525408,
+                      4,
+                      -2078834768,
+                      530
+                    ],
+                    "framework_id": "Win32",
+                    "rectangle": {
+                      "left": 175,
+                      "top": 116,
+                      "right": 1920,
+                      "bottom": 1020
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "interactions_performed": [],
+                    "children_revealed": 0,
+                    "depth": 4,
+                    "exploration_signature": "Group|Home|PlaceTabHomeContent|NetUIScrollViewer|(42, 525408, 4, -2078834768, 530)",
+                    "children": [
+                      {
+                        "control_type": "Group",
+                        "name": "",
+                        "automation_id": "",
+                        "class_name": "NetUISlabContainer",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -663255104,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 175,
+                          "top": 116,
+                          "right": 1849,
+                          "bottom": 378
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "Group|||NetUISlabContainer|(42, 525408, 4, -663255104, 530)",
+                        "children": [
+                          {
+                            "control_type": "Group",
+                            "name": " ",
+                            "automation_id": "",
+                            "class_name": "NetUIElement",
+                            "process_id": 19836,
+                            "runtime_id": [
+                              42,
+                              525408,
+                              4,
+                              -663253984,
+                              530
+                            ],
+                            "framework_id": "Win32",
+                            "rectangle": {
+                              "left": 181,
+                              "top": 120,
+                              "right": 1843,
+                              "bottom": 378
+                            },
+                            "is_enabled": true,
+                            "is_visible": true,
+                            "handle": null,
+                            "interactions_performed": [],
+                            "children_revealed": 0,
+                            "depth": 6,
+                            "exploration_signature": "Group| ||NetUIElement|(42, 525408, 4, -663253984, 530)",
+                            "children": [
+                              {
+                                "control_type": "Button",
+                                "name": "New document",
+                                "automation_id": "",
+                                "class_name": "NetUISimpleButton",
+                                "process_id": 19836,
+                                "runtime_id": [
+                                  42,
+                                  525408,
+                                  4,
+                                  -623884880,
+                                  530
+                                ],
+                                "framework_id": "Win32",
+                                "rectangle": {
+                                  "left": 181,
+                                  "top": 161,
+                                  "right": 763,
+                                  "bottom": 264
+                                },
+                                "is_enabled": true,
+                                "is_visible": true,
+                                "handle": null,
+                                "interactions_performed": [],
+                                "children_revealed": 0,
+                                "depth": 7,
+                                "exploration_signature": "Button|New document||NetUISimpleButton|(42, 525408, 4, -623884880, 530)",
+                                "children": []
+                              },
+                              {
+                                "control_type": "Button",
+                                "name": "Find a Philips template",
+                                "automation_id": "",
+                                "class_name": "NetUISimpleButton",
+                                "process_id": 19836,
+                                "runtime_id": [
+                                  42,
+                                  525408,
+                                  4,
+                                  -623874800,
+                                  530
+                                ],
+                                "framework_id": "Win32",
+                                "rectangle": {
+                                  "left": 181,
+                                  "top": 268,
+                                  "right": 763,
+                                  "bottom": 371
+                                },
+                                "is_enabled": true,
+                                "is_visible": true,
+                                "handle": null,
+                                "interactions_performed": [],
+                                "children_revealed": 0,
+                                "depth": 7,
+                                "exploration_signature": "Button|Find a Philips template||NetUISimpleButton|(42, 525408, 4, -623874800, 530)",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "control_type": "Group",
+                            "name": "",
+                            "automation_id": "",
+                            "class_name": "NetUIElement",
+                            "process_id": 19836,
+                            "runtime_id": [
+                              42,
+                              525408,
+                              4,
+                              -663265856,
+                              530
+                            ],
+                            "framework_id": "Win32",
+                            "rectangle": {
+                              "left": 181,
+                              "top": 390,
+                              "right": 1843,
+                              "bottom": 397
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "interactions_performed": [],
+                            "children_revealed": 0,
+                            "depth": 6,
+                            "exploration_signature": "Group|||NetUIElement|(42, 525408, 4, -663265856, 530)",
+                            "children": []
+                          },
+                          {
+                            "control_type": "Group",
+                            "name": "",
+                            "automation_id": "",
+                            "class_name": "NetUIElement",
+                            "process_id": 19836,
+                            "runtime_id": [
+                              42,
+                              525408,
+                              4,
+                              -663264512,
+                              530
+                            ],
+                            "framework_id": "Win32",
+                            "rectangle": {
+                              "left": 181,
+                              "top": 409,
+                              "right": 1843,
+                              "bottom": 416
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "interactions_performed": [],
+                            "children_revealed": 0,
+                            "depth": 6,
+                            "exploration_signature": "Group|||NetUIElement|(42, 525408, 4, -663264512, 530)",
+                            "children": []
+                          },
+                          {
+                            "control_type": "Group",
+                            "name": "",
+                            "automation_id": "",
+                            "class_name": "NetUIElement",
+                            "process_id": 19836,
+                            "runtime_id": [
+                              42,
+                              525408,
+                              4,
+                              -663255776,
+                              530
+                            ],
+                            "framework_id": "Win32",
+                            "rectangle": {
+                              "left": 181,
+                              "top": 428,
+                              "right": 1843,
+                              "bottom": 435
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "interactions_performed": [],
+                            "children_revealed": 0,
+                            "depth": 6,
+                            "exploration_signature": "Group|||NetUIElement|(42, 525408, 4, -663255776, 530)",
+                            "children": []
+                          },
+                          {
+                            "control_type": "Group",
+                            "name": "",
+                            "automation_id": "",
+                            "class_name": "NetUIElement",
+                            "process_id": 19836,
+                            "runtime_id": [
+                              42,
+                              525408,
+                              4,
+                              -663250624,
+                              530
+                            ],
+                            "framework_id": "Win32",
+                            "rectangle": {
+                              "left": 181,
+                              "top": 447,
+                              "right": 1843,
+                              "bottom": 454
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "interactions_performed": [],
+                            "children_revealed": 0,
+                            "depth": 6,
+                            "exploration_signature": "Group|||NetUIElement|(42, 525408, 4, -663250624, 530)",
+                            "children": []
+                          },
+                          {
+                            "control_type": "Group",
+                            "name": "",
+                            "automation_id": "",
+                            "class_name": "NetUIElement",
+                            "process_id": 19836,
+                            "runtime_id": [
+                              42,
+                              525408,
+                              4,
+                              -663249952,
+                              530
+                            ],
+                            "framework_id": "Win32",
+                            "rectangle": {
+                              "left": 181,
+                              "top": 466,
+                              "right": 1843,
+                              "bottom": 473
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "interactions_performed": [],
+                            "children_revealed": 0,
+                            "depth": 6,
+                            "exploration_signature": "Group|||NetUIElement|(42, 525408, 4, -663249952, 530)",
+                            "children": []
+                          },
+                          {
+                            "control_type": "Group",
+                            "name": "",
+                            "automation_id": "",
+                            "class_name": "NetUIElement",
+                            "process_id": 19836,
+                            "runtime_id": [
+                              42,
+                              525408,
+                              4,
+                              -663251968,
+                              530
+                            ],
+                            "framework_id": "Win32",
+                            "rectangle": {
+                              "left": 181,
+                              "top": 485,
+                              "right": 1843,
+                              "bottom": 492
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "interactions_performed": [],
+                            "children_revealed": 0,
+                            "depth": 6,
+                            "exploration_signature": "Group|||NetUIElement|(42, 525408, 4, -663251968, 530)",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "control_type": "Group",
+                        "name": "Search",
+                        "automation_id": "",
+                        "class_name": "NetUISlabContainer",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -663251072,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 175,
+                          "top": 378,
+                          "right": 1849,
+                          "bottom": 418
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "Group|Search||NetUISlabContainer|(42, 525408, 4, -663251072, 530)",
+                        "children": [
+                          {
+                            "control_type": "Edit",
+                            "name": "Search",
+                            "automation_id": "HomePageSearchBox",
+                            "class_name": "",
+                            "process_id": 19836,
+                            "runtime_id": [
+                              42,
+                              525408,
+                              4,
+                              -2039072624,
+                              530
+                            ],
+                            "framework_id": "",
+                            "rectangle": {
+                              "left": 301,
+                              "top": 388,
+                              "right": 809,
+                              "bottom": 408
+                            },
+                            "is_enabled": true,
+                            "is_visible": true,
+                            "handle": null,
+                            "interactions_performed": [],
+                            "children_revealed": 0,
+                            "depth": 6,
+                            "exploration_signature": "Edit|Search|HomePageSearchBox||(42, 525408, 4, -2039072624, 530)",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "control_type": "Group",
+                        "name": "Open",
+                        "automation_id": "GroupRecentDocuments",
+                        "class_name": "NetUISlabContainer",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -663278848,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 175,
+                          "top": 428,
+                          "right": 1849,
+                          "bottom": 576
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "Group|Open|GroupRecentDocuments|NetUISlabContainer|(42, 525408, 4, -663278848, 530)",
+                        "children": [
+                          {
+                            "control_type": "Tab",
+                            "name": "",
+                            "automation_id": "",
+                            "class_name": "NetUIPanViewer",
+                            "process_id": 19836,
+                            "runtime_id": [
+                              42,
+                              525408,
+                              4,
+                              -1598643120,
+                              530
+                            ],
+                            "framework_id": "Win32",
+                            "rectangle": {
+                              "left": 225,
+                              "top": 443,
+                              "right": 1849,
+                              "bottom": 487
+                            },
+                            "is_enabled": true,
+                            "is_visible": true,
+                            "handle": null,
+                            "interactions_performed": [],
+                            "children_revealed": 0,
+                            "depth": 6,
+                            "exploration_signature": "Tab|||NetUIPanViewer|(42, 525408, 4, -1598643120, 530)",
+                            "children": [
+                              {
+                                "control_type": "TabItem",
+                                "name": "Recent",
+                                "automation_id": "",
+                                "class_name": "NetUITabHeader",
+                                "process_id": 19836,
+                                "runtime_id": [
+                                  42,
+                                  525408,
+                                  4,
+                                  -665352560,
+                                  530
+                                ],
+                                "framework_id": "Win32",
+                                "rectangle": {
+                                  "left": 225,
+                                  "top": 448,
+                                  "right": 305,
+                                  "bottom": 482
+                                },
+                                "is_enabled": true,
+                                "is_visible": true,
+                                "handle": null,
+                                "interactions_performed": [
+                                  "expanded/activated"
+                                ],
+                                "children_revealed": 0,
+                                "depth": 7,
+                                "exploration_signature": "TabItem|Recent||NetUITabHeader|(42, 525408, 4, -665352560, 530)",
+                                "children": []
+                              },
+                              {
+                                "control_type": "TabItem",
+                                "name": "Favorites",
+                                "automation_id": "",
+                                "class_name": "NetUITabHeader",
+                                "process_id": 19836,
+                                "runtime_id": [
+                                  42,
+                                  525408,
+                                  4,
+                                  -665351024,
+                                  530
+                                ],
+                                "framework_id": "Win32",
+                                "rectangle": {
+                                  "left": 305,
+                                  "top": 448,
+                                  "right": 412,
+                                  "bottom": 482
+                                },
+                                "is_enabled": true,
+                                "is_visible": true,
+                                "handle": null,
+                                "interactions_performed": [
+                                  "expanded/activated"
+                                ],
+                                "children_revealed": 0,
+                                "depth": 7,
+                                "exploration_signature": "TabItem|Favorites||NetUITabHeader|(42, 525408, 4, -665351024, 530)",
+                                "children": []
+                              },
+                              {
+                                "control_type": "TabItem",
+                                "name": "Shared with Me",
+                                "automation_id": "",
+                                "class_name": "NetUITabHeader",
+                                "process_id": 19836,
+                                "runtime_id": [
+                                  42,
+                                  525408,
+                                  4,
+                                  -665352048,
+                                  530
+                                ],
+                                "framework_id": "Win32",
+                                "rectangle": {
+                                  "left": 412,
+                                  "top": 448,
+                                  "right": 565,
+                                  "bottom": 482
+                                },
+                                "is_enabled": true,
+                                "is_visible": true,
+                                "handle": null,
+                                "interactions_performed": [
+                                  "expanded/activated"
+                                ],
+                                "children_revealed": 0,
+                                "depth": 7,
+                                "exploration_signature": "TabItem|Shared with Me||NetUITabHeader|(42, 525408, 4, -665352048, 530)",
+                                "children": []
+                              }
+                            ]
+                          },
+                          {
+                            "control_type": "Text",
+                            "name": "Documents shared with you will appear here.",
+                            "automation_id": "",
+                            "class_name": "NetUILabel",
+                            "process_id": 19836,
+                            "runtime_id": [
+                              42,
+                              525408,
+                              4,
+                              -624014688,
+                              530
+                            ],
+                            "framework_id": "Win32",
+                            "rectangle": {
+                              "left": 225,
+                              "top": 502,
+                              "right": 525,
+                              "bottom": 522
+                            },
+                            "is_enabled": true,
+                            "is_visible": true,
+                            "handle": null,
+                            "interactions_performed": [],
+                            "children_revealed": 0,
+                            "depth": 6,
+                            "exploration_signature": "Text|Documents shared with you will appear here.||NetUILabel|(42, 525408, 4, -624014688, 530)",
+                            "children": []
+                          },
+                          {
+                            "control_type": "Hyperlink",
+                            "name": "More documents",
+                            "automation_id": "",
+                            "class_name": "NetUISimpleButton",
+                            "process_id": 19836,
+                            "runtime_id": [
+                              42,
+                              525408,
+                              4,
+                              -624004384,
+                              530
+                            ],
+                            "framework_id": "Win32",
+                            "rectangle": {
+                              "left": 1696,
+                              "top": 537,
+                              "right": 1849,
+                              "bottom": 561
+                            },
+                            "is_enabled": true,
+                            "is_visible": true,
+                            "handle": null,
+                            "interactions_performed": [],
+                            "children_revealed": 0,
+                            "depth": 6,
+                            "exploration_signature": "Hyperlink|More documents||NetUISimpleButton|(42, 525408, 4, -624004384, 530)",
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "control_type": "Group",
+                        "name": "",
+                        "automation_id": "",
+                        "class_name": "NetUISlabContainer",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -624014464,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 175,
+                          "top": 576,
+                          "right": 1849,
+                          "bottom": 684
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "Group|||NetUISlabContainer|(42, 525408, 4, -624014464, 530)",
+                        "children": []
+                      },
+                      {
+                        "control_type": "Group",
+                        "name": "",
+                        "automation_id": "",
+                        "class_name": "NetUISlabContainer",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -624011328,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 175,
+                          "top": 684,
+                          "right": 1849,
+                          "bottom": 791
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "Group|||NetUISlabContainer|(42, 525408, 4, -624011328, 530)",
+                        "children": []
+                      },
+                      {
+                        "control_type": "Group",
+                        "name": "",
+                        "automation_id": "",
+                        "class_name": "NetUISlabContainer",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -624016480,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 175,
+                          "top": 791,
+                          "right": 1849,
+                          "bottom": 898
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "Group|||NetUISlabContainer|(42, 525408, 4, -624016480, 530)",
+                        "children": []
+                      },
+                      {
+                        "control_type": "Group",
+                        "name": "",
+                        "automation_id": "",
+                        "class_name": "NetUISlabContainer",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -624001248,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 175,
+                          "top": 898,
+                          "right": 1849,
+                          "bottom": 1005
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "Group|||NetUISlabContainer|(42, 525408, 4, -624001248, 530)",
+                        "children": []
+                      },
+                      {
+                        "control_type": "ScrollBar",
+                        "name": "",
+                        "automation_id": "",
+                        "class_name": "NetUIScrollBar",
+                        "process_id": 19836,
+                        "runtime_id": [
+                          42,
+                          525408,
+                          4,
+                          -2141311152,
+                          530
+                        ],
+                        "framework_id": "Win32",
+                        "rectangle": {
+                          "left": 1899,
+                          "top": 116,
+                          "right": 1920,
+                          "bottom": 1020
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "ScrollBar|||NetUIScrollBar|(42, 525408, 4, -2141311152, 530)",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "control_type": "TitleBar",
+        "name": "",
+        "automation_id": "",
+        "class_name": "",
+        "process_id": 19836,
+        "runtime_id": [
+          42,
+          655498,
+          3,
+          -2147483647,
+          655498,
+          -2,
+          0
+        ],
+        "framework_id": "",
+        "rectangle": {
+          "left": 0,
+          "top": -6,
+          "right": 1920,
+          "bottom": 0
+        },
+        "is_enabled": true,
+        "is_visible": true,
+        "handle": null,
+        "interactions_performed": [],
+        "children_revealed": 0,
+        "depth": 1,
+        "exploration_signature": "TitleBar||||(42, 655498, 3, -2147483647, 655498, -2, 0)",
+        "children": [
+          {
+            "control_type": "MenuBar",
+            "name": "System",
+            "automation_id": "MenuBar",
+            "class_name": "",
+            "process_id": 19836,
+            "runtime_id": [
+              42,
+              655498,
+              3,
+              -2147483646,
+              19836,
+              65858,
+              0
+            ],
+            "framework_id": "",
+            "rectangle": {
+              "left": 0,
+              "top": 0,
+              "right": 28,
+              "bottom": 28
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": null,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "MenuBar|System|MenuBar||(42, 655498, 3, -2147483646, 19836, 65858, 0)",
+            "children": [
+              {
+                "control_type": "MenuItem",
+                "name": "System",
+                "automation_id": "",
+                "class_name": "",
+                "process_id": 19836,
+                "runtime_id": [
+                  42,
+                  655498,
+                  3,
+                  -2147483646,
+                  19836,
+                  65858,
+                  1
+                ],
+                "framework_id": "",
+                "rectangle": {
+                  "left": 0,
+                  "top": 0,
+                  "right": 28,
+                  "bottom": 28
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "interactions_performed": [
+                  "expanded/activated"
+                ],
+                "children_revealed": 0,
+                "depth": 3,
+                "exploration_signature": "MenuItem|System|||(42, 655498, 3, -2147483646, 19836, 65858, 1)",
+                "children": []
+              }
+            ]
+          },
+          {
+            "control_type": "Button",
+            "name": "Minimize",
+            "automation_id": "",
+            "class_name": "",
+            "process_id": 19836,
+            "runtime_id": [
+              42,
+              655498,
+              3,
+              -2147483647,
+              655498,
+              -2,
+              2
+            ],
+            "framework_id": "",
+            "rectangle": {
+              "left": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0
+            },
+            "is_enabled": true,
+            "is_visible": false,
+            "handle": null,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Button|Minimize|||(42, 655498, 3, -2147483647, 655498, -2, 2)",
+            "children": []
+          },
+          {
+            "control_type": "Button",
+            "name": "Restore",
+            "automation_id": "",
+            "class_name": "",
+            "process_id": 19836,
+            "runtime_id": [
+              42,
+              655498,
+              3,
+              -2147483647,
+              655498,
+              -2,
+              3
+            ],
+            "framework_id": "",
+            "rectangle": {
+              "left": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0
+            },
+            "is_enabled": true,
+            "is_visible": false,
+            "handle": null,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Button|Restore|||(42, 655498, 3, -2147483647, 655498, -2, 3)",
+            "children": []
+          },
+          {
+            "control_type": "Button",
+            "name": "Close",
+            "automation_id": "",
+            "class_name": "",
+            "process_id": 19836,
+            "runtime_id": [
+              42,
+              655498,
+              3,
+              -2147483647,
+              655498,
+              -2,
+              5
+            ],
+            "framework_id": "",
+            "rectangle": {
+              "left": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0
+            },
+            "is_enabled": true,
+            "is_visible": false,
+            "handle": null,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Button|Close|||(42, 655498, 3, -2147483647, 655498, -2, 5)",
+            "children": []
+          }
+        ]
+      }
+    ]
+  }
+}

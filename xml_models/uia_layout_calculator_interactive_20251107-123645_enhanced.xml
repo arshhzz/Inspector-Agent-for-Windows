@@ -1,0 +1,1164 @@
+<?xml version="1.0" ?>
+<test_automation_model version="2.0" generator="Enhanced Inspector JSON to Test Model Converter" generated_at="2025-11-10T10:56:13.328563">
+  <metadata>
+    <basic_info application="calculator" timestamp="20251107-123645" exploration_mode="interactive"/>
+    <exploration_stats total_interactions_performed="32" exploration_complete="True"/>
+    <element_distribution>
+      <element_type name="Button" count="37" percentage="44.6%"/>
+      <element_type name="Custom" count="1" percentage="1.2%"/>
+      <element_type name="Group" count="8" percentage="9.6%"/>
+      <element_type name="ListItem" count="19" percentage="22.9%"/>
+      <element_type name="MenuBar" count="1" percentage="1.2%"/>
+      <element_type name="MenuItem" count="1" percentage="1.2%"/>
+      <element_type name="Pane" count="3" percentage="3.6%"/>
+      <element_type name="ScrollBar" count="1" percentage="1.2%"/>
+      <element_type name="Text" count="7" percentage="8.4%"/>
+      <element_type name="Window" count="5" percentage="6.0%"/>
+    </element_distribution>
+  </metadata>
+  <ui_hierarchy>
+    <ui_element id="0" type="Window" depth="0" class_path="calculator" section="window_controls" name="Calculator" clean_name="calculator" camel_case="calculator" pascal_case="Calculator" interactive="False">
+      <properties control_type="Window" name="Calculator" automation_id="" class_name="ApplicationFrameWindow" process_id="24024" runtime_id="[42, 658754]" framework_id="Win32" is_enabled="True" is_visible="True" handle="658754" depth="0">
+        <rectangle left="50" top="0" right="468" bottom="675"/>
+      </properties>
+      <locators>
+        <locator strategy="name" xpath="//*[@Name=&quot;Calculator&quot;]" css="[name=&quot;Calculator&quot;]" priority="2" reliability="medium"/>
+        <locator strategy="class" xpath="//*[@ClassName=&quot;ApplicationFrameWindow&quot;]" css=".ApplicationFrameWindow" priority="4" reliability="low"/>
+        <locator strategy="control_type" xpath="//*[@ControlType=&quot;Window&quot;]" css="[control-type=&quot;Window&quot;]" priority="5" reliability="very_low"/>
+      </locators>
+      <children>
+        <ui_element id="1" type="Window" depth="1" class_path="calculator.calculator" section="window_controls" name="Calculator" clean_name="calculator" camel_case="calculator" pascal_case="Calculator" automation_id="TitleBar" interactive="False">
+          <properties control_type="Window" name="Calculator" automation_id="TitleBar" class_name="ApplicationFrameTitleBarWindow" process_id="24024" runtime_id="[42, 724274]" framework_id="Win32" is_enabled="True" is_visible="True" handle="724274" depth="1">
+            <rectangle left="226" top="1" right="459" bottom="41"/>
+          </properties>
+          <locators>
+            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;TitleBar&quot;]" css="[automation-id=&quot;TitleBar&quot;]" priority="1" reliability="high"/>
+            <locator strategy="name" xpath="//*[@Name=&quot;Calculator&quot;]" css="[name=&quot;Calculator&quot;]" priority="2" reliability="medium"/>
+            <locator strategy="combined" xpath="//*[@AutomationId=&quot;TitleBar&quot; and @Name=&quot;Calculator&quot;]" css="[automation-id=&quot;TitleBar&quot;][name=&quot;Calculator&quot;]" priority="1" reliability="very_high"/>
+            <locator strategy="class" xpath="//*[@ClassName=&quot;ApplicationFrameTitleBarWindow&quot;]" css=".ApplicationFrameTitleBarWindow" priority="4" reliability="low"/>
+            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Window&quot;]" css="[control-type=&quot;Window&quot;]" priority="5" reliability="very_low"/>
+          </locators>
+          <children>
+            <ui_element id="2" type="MenuBar" depth="2" class_path="calculator.calculator.system" section="navigation" name="System" clean_name="system" camel_case="system" pascal_case="System" automation_id="SystemMenuBar" interactive="False">
+              <properties control_type="MenuBar" name="System" automation_id="SystemMenuBar" class_name="" process_id="24024" runtime_id="[42, 724274, 4, 0]" framework_id="" is_enabled="True" is_visible="True" depth="2">
+                <rectangle left="0" top="0" right="0" bottom="0"/>
+              </properties>
+              <locators>
+                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;SystemMenuBar&quot;]" css="[automation-id=&quot;SystemMenuBar&quot;]" priority="1" reliability="high"/>
+                <locator strategy="name" xpath="//*[@Name=&quot;System&quot;]" css="[name=&quot;System&quot;]" priority="2" reliability="medium"/>
+                <locator strategy="combined" xpath="//*[@AutomationId=&quot;SystemMenuBar&quot; and @Name=&quot;System&quot;]" css="[automation-id=&quot;SystemMenuBar&quot;][name=&quot;System&quot;]" priority="1" reliability="very_high"/>
+                <locator strategy="control_type" xpath="//*[@ControlType=&quot;MenuBar&quot;]" css="[control-type=&quot;MenuBar&quot;]" priority="5" reliability="very_low"/>
+              </locators>
+              <children>
+                <ui_element id="3" type="MenuItem" depth="3" class_path="calculator.calculator.system" section="general_controls" name="System" clean_name="system" camel_case="system" pascal_case="System" interactive="True">
+                  <properties control_type="MenuItem" name="System" automation_id="" class_name="" process_id="24024" runtime_id="[42, 724274, 4, 65535]" framework_id="" is_enabled="True" is_visible="True" depth="3">
+                    <rectangle left="0" top="0" right="0" bottom="0"/>
+                  </properties>
+                  <locators>
+                    <locator strategy="name" xpath="//*[@Name=&quot;System&quot;]" css="[name=&quot;System&quot;]" priority="2" reliability="medium"/>
+                    <locator strategy="control_type" xpath="//*[@ControlType=&quot;MenuItem&quot;]" css="[control-type=&quot;MenuItem&quot;]" priority="5" reliability="very_low"/>
+                  </locators>
+                </ui_element>
+              </children>
+            </ui_element>
+            <ui_element id="4" type="Button" depth="2" class_path="calculator.calculator" section="general_controls" name="Minimize Calculator" clean_name="minimize_calculator" camel_case="minimizeCalculator" pascal_case="MinimizeCalculator" automation_id="Minimize" interactive="True">
+              <properties control_type="Button" name="Minimize Calculator" automation_id="Minimize" class_name="" process_id="24024" runtime_id="[42, 724274, 4, 1]" framework_id="" is_enabled="True" is_visible="True" depth="2">
+                <rectangle left="288" top="1" right="345" bottom="41"/>
+              </properties>
+              <test_actions>
+                <action method="click"/>
+                <action method="verify_enabled"/>
+                <action method="verify_text"/>
+              </test_actions>
+              <locators>
+                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Minimize&quot;]" css="[automation-id=&quot;Minimize&quot;]" priority="1" reliability="high"/>
+                <locator strategy="name" xpath="//*[@Name=&quot;Minimize Calculator&quot;]" css="[name=&quot;Minimize Calculator&quot;]" priority="2" reliability="medium"/>
+                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Minimize&quot; and @Name=&quot;Minimize Calculator&quot;]" css="[automation-id=&quot;Minimize&quot;][name=&quot;Minimize Calculator&quot;]" priority="1" reliability="very_high"/>
+                <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+              </locators>
+            </ui_element>
+            <ui_element id="5" type="Button" depth="2" class_path="calculator.calculator" section="general_controls" name="Maximize Calculator" clean_name="maximize_calculator" camel_case="maximizeCalculator" pascal_case="MaximizeCalculator" automation_id="Maximize" interactive="True">
+              <properties control_type="Button" name="Maximize Calculator" automation_id="Maximize" class_name="" process_id="24024" runtime_id="[42, 724274, 4, 2]" framework_id="" is_enabled="True" is_visible="True" depth="2">
+                <rectangle left="345" top="1" right="402" bottom="41"/>
+              </properties>
+              <test_actions>
+                <action method="click"/>
+                <action method="verify_enabled"/>
+                <action method="verify_text"/>
+              </test_actions>
+              <locators>
+                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Maximize&quot;]" css="[automation-id=&quot;Maximize&quot;]" priority="1" reliability="high"/>
+                <locator strategy="name" xpath="//*[@Name=&quot;Maximize Calculator&quot;]" css="[name=&quot;Maximize Calculator&quot;]" priority="2" reliability="medium"/>
+                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Maximize&quot; and @Name=&quot;Maximize Calculator&quot;]" css="[automation-id=&quot;Maximize&quot;][name=&quot;Maximize Calculator&quot;]" priority="1" reliability="very_high"/>
+                <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+              </locators>
+            </ui_element>
+            <ui_element id="6" type="Button" depth="2" class_path="calculator.calculator" section="general_controls" name="Close Calculator" clean_name="close_calculator" camel_case="closeCalculator" pascal_case="CloseCalculator" automation_id="Close" interactive="True">
+              <properties control_type="Button" name="Close Calculator" automation_id="Close" class_name="" process_id="24024" runtime_id="[42, 724274, 4, 3]" framework_id="" is_enabled="True" is_visible="True" depth="2">
+                <rectangle left="402" top="1" right="459" bottom="41"/>
+              </properties>
+              <test_actions>
+                <action method="click"/>
+                <action method="verify_enabled"/>
+                <action method="verify_text"/>
+              </test_actions>
+              <locators>
+                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Close&quot;]" css="[automation-id=&quot;Close&quot;]" priority="1" reliability="high"/>
+                <locator strategy="name" xpath="//*[@Name=&quot;Close Calculator&quot;]" css="[name=&quot;Close Calculator&quot;]" priority="2" reliability="medium"/>
+                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Close&quot; and @Name=&quot;Close Calculator&quot;]" css="[automation-id=&quot;Close&quot;][name=&quot;Close Calculator&quot;]" priority="1" reliability="very_high"/>
+                <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+              </locators>
+            </ui_element>
+          </children>
+        </ui_element>
+        <ui_element id="7" type="Window" depth="1" class_path="calculator.calculator" section="window_controls" name="Calculator" clean_name="calculator" camel_case="calculator" pascal_case="Calculator" interactive="False">
+          <properties control_type="Window" name="Calculator" automation_id="" class_name="Windows.UI.Core.CoreWindow" process_id="16056" runtime_id="[42, 3279422]" framework_id="XAML" is_enabled="True" is_visible="True" handle="3279422" depth="1">
+            <rectangle left="59" top="1" right="459" bottom="666"/>
+          </properties>
+          <locators>
+            <locator strategy="name" xpath="//*[@Name=&quot;Calculator&quot;]" css="[name=&quot;Calculator&quot;]" priority="2" reliability="medium"/>
+            <locator strategy="class" xpath="//*[@ClassName=&quot;Windows.UI.Core.CoreWindow&quot;]" css=".Windows.UI.Core.CoreWindow" priority="4" reliability="low"/>
+            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Window&quot;]" css="[control-type=&quot;Window&quot;]" priority="5" reliability="very_low"/>
+          </locators>
+          <children>
+            <ui_element id="8" type="Window" depth="2" class_path="calculator.calculator.pop_up" section="window_controls" name="Pop-up" clean_name="pop_up" camel_case="popUp" pascal_case="PopUp" interactive="False">
+              <properties control_type="Window" name="Pop-up" automation_id="" class_name="Popup" process_id="16056" runtime_id="[42, 3279422, 4, 81]" framework_id="XAML" is_enabled="True" is_visible="True" depth="2">
+                <rectangle left="59" top="1" right="459" bottom="41"/>
+              </properties>
+              <locators>
+                <locator strategy="name" xpath="//*[@Name=&quot;Pop-up&quot;]" css="[name=&quot;Pop-up&quot;]" priority="2" reliability="medium"/>
+                <locator strategy="class" xpath="//*[@ClassName=&quot;Popup&quot;]" css=".Popup" priority="4" reliability="low"/>
+                <locator strategy="control_type" xpath="//*[@ControlType=&quot;Window&quot;]" css="[control-type=&quot;Window&quot;]" priority="5" reliability="very_low"/>
+              </locators>
+            </ui_element>
+            <ui_element id="9" type="Text" depth="2" class_path="calculator.calculator" section="general_controls" name="Calculator" clean_name="calculator" camel_case="calculator" pascal_case="Calculator" automation_id="AppName" interactive="False">
+              <properties control_type="Text" name="Calculator" automation_id="AppName" class_name="TextBlock" process_id="16056" runtime_id="[42, 3279422, 4, 2]" framework_id="XAML" is_enabled="True" is_visible="True" depth="2">
+                <rectangle left="119" top="11" right="188" bottom="31"/>
+              </properties>
+              <locators>
+                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;AppName&quot;]" css="[automation-id=&quot;AppName&quot;]" priority="1" reliability="high"/>
+                <locator strategy="name" xpath="//*[@Name=&quot;Calculator&quot;]" css="[name=&quot;Calculator&quot;]" priority="2" reliability="medium"/>
+                <locator strategy="combined" xpath="//*[@AutomationId=&quot;AppName&quot; and @Name=&quot;Calculator&quot;]" css="[automation-id=&quot;AppName&quot;][name=&quot;Calculator&quot;]" priority="1" reliability="very_high"/>
+                <locator strategy="class" xpath="//*[@ClassName=&quot;TextBlock&quot;]" css=".TextBlock" priority="4" reliability="low"/>
+                <locator strategy="control_type" xpath="//*[@ControlType=&quot;Text&quot;]" css="[control-type=&quot;Text&quot;]" priority="5" reliability="very_low"/>
+              </locators>
+            </ui_element>
+            <ui_element id="10" type="Custom" depth="2" class_path="calculator.calculator.navview" section="navigation" automation_id="NavView" interactive="False">
+              <properties control_type="Custom" name="" automation_id="NavView" class_name="" process_id="16056" runtime_id="[42, 3279422, 4, 3]" framework_id="XAML" is_enabled="True" is_visible="True" depth="2">
+                <rectangle left="59" top="41" right="459" bottom="666"/>
+              </properties>
+              <locators>
+                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;NavView&quot;]" css="[automation-id=&quot;NavView&quot;]" priority="1" reliability="high"/>
+                <locator strategy="control_type" xpath="//*[@ControlType=&quot;Custom&quot;]" css="[control-type=&quot;Custom&quot;]" priority="5" reliability="very_low"/>
+              </locators>
+              <children>
+                <ui_element id="11" type="Button" depth="3" class_path="calculator.calculator.navview" section="navigation" name="Close Navigation" clean_name="close_navigation" camel_case="closeNavigation" pascal_case="CloseNavigation" automation_id="TogglePaneButton" interactive="True">
+                  <properties control_type="Button" name="Close Navigation" automation_id="TogglePaneButton" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 4]" framework_id="XAML" is_enabled="True" is_visible="True" depth="3">
+                    <rectangle left="64" top="49" right="114" bottom="94"/>
+                  </properties>
+                  <test_actions>
+                    <action method="click"/>
+                    <action method="verify_enabled"/>
+                    <action method="verify_text"/>
+                  </test_actions>
+                  <locators>
+                    <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;TogglePaneButton&quot;]" css="[automation-id=&quot;TogglePaneButton&quot;]" priority="1" reliability="high"/>
+                    <locator strategy="name" xpath="//*[@Name=&quot;Close Navigation&quot;]" css="[name=&quot;Close Navigation&quot;]" priority="2" reliability="medium"/>
+                    <locator strategy="combined" xpath="//*[@AutomationId=&quot;TogglePaneButton&quot; and @Name=&quot;Close Navigation&quot;]" css="[automation-id=&quot;TogglePaneButton&quot;][name=&quot;Close Navigation&quot;]" priority="1" reliability="very_high"/>
+                    <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                    <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                  </locators>
+                  <children>
+                    <ui_element id="12" type="Text" depth="4" class_path="calculator.calculator.navview" section="general_controls" automation_id="PaneTitleTextBlock" interactive="False">
+                      <properties control_type="Text" name="" automation_id="PaneTitleTextBlock" class_name="TextBlock" process_id="16056" runtime_id="[42, 3279422, 4, 8]" framework_id="XAML" is_enabled="True" is_visible="False" depth="4">
+                        <rectangle left="0" top="0" right="0" bottom="0"/>
+                      </properties>
+                      <locators>
+                        <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;PaneTitleTextBlock&quot;]" css="[automation-id=&quot;PaneTitleTextBlock&quot;]" priority="1" reliability="high"/>
+                        <locator strategy="class" xpath="//*[@ClassName=&quot;TextBlock&quot;]" css=".TextBlock" priority="4" reliability="low"/>
+                        <locator strategy="control_type" xpath="//*[@ControlType=&quot;Text&quot;]" css="[control-type=&quot;Text&quot;]" priority="5" reliability="very_low"/>
+                      </locators>
+                    </ui_element>
+                  </children>
+                </ui_element>
+                <ui_element id="13" type="Window" depth="3" class_path="calculator.calculator.navview.paneroot" section="window_controls" automation_id="PaneRoot" interactive="False">
+                  <properties control_type="Window" name="" automation_id="PaneRoot" class_name="SplitViewPane" process_id="16056" runtime_id="[42, 3279422, 4, 82]" framework_id="XAML" is_enabled="True" is_visible="False" depth="3">
+                    <rectangle left="0" top="0" right="0" bottom="0"/>
+                  </properties>
+                  <locators>
+                    <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;PaneRoot&quot;]" css="[automation-id=&quot;PaneRoot&quot;]" priority="1" reliability="high"/>
+                    <locator strategy="class" xpath="//*[@ClassName=&quot;SplitViewPane&quot;]" css=".SplitViewPane" priority="4" reliability="low"/>
+                    <locator strategy="control_type" xpath="//*[@ControlType=&quot;Window&quot;]" css="[control-type=&quot;Window&quot;]" priority="5" reliability="very_low"/>
+                  </locators>
+                  <children>
+                    <ui_element id="14" type="Pane" depth="4" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer" section="navigation" automation_id="MenuItemsScrollViewer" interactive="False">
+                      <properties control_type="Pane" name="" automation_id="MenuItemsScrollViewer" class_name="ScrollViewer" process_id="16056" runtime_id="[42, 3279422, 4, 84]" framework_id="XAML" is_enabled="True" is_visible="False" depth="4">
+                        <rectangle left="0" top="0" right="0" bottom="0"/>
+                      </properties>
+                      <locators>
+                        <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;MenuItemsScrollViewer&quot;]" css="[automation-id=&quot;MenuItemsScrollViewer&quot;]" priority="1" reliability="high"/>
+                        <locator strategy="class" xpath="//*[@ClassName=&quot;ScrollViewer&quot;]" css=".ScrollViewer" priority="4" reliability="low"/>
+                        <locator strategy="control_type" xpath="//*[@ControlType=&quot;Pane&quot;]" css="[control-type=&quot;Pane&quot;]" priority="5" reliability="very_low"/>
+                      </locators>
+                      <children>
+                        <ui_element id="15" type="Group" depth="5" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="navigation" automation_id="MenuItemsHost" interactive="False">
+                          <properties control_type="Group" name="" automation_id="MenuItemsHost" class_name="" process_id="16056" runtime_id="[42, 3279422, 4, 86]" framework_id="XAML" is_enabled="True" is_visible="False" depth="5">
+                            <rectangle left="0" top="0" right="0" bottom="0"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;MenuItemsHost&quot;]" css="[automation-id=&quot;MenuItemsHost&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Group&quot;]" css="[control-type=&quot;Group&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                          <children>
+                            <ui_element id="16" type="Text" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Calculator" clean_name="calculator" camel_case="calculator" pascal_case="Calculator" automation_id="HeaderText" interactive="False">
+                              <properties control_type="Text" name="Calculator" automation_id="HeaderText" class_name="TextBlock" process_id="16056" runtime_id="[42, 3279422, 4, 88]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;HeaderText&quot;]" css="[automation-id=&quot;HeaderText&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Calculator&quot;]" css="[name=&quot;Calculator&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;HeaderText&quot; and @Name=&quot;Calculator&quot;]" css="[automation-id=&quot;HeaderText&quot;][name=&quot;Calculator&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;TextBlock&quot;]" css=".TextBlock" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;Text&quot;]" css="[control-type=&quot;Text&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                            <ui_element id="17" type="ListItem" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Standard Calculator" clean_name="standard_calculator" camel_case="standardCalculator" pascal_case="StandardCalculator" automation_id="Standard" interactive="False">
+                              <properties control_type="ListItem" name="Standard Calculator" automation_id="Standard" class_name="Microsoft.UI.Xaml.Controls.NavigationViewItem" process_id="16056" runtime_id="[42, 3279422, 4, 90]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Standard&quot;]" css="[automation-id=&quot;Standard&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Standard Calculator&quot;]" css="[name=&quot;Standard Calculator&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Standard&quot; and @Name=&quot;Standard Calculator&quot;]" css="[automation-id=&quot;Standard&quot;][name=&quot;Standard Calculator&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;Microsoft.UI.Xaml.Controls.NavigationViewItem&quot;]" css=".Microsoft.UI.Xaml.Controls.NavigationViewItem" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;ListItem&quot;]" css="[control-type=&quot;ListItem&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                            <ui_element id="18" type="ListItem" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Scientific Calculator" clean_name="scientific_calculator" camel_case="scientificCalculator" pascal_case="ScientificCalculator" automation_id="Scientific" interactive="False">
+                              <properties control_type="ListItem" name="Scientific Calculator" automation_id="Scientific" class_name="Microsoft.UI.Xaml.Controls.NavigationViewItem" process_id="16056" runtime_id="[42, 3279422, 4, 91]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Scientific&quot;]" css="[automation-id=&quot;Scientific&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Scientific Calculator&quot;]" css="[name=&quot;Scientific Calculator&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Scientific&quot; and @Name=&quot;Scientific Calculator&quot;]" css="[automation-id=&quot;Scientific&quot;][name=&quot;Scientific Calculator&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;Microsoft.UI.Xaml.Controls.NavigationViewItem&quot;]" css=".Microsoft.UI.Xaml.Controls.NavigationViewItem" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;ListItem&quot;]" css="[control-type=&quot;ListItem&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                            <ui_element id="19" type="ListItem" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Graphing Calculator" clean_name="graphing_calculator" camel_case="graphingCalculator" pascal_case="GraphingCalculator" automation_id="Graphing" interactive="False">
+                              <properties control_type="ListItem" name="Graphing Calculator" automation_id="Graphing" class_name="Microsoft.UI.Xaml.Controls.NavigationViewItem" process_id="16056" runtime_id="[42, 3279422, 4, 92]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Graphing&quot;]" css="[automation-id=&quot;Graphing&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Graphing Calculator&quot;]" css="[name=&quot;Graphing Calculator&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Graphing&quot; and @Name=&quot;Graphing Calculator&quot;]" css="[automation-id=&quot;Graphing&quot;][name=&quot;Graphing Calculator&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;Microsoft.UI.Xaml.Controls.NavigationViewItem&quot;]" css=".Microsoft.UI.Xaml.Controls.NavigationViewItem" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;ListItem&quot;]" css="[control-type=&quot;ListItem&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                            <ui_element id="20" type="ListItem" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Programmer Calculator" clean_name="programmer_calculator" camel_case="programmerCalculator" pascal_case="ProgrammerCalculator" automation_id="Programmer" interactive="False">
+                              <properties control_type="ListItem" name="Programmer Calculator" automation_id="Programmer" class_name="Microsoft.UI.Xaml.Controls.NavigationViewItem" process_id="16056" runtime_id="[42, 3279422, 4, 93]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Programmer&quot;]" css="[automation-id=&quot;Programmer&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Programmer Calculator&quot;]" css="[name=&quot;Programmer Calculator&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Programmer&quot; and @Name=&quot;Programmer Calculator&quot;]" css="[automation-id=&quot;Programmer&quot;][name=&quot;Programmer Calculator&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;Microsoft.UI.Xaml.Controls.NavigationViewItem&quot;]" css=".Microsoft.UI.Xaml.Controls.NavigationViewItem" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;ListItem&quot;]" css="[control-type=&quot;ListItem&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                            <ui_element id="21" type="ListItem" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Date calculation Calculator" clean_name="date_calculation_calculator" camel_case="dateCalculationCalculator" pascal_case="DateCalculationCalculator" automation_id="Date" interactive="False">
+                              <properties control_type="ListItem" name="Date calculation Calculator" automation_id="Date" class_name="Microsoft.UI.Xaml.Controls.NavigationViewItem" process_id="16056" runtime_id="[42, 3279422, 4, 94]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Date&quot;]" css="[automation-id=&quot;Date&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Date calculation Calculator&quot;]" css="[name=&quot;Date calculation Calculator&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Date&quot; and @Name=&quot;Date calculation Calculator&quot;]" css="[automation-id=&quot;Date&quot;][name=&quot;Date calculation Calculator&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;Microsoft.UI.Xaml.Controls.NavigationViewItem&quot;]" css=".Microsoft.UI.Xaml.Controls.NavigationViewItem" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;ListItem&quot;]" css="[control-type=&quot;ListItem&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                            <ui_element id="22" type="Text" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Converter" clean_name="converter" camel_case="converter" pascal_case="Converter" automation_id="HeaderText" interactive="False">
+                              <properties control_type="Text" name="Converter" automation_id="HeaderText" class_name="TextBlock" process_id="16056" runtime_id="[42, 3279422, 4, 95]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;HeaderText&quot;]" css="[automation-id=&quot;HeaderText&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Converter&quot;]" css="[name=&quot;Converter&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;HeaderText&quot; and @Name=&quot;Converter&quot;]" css="[automation-id=&quot;HeaderText&quot;][name=&quot;Converter&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;TextBlock&quot;]" css=".TextBlock" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;Text&quot;]" css="[control-type=&quot;Text&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                            <ui_element id="23" type="ListItem" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Currency Converter" clean_name="currency_converter" camel_case="currencyConverter" pascal_case="CurrencyConverter" automation_id="Currency" interactive="False">
+                              <properties control_type="ListItem" name="Currency Converter" automation_id="Currency" class_name="Microsoft.UI.Xaml.Controls.NavigationViewItem" process_id="16056" runtime_id="[42, 3279422, 4, 97]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Currency&quot;]" css="[automation-id=&quot;Currency&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Currency Converter&quot;]" css="[name=&quot;Currency Converter&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Currency&quot; and @Name=&quot;Currency Converter&quot;]" css="[automation-id=&quot;Currency&quot;][name=&quot;Currency Converter&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;Microsoft.UI.Xaml.Controls.NavigationViewItem&quot;]" css=".Microsoft.UI.Xaml.Controls.NavigationViewItem" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;ListItem&quot;]" css="[control-type=&quot;ListItem&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                            <ui_element id="24" type="ListItem" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Volume Converter" clean_name="volume_converter" camel_case="volumeConverter" pascal_case="VolumeConverter" automation_id="Volume" interactive="False">
+                              <properties control_type="ListItem" name="Volume Converter" automation_id="Volume" class_name="Microsoft.UI.Xaml.Controls.NavigationViewItem" process_id="16056" runtime_id="[42, 3279422, 4, 98]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Volume&quot;]" css="[automation-id=&quot;Volume&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Volume Converter&quot;]" css="[name=&quot;Volume Converter&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Volume&quot; and @Name=&quot;Volume Converter&quot;]" css="[automation-id=&quot;Volume&quot;][name=&quot;Volume Converter&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;Microsoft.UI.Xaml.Controls.NavigationViewItem&quot;]" css=".Microsoft.UI.Xaml.Controls.NavigationViewItem" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;ListItem&quot;]" css="[control-type=&quot;ListItem&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                            <ui_element id="25" type="ListItem" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Length Converter" clean_name="length_converter" camel_case="lengthConverter" pascal_case="LengthConverter" automation_id="Length" interactive="False">
+                              <properties control_type="ListItem" name="Length Converter" automation_id="Length" class_name="Microsoft.UI.Xaml.Controls.NavigationViewItem" process_id="16056" runtime_id="[42, 3279422, 4, 99]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Length&quot;]" css="[automation-id=&quot;Length&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Length Converter&quot;]" css="[name=&quot;Length Converter&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Length&quot; and @Name=&quot;Length Converter&quot;]" css="[automation-id=&quot;Length&quot;][name=&quot;Length Converter&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;Microsoft.UI.Xaml.Controls.NavigationViewItem&quot;]" css=".Microsoft.UI.Xaml.Controls.NavigationViewItem" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;ListItem&quot;]" css="[control-type=&quot;ListItem&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                            <ui_element id="26" type="ListItem" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Weight and mass Converter" clean_name="weight_and_mass_converter" camel_case="weightAndMassConverter" pascal_case="WeightAndMassConverter" automation_id="Weight" interactive="False">
+                              <properties control_type="ListItem" name="Weight and mass Converter" automation_id="Weight" class_name="Microsoft.UI.Xaml.Controls.NavigationViewItem" process_id="16056" runtime_id="[42, 3279422, 4, 100]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Weight&quot;]" css="[automation-id=&quot;Weight&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Weight and mass Converter&quot;]" css="[name=&quot;Weight and mass Converter&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Weight&quot; and @Name=&quot;Weight and mass Converter&quot;]" css="[automation-id=&quot;Weight&quot;][name=&quot;Weight and mass Converter&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;Microsoft.UI.Xaml.Controls.NavigationViewItem&quot;]" css=".Microsoft.UI.Xaml.Controls.NavigationViewItem" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;ListItem&quot;]" css="[control-type=&quot;ListItem&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                            <ui_element id="27" type="ListItem" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Temperature Converter" clean_name="temperature_converter" camel_case="temperatureConverter" pascal_case="TemperatureConverter" automation_id="Temperature" interactive="False">
+                              <properties control_type="ListItem" name="Temperature Converter" automation_id="Temperature" class_name="Microsoft.UI.Xaml.Controls.NavigationViewItem" process_id="16056" runtime_id="[42, 3279422, 4, 101]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Temperature&quot;]" css="[automation-id=&quot;Temperature&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Temperature Converter&quot;]" css="[name=&quot;Temperature Converter&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Temperature&quot; and @Name=&quot;Temperature Converter&quot;]" css="[automation-id=&quot;Temperature&quot;][name=&quot;Temperature Converter&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;Microsoft.UI.Xaml.Controls.NavigationViewItem&quot;]" css=".Microsoft.UI.Xaml.Controls.NavigationViewItem" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;ListItem&quot;]" css="[control-type=&quot;ListItem&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                            <ui_element id="28" type="ListItem" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Energy Converter" clean_name="energy_converter" camel_case="energyConverter" pascal_case="EnergyConverter" automation_id="Energy" interactive="False">
+                              <properties control_type="ListItem" name="Energy Converter" automation_id="Energy" class_name="Microsoft.UI.Xaml.Controls.NavigationViewItem" process_id="16056" runtime_id="[42, 3279422, 4, 102]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Energy&quot;]" css="[automation-id=&quot;Energy&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Energy Converter&quot;]" css="[name=&quot;Energy Converter&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Energy&quot; and @Name=&quot;Energy Converter&quot;]" css="[automation-id=&quot;Energy&quot;][name=&quot;Energy Converter&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;Microsoft.UI.Xaml.Controls.NavigationViewItem&quot;]" css=".Microsoft.UI.Xaml.Controls.NavigationViewItem" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;ListItem&quot;]" css="[control-type=&quot;ListItem&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                            <ui_element id="29" type="ListItem" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Area Converter" clean_name="area_converter" camel_case="areaConverter" pascal_case="AreaConverter" automation_id="Area" interactive="False">
+                              <properties control_type="ListItem" name="Area Converter" automation_id="Area" class_name="Microsoft.UI.Xaml.Controls.NavigationViewItem" process_id="16056" runtime_id="[42, 3279422, 4, 103]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Area&quot;]" css="[automation-id=&quot;Area&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Area Converter&quot;]" css="[name=&quot;Area Converter&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Area&quot; and @Name=&quot;Area Converter&quot;]" css="[automation-id=&quot;Area&quot;][name=&quot;Area Converter&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;Microsoft.UI.Xaml.Controls.NavigationViewItem&quot;]" css=".Microsoft.UI.Xaml.Controls.NavigationViewItem" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;ListItem&quot;]" css="[control-type=&quot;ListItem&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                            <ui_element id="30" type="ListItem" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Speed Converter" clean_name="speed_converter" camel_case="speedConverter" pascal_case="SpeedConverter" automation_id="Speed" interactive="False">
+                              <properties control_type="ListItem" name="Speed Converter" automation_id="Speed" class_name="Microsoft.UI.Xaml.Controls.NavigationViewItem" process_id="16056" runtime_id="[42, 3279422, 4, 104]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Speed&quot;]" css="[automation-id=&quot;Speed&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Speed Converter&quot;]" css="[name=&quot;Speed Converter&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Speed&quot; and @Name=&quot;Speed Converter&quot;]" css="[automation-id=&quot;Speed&quot;][name=&quot;Speed Converter&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;Microsoft.UI.Xaml.Controls.NavigationViewItem&quot;]" css=".Microsoft.UI.Xaml.Controls.NavigationViewItem" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;ListItem&quot;]" css="[control-type=&quot;ListItem&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                            <ui_element id="31" type="ListItem" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Time Converter" clean_name="time_converter" camel_case="timeConverter" pascal_case="TimeConverter" automation_id="Time" interactive="False">
+                              <properties control_type="ListItem" name="Time Converter" automation_id="Time" class_name="Microsoft.UI.Xaml.Controls.NavigationViewItem" process_id="16056" runtime_id="[42, 3279422, 4, 105]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Time&quot;]" css="[automation-id=&quot;Time&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Time Converter&quot;]" css="[name=&quot;Time Converter&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Time&quot; and @Name=&quot;Time Converter&quot;]" css="[automation-id=&quot;Time&quot;][name=&quot;Time Converter&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;Microsoft.UI.Xaml.Controls.NavigationViewItem&quot;]" css=".Microsoft.UI.Xaml.Controls.NavigationViewItem" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;ListItem&quot;]" css="[control-type=&quot;ListItem&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                            <ui_element id="32" type="ListItem" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Power Converter" clean_name="power_converter" camel_case="powerConverter" pascal_case="PowerConverter" automation_id="Power" interactive="False">
+                              <properties control_type="ListItem" name="Power Converter" automation_id="Power" class_name="Microsoft.UI.Xaml.Controls.NavigationViewItem" process_id="16056" runtime_id="[42, 3279422, 4, 106]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Power&quot;]" css="[automation-id=&quot;Power&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Power Converter&quot;]" css="[name=&quot;Power Converter&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Power&quot; and @Name=&quot;Power Converter&quot;]" css="[automation-id=&quot;Power&quot;][name=&quot;Power Converter&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;Microsoft.UI.Xaml.Controls.NavigationViewItem&quot;]" css=".Microsoft.UI.Xaml.Controls.NavigationViewItem" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;ListItem&quot;]" css="[control-type=&quot;ListItem&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                            <ui_element id="33" type="ListItem" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Data Converter" clean_name="data_converter" camel_case="dataConverter" pascal_case="DataConverter" automation_id="Data" interactive="False">
+                              <properties control_type="ListItem" name="Data Converter" automation_id="Data" class_name="Microsoft.UI.Xaml.Controls.NavigationViewItem" process_id="16056" runtime_id="[42, 3279422, 4, 107]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Data&quot;]" css="[automation-id=&quot;Data&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Data Converter&quot;]" css="[name=&quot;Data Converter&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Data&quot; and @Name=&quot;Data Converter&quot;]" css="[automation-id=&quot;Data&quot;][name=&quot;Data Converter&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;Microsoft.UI.Xaml.Controls.NavigationViewItem&quot;]" css=".Microsoft.UI.Xaml.Controls.NavigationViewItem" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;ListItem&quot;]" css="[control-type=&quot;ListItem&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                            <ui_element id="34" type="ListItem" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Pressure Converter" clean_name="pressure_converter" camel_case="pressureConverter" pascal_case="PressureConverter" automation_id="Pressure" interactive="False">
+                              <properties control_type="ListItem" name="Pressure Converter" automation_id="Pressure" class_name="Microsoft.UI.Xaml.Controls.NavigationViewItem" process_id="16056" runtime_id="[42, 3279422, 4, 108]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Pressure&quot;]" css="[automation-id=&quot;Pressure&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Pressure Converter&quot;]" css="[name=&quot;Pressure Converter&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Pressure&quot; and @Name=&quot;Pressure Converter&quot;]" css="[automation-id=&quot;Pressure&quot;][name=&quot;Pressure Converter&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;Microsoft.UI.Xaml.Controls.NavigationViewItem&quot;]" css=".Microsoft.UI.Xaml.Controls.NavigationViewItem" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;ListItem&quot;]" css="[control-type=&quot;ListItem&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                            <ui_element id="35" type="ListItem" depth="6" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer.menuitemshost" section="general_controls" name="Angle Converter" clean_name="angle_converter" camel_case="angleConverter" pascal_case="AngleConverter" automation_id="Angle" interactive="False">
+                              <properties control_type="ListItem" name="Angle Converter" automation_id="Angle" class_name="Microsoft.UI.Xaml.Controls.NavigationViewItem" process_id="16056" runtime_id="[42, 3279422, 4, 109]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Angle&quot;]" css="[automation-id=&quot;Angle&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Angle Converter&quot;]" css="[name=&quot;Angle Converter&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;Angle&quot; and @Name=&quot;Angle Converter&quot;]" css="[automation-id=&quot;Angle&quot;][name=&quot;Angle Converter&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;Microsoft.UI.Xaml.Controls.NavigationViewItem&quot;]" css=".Microsoft.UI.Xaml.Controls.NavigationViewItem" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;ListItem&quot;]" css="[control-type=&quot;ListItem&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                          </children>
+                        </ui_element>
+                        <ui_element id="36" type="ScrollBar" depth="5" class_path="calculator.calculator.navview.paneroot.menuitemsscrollviewer" section="general_controls" name="Vertical" clean_name="vertical" camel_case="vertical" pascal_case="Vertical" automation_id="VerticalScrollBar" interactive="False">
+                          <properties control_type="ScrollBar" name="Vertical" automation_id="VerticalScrollBar" class_name="ScrollBar" process_id="16056" runtime_id="[42, 3279422, 4, 87]" framework_id="XAML" is_enabled="True" is_visible="False" depth="5">
+                            <rectangle left="0" top="0" right="0" bottom="0"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;VerticalScrollBar&quot;]" css="[automation-id=&quot;VerticalScrollBar&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Vertical&quot;]" css="[name=&quot;Vertical&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;VerticalScrollBar&quot; and @Name=&quot;Vertical&quot;]" css="[automation-id=&quot;VerticalScrollBar&quot;][name=&quot;Vertical&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;ScrollBar&quot;]" css=".ScrollBar" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;ScrollBar&quot;]" css="[control-type=&quot;ScrollBar&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                      </children>
+                    </ui_element>
+                    <ui_element id="37" type="Pane" depth="4" class_path="calculator.calculator.navview.paneroot.footeritemsscrollviewer" section="general_controls" automation_id="FooterItemsScrollViewer" interactive="False">
+                      <properties control_type="Pane" name="" automation_id="FooterItemsScrollViewer" class_name="ScrollViewer" process_id="16056" runtime_id="[42, 3279422, 4, 85]" framework_id="XAML" is_enabled="True" is_visible="False" depth="4">
+                        <rectangle left="0" top="0" right="0" bottom="0"/>
+                      </properties>
+                      <locators>
+                        <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;FooterItemsScrollViewer&quot;]" css="[automation-id=&quot;FooterItemsScrollViewer&quot;]" priority="1" reliability="high"/>
+                        <locator strategy="class" xpath="//*[@ClassName=&quot;ScrollViewer&quot;]" css=".ScrollViewer" priority="4" reliability="low"/>
+                        <locator strategy="control_type" xpath="//*[@ControlType=&quot;Pane&quot;]" css="[control-type=&quot;Pane&quot;]" priority="5" reliability="very_low"/>
+                      </locators>
+                      <children>
+                        <ui_element id="38" type="Group" depth="5" class_path="calculator.calculator.navview.paneroot.footeritemsscrollviewer.footermenuitemshost" section="navigation" automation_id="FooterMenuItemsHost" interactive="False">
+                          <properties control_type="Group" name="" automation_id="FooterMenuItemsHost" class_name="" process_id="16056" runtime_id="[42, 3279422, 4, 146]" framework_id="XAML" is_enabled="True" is_visible="False" depth="5">
+                            <rectangle left="0" top="0" right="0" bottom="0"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;FooterMenuItemsHost&quot;]" css="[automation-id=&quot;FooterMenuItemsHost&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Group&quot;]" css="[control-type=&quot;Group&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                          <children>
+                            <ui_element id="39" type="ListItem" depth="6" class_path="calculator.calculator.navview.paneroot.footeritemsscrollviewer.footermenuitemshost" section="general_controls" name="Settings" clean_name="settings" camel_case="settings" pascal_case="Settings" automation_id="SettingsItem" interactive="False">
+                              <properties control_type="ListItem" name="Settings" automation_id="SettingsItem" class_name="Microsoft.UI.Xaml.Controls.NavigationViewItem" process_id="16056" runtime_id="[42, 3279422, 4, 147]" framework_id="XAML" is_enabled="True" is_visible="False" depth="6">
+                                <rectangle left="0" top="0" right="0" bottom="0"/>
+                              </properties>
+                              <locators>
+                                <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;SettingsItem&quot;]" css="[automation-id=&quot;SettingsItem&quot;]" priority="1" reliability="high"/>
+                                <locator strategy="name" xpath="//*[@Name=&quot;Settings&quot;]" css="[name=&quot;Settings&quot;]" priority="2" reliability="medium"/>
+                                <locator strategy="combined" xpath="//*[@AutomationId=&quot;SettingsItem&quot; and @Name=&quot;Settings&quot;]" css="[automation-id=&quot;SettingsItem&quot;][name=&quot;Settings&quot;]" priority="1" reliability="very_high"/>
+                                <locator strategy="class" xpath="//*[@ClassName=&quot;Microsoft.UI.Xaml.Controls.NavigationViewItem&quot;]" css=".Microsoft.UI.Xaml.Controls.NavigationViewItem" priority="4" reliability="low"/>
+                                <locator strategy="control_type" xpath="//*[@ControlType=&quot;ListItem&quot;]" css="[control-type=&quot;ListItem&quot;]" priority="5" reliability="very_low"/>
+                              </locators>
+                            </ui_element>
+                          </children>
+                        </ui_element>
+                      </children>
+                    </ui_element>
+                  </children>
+                </ui_element>
+                <ui_element id="40" type="Group" depth="3" class_path="calculator.calculator.navview" section="general_controls" interactive="False">
+                  <properties control_type="Group" name="" automation_id="" class_name="LandmarkTarget" process_id="16056" runtime_id="[42, 3279422, 4, 5]" framework_id="XAML" is_enabled="True" is_visible="True" depth="3">
+                    <rectangle left="59" top="51" right="459" bottom="661"/>
+                  </properties>
+                  <locators>
+                    <locator strategy="class" xpath="//*[@ClassName=&quot;LandmarkTarget&quot;]" css=".LandmarkTarget" priority="4" reliability="low"/>
+                    <locator strategy="control_type" xpath="//*[@ControlType=&quot;Group&quot;]" css="[control-type=&quot;Group&quot;]" priority="5" reliability="very_low"/>
+                  </locators>
+                  <children>
+                    <ui_element id="41" type="Text" depth="4" class_path="calculator.calculator.navview" section="display_area" name="Expression is " clean_name="expression_is" camel_case="expressionIs" pascal_case="ExpressionIs" automation_id="CalculatorExpression" interactive="False">
+                      <properties control_type="Text" name="Expression is " automation_id="CalculatorExpression" class_name="" process_id="16056" runtime_id="[42, 3279422, 4, 9]" framework_id="XAML" is_enabled="True" is_visible="False" depth="4">
+                        <rectangle left="0" top="0" right="0" bottom="0"/>
+                      </properties>
+                      <locators>
+                        <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;CalculatorExpression&quot;]" css="[automation-id=&quot;CalculatorExpression&quot;]" priority="1" reliability="high"/>
+                        <locator strategy="name" xpath="//*[@Name=&quot;Expression is &quot;]" css="[name=&quot;Expression is &quot;]" priority="2" reliability="medium"/>
+                        <locator strategy="combined" xpath="//*[@AutomationId=&quot;CalculatorExpression&quot; and @Name=&quot;Expression is &quot;]" css="[automation-id=&quot;CalculatorExpression&quot;][name=&quot;Expression is &quot;]" priority="1" reliability="very_high"/>
+                        <locator strategy="control_type" xpath="//*[@ControlType=&quot;Text&quot;]" css="[control-type=&quot;Text&quot;]" priority="5" reliability="very_low"/>
+                      </locators>
+                    </ui_element>
+                    <ui_element id="42" type="Text" depth="4" class_path="calculator.calculator.navview" section="display_area" name="Display is 0" clean_name="display_is_0" camel_case="displayIs0" pascal_case="DisplayIs0" automation_id="CalculatorResults" interactive="False">
+                      <properties control_type="Text" name="Display is 0" automation_id="CalculatorResults" class_name="" process_id="16056" runtime_id="[42, 3279422, 4, 10]" framework_id="XAML" is_enabled="True" is_visible="True" depth="4">
+                        <rectangle left="59" top="130" right="459" bottom="224"/>
+                      </properties>
+                      <locators>
+                        <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;CalculatorResults&quot;]" css="[automation-id=&quot;CalculatorResults&quot;]" priority="1" reliability="high"/>
+                        <locator strategy="name" xpath="//*[@Name=&quot;Display is 0&quot;]" css="[name=&quot;Display is 0&quot;]" priority="2" reliability="medium"/>
+                        <locator strategy="combined" xpath="//*[@AutomationId=&quot;CalculatorResults&quot; and @Name=&quot;Display is 0&quot;]" css="[automation-id=&quot;CalculatorResults&quot;][name=&quot;Display is 0&quot;]" priority="1" reliability="very_high"/>
+                        <locator strategy="control_type" xpath="//*[@ControlType=&quot;Text&quot;]" css="[control-type=&quot;Text&quot;]" priority="5" reliability="very_low"/>
+                      </locators>
+                    </ui_element>
+                    <ui_element id="43" type="Button" depth="4" class_path="calculator.calculator.navview" section="number_pad" name="Open history flyout" clean_name="open_history_flyout" camel_case="openHistoryFlyout" pascal_case="OpenHistoryFlyout" automation_id="HistoryButton" interactive="True">
+                      <properties control_type="Button" name="Open history flyout" automation_id="HistoryButton" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 11]" framework_id="XAML" is_enabled="True" is_visible="True" depth="4">
+                        <rectangle left="409" top="51" right="449" bottom="91"/>
+                      </properties>
+                      <test_actions>
+                        <action method="click"/>
+                        <action method="verify_enabled"/>
+                        <action method="verify_text"/>
+                      </test_actions>
+                      <locators>
+                        <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;HistoryButton&quot;]" css="[automation-id=&quot;HistoryButton&quot;]" priority="1" reliability="high"/>
+                        <locator strategy="name" xpath="//*[@Name=&quot;Open history flyout&quot;]" css="[name=&quot;Open history flyout&quot;]" priority="2" reliability="medium"/>
+                        <locator strategy="combined" xpath="//*[@AutomationId=&quot;HistoryButton&quot; and @Name=&quot;Open history flyout&quot;]" css="[automation-id=&quot;HistoryButton&quot;][name=&quot;Open history flyout&quot;]" priority="1" reliability="very_high"/>
+                        <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                        <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                      </locators>
+                    </ui_element>
+                    <ui_element id="44" type="Group" depth="4" class_path="calculator.calculator.navview.memory_controls" section="memory_operations" name="Memory controls" clean_name="memory_controls" camel_case="memoryControls" pascal_case="MemoryControls" automation_id="MemoryPanel" interactive="False">
+                      <properties control_type="Group" name="Memory controls" automation_id="MemoryPanel" class_name="NamedContainerAutomationPeer" process_id="16056" runtime_id="[42, 3279422, 4, 12]" framework_id="XAML" is_enabled="True" is_visible="True" depth="4">
+                        <rectangle left="64" top="225" right="455" bottom="263"/>
+                      </properties>
+                      <locators>
+                        <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;MemoryPanel&quot;]" css="[automation-id=&quot;MemoryPanel&quot;]" priority="1" reliability="high"/>
+                        <locator strategy="name" xpath="//*[@Name=&quot;Memory controls&quot;]" css="[name=&quot;Memory controls&quot;]" priority="2" reliability="medium"/>
+                        <locator strategy="combined" xpath="//*[@AutomationId=&quot;MemoryPanel&quot; and @Name=&quot;Memory controls&quot;]" css="[automation-id=&quot;MemoryPanel&quot;][name=&quot;Memory controls&quot;]" priority="1" reliability="very_high"/>
+                        <locator strategy="class" xpath="//*[@ClassName=&quot;NamedContainerAutomationPeer&quot;]" css=".NamedContainerAutomationPeer" priority="4" reliability="low"/>
+                        <locator strategy="control_type" xpath="//*[@ControlType=&quot;Group&quot;]" css="[control-type=&quot;Group&quot;]" priority="5" reliability="very_low"/>
+                      </locators>
+                      <children>
+                        <ui_element id="45" type="Button" depth="5" class_path="calculator.calculator.navview.memory_controls" section="memory_operations" name="Clear all memory" clean_name="clear_all_memory" camel_case="clearAllMemory" pascal_case="ClearAllMemory" automation_id="ClearMemoryButton" interactive="False">
+                          <properties control_type="Button" name="Clear all memory" automation_id="ClearMemoryButton" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 21]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="64" top="225" right="127" bottom="263"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;ClearMemoryButton&quot;]" css="[automation-id=&quot;ClearMemoryButton&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Clear all memory&quot;]" css="[name=&quot;Clear all memory&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;ClearMemoryButton&quot; and @Name=&quot;Clear all memory&quot;]" css="[automation-id=&quot;ClearMemoryButton&quot;][name=&quot;Clear all memory&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="46" type="Button" depth="5" class_path="calculator.calculator.navview.memory_controls" section="memory_operations" name="Memory recall" clean_name="memory_recall" camel_case="memoryRecall" pascal_case="MemoryRecall" automation_id="MemRecall" interactive="False">
+                          <properties control_type="Button" name="Memory recall" automation_id="MemRecall" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 22]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="129" top="225" right="192" bottom="263"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;MemRecall&quot;]" css="[automation-id=&quot;MemRecall&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Memory recall&quot;]" css="[name=&quot;Memory recall&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;MemRecall&quot; and @Name=&quot;Memory recall&quot;]" css="[automation-id=&quot;MemRecall&quot;][name=&quot;Memory recall&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="47" type="Button" depth="5" class_path="calculator.calculator.navview.memory_controls" section="memory_operations" name="Memory add" clean_name="memory_add" camel_case="memoryAdd" pascal_case="MemoryAdd" automation_id="MemPlus" interactive="False">
+                          <properties control_type="Button" name="Memory add" automation_id="MemPlus" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 23]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="194" top="225" right="257" bottom="263"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;MemPlus&quot;]" css="[automation-id=&quot;MemPlus&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Memory add&quot;]" css="[name=&quot;Memory add&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;MemPlus&quot; and @Name=&quot;Memory add&quot;]" css="[automation-id=&quot;MemPlus&quot;][name=&quot;Memory add&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="48" type="Button" depth="5" class_path="calculator.calculator.navview.memory_controls" section="memory_operations" name="Memory subtract" clean_name="memory_subtract" camel_case="memorySubtract" pascal_case="MemorySubtract" automation_id="MemMinus" interactive="False">
+                          <properties control_type="Button" name="Memory subtract" automation_id="MemMinus" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 24]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="260" top="225" right="323" bottom="263"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;MemMinus&quot;]" css="[automation-id=&quot;MemMinus&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Memory subtract&quot;]" css="[name=&quot;Memory subtract&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;MemMinus&quot; and @Name=&quot;Memory subtract&quot;]" css="[automation-id=&quot;MemMinus&quot;][name=&quot;Memory subtract&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="49" type="Button" depth="5" class_path="calculator.calculator.navview.memory_controls" section="memory_operations" name="Memory store" clean_name="memory_store" camel_case="memoryStore" pascal_case="MemoryStore" automation_id="memButton" interactive="False">
+                          <properties control_type="Button" name="Memory store" automation_id="memButton" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 25]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="326" top="225" right="389" bottom="263"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;memButton&quot;]" css="[automation-id=&quot;memButton&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Memory store&quot;]" css="[name=&quot;Memory store&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;memButton&quot; and @Name=&quot;Memory store&quot;]" css="[automation-id=&quot;memButton&quot;][name=&quot;Memory store&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="50" type="Button" depth="5" class_path="calculator.calculator.navview.memory_controls" section="memory_operations" name="Open memory flyout" clean_name="open_memory_flyout" camel_case="openMemoryFlyout" pascal_case="OpenMemoryFlyout" automation_id="MemoryButton" interactive="False">
+                          <properties control_type="Button" name="Open memory flyout" automation_id="MemoryButton" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 26]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="392" top="225" right="455" bottom="263"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;MemoryButton&quot;]" css="[automation-id=&quot;MemoryButton&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Open memory flyout&quot;]" css="[name=&quot;Open memory flyout&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;MemoryButton&quot; and @Name=&quot;Open memory flyout&quot;]" css="[automation-id=&quot;MemoryButton&quot;][name=&quot;Open memory flyout&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                      </children>
+                    </ui_element>
+                    <ui_element id="51" type="Group" depth="4" class_path="calculator.calculator.navview.display_controls" section="general_controls" name="Display controls" clean_name="display_controls" camel_case="displayControls" pascal_case="DisplayControls" automation_id="DisplayControls" interactive="False">
+                      <properties control_type="Group" name="Display controls" automation_id="DisplayControls" class_name="NamedContainerAutomationPeer" process_id="16056" runtime_id="[42, 3279422, 4, 13]" framework_id="XAML" is_enabled="True" is_visible="True" depth="4">
+                        <rectangle left="64" top="266" right="454" bottom="329"/>
+                      </properties>
+                      <locators>
+                        <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;DisplayControls&quot;]" css="[automation-id=&quot;DisplayControls&quot;]" priority="1" reliability="high"/>
+                        <locator strategy="name" xpath="//*[@Name=&quot;Display controls&quot;]" css="[name=&quot;Display controls&quot;]" priority="2" reliability="medium"/>
+                        <locator strategy="combined" xpath="//*[@AutomationId=&quot;DisplayControls&quot; and @Name=&quot;Display controls&quot;]" css="[automation-id=&quot;DisplayControls&quot;][name=&quot;Display controls&quot;]" priority="1" reliability="very_high"/>
+                        <locator strategy="class" xpath="//*[@ClassName=&quot;NamedContainerAutomationPeer&quot;]" css=".NamedContainerAutomationPeer" priority="4" reliability="low"/>
+                        <locator strategy="control_type" xpath="//*[@ControlType=&quot;Group&quot;]" css="[control-type=&quot;Group&quot;]" priority="5" reliability="very_low"/>
+                      </locators>
+                      <children>
+                        <ui_element id="52" type="Button" depth="5" class_path="calculator.calculator.navview.display_controls" section="number_pad" name="Percent" clean_name="percent" camel_case="percent" pascal_case="Percent" automation_id="percentButton" interactive="False">
+                          <properties control_type="Button" name="Percent" automation_id="percentButton" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 33]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="64" top="266" right="160" bottom="329"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;percentButton&quot;]" css="[automation-id=&quot;percentButton&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Percent&quot;]" css="[name=&quot;Percent&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;percentButton&quot; and @Name=&quot;Percent&quot;]" css="[automation-id=&quot;percentButton&quot;][name=&quot;Percent&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="53" type="Button" depth="5" class_path="calculator.calculator.navview.display_controls" section="number_pad" name="Clear entry" clean_name="clear_entry" camel_case="clearEntry" pascal_case="ClearEntry" automation_id="clearEntryButton" interactive="False">
+                          <properties control_type="Button" name="Clear entry" automation_id="clearEntryButton" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 34]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="161" top="266" right="257" bottom="329"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;clearEntryButton&quot;]" css="[automation-id=&quot;clearEntryButton&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Clear entry&quot;]" css="[name=&quot;Clear entry&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;clearEntryButton&quot; and @Name=&quot;Clear entry&quot;]" css="[automation-id=&quot;clearEntryButton&quot;][name=&quot;Clear entry&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="54" type="Button" depth="5" class_path="calculator.calculator.navview.display_controls" section="number_pad" name="Clear" clean_name="clear" camel_case="clear" pascal_case="Clear" automation_id="clearButton" interactive="False">
+                          <properties control_type="Button" name="Clear" automation_id="clearButton" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 35]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="260" top="266" right="356" bottom="329"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;clearButton&quot;]" css="[automation-id=&quot;clearButton&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Clear&quot;]" css="[name=&quot;Clear&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;clearButton&quot; and @Name=&quot;Clear&quot;]" css="[automation-id=&quot;clearButton&quot;][name=&quot;Clear&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="55" type="Button" depth="5" class_path="calculator.calculator.navview.display_controls" section="number_pad" name="Backspace" clean_name="backspace" camel_case="backspace" pascal_case="Backspace" automation_id="backSpaceButton" interactive="False">
+                          <properties control_type="Button" name="Backspace" automation_id="backSpaceButton" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 36]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="358" top="266" right="454" bottom="329"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;backSpaceButton&quot;]" css="[automation-id=&quot;backSpaceButton&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Backspace&quot;]" css="[name=&quot;Backspace&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;backSpaceButton&quot; and @Name=&quot;Backspace&quot;]" css="[automation-id=&quot;backSpaceButton&quot;][name=&quot;Backspace&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                      </children>
+                    </ui_element>
+                    <ui_element id="56" type="Group" depth="4" class_path="calculator.calculator.navview.standard_functions" section="general_controls" name="Standard functions" clean_name="standard_functions" camel_case="standardFunctions" pascal_case="StandardFunctions" automation_id="StandardFunctions" interactive="False">
+                      <properties control_type="Group" name="Standard functions" automation_id="StandardFunctions" class_name="NamedContainerAutomationPeer" process_id="16056" runtime_id="[42, 3279422, 4, 14]" framework_id="XAML" is_enabled="True" is_visible="True" depth="4">
+                        <rectangle left="64" top="332" right="356" bottom="395"/>
+                      </properties>
+                      <locators>
+                        <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;StandardFunctions&quot;]" css="[automation-id=&quot;StandardFunctions&quot;]" priority="1" reliability="high"/>
+                        <locator strategy="name" xpath="//*[@Name=&quot;Standard functions&quot;]" css="[name=&quot;Standard functions&quot;]" priority="2" reliability="medium"/>
+                        <locator strategy="combined" xpath="//*[@AutomationId=&quot;StandardFunctions&quot; and @Name=&quot;Standard functions&quot;]" css="[automation-id=&quot;StandardFunctions&quot;][name=&quot;Standard functions&quot;]" priority="1" reliability="very_high"/>
+                        <locator strategy="class" xpath="//*[@ClassName=&quot;NamedContainerAutomationPeer&quot;]" css=".NamedContainerAutomationPeer" priority="4" reliability="low"/>
+                        <locator strategy="control_type" xpath="//*[@ControlType=&quot;Group&quot;]" css="[control-type=&quot;Group&quot;]" priority="5" reliability="very_low"/>
+                      </locators>
+                      <children>
+                        <ui_element id="57" type="Button" depth="5" class_path="calculator.calculator.navview.standard_functions" section="number_pad" name="Reciprocal" clean_name="reciprocal" camel_case="reciprocal" pascal_case="Reciprocal" automation_id="invertButton" interactive="False">
+                          <properties control_type="Button" name="Reciprocal" automation_id="invertButton" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 41]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="64" top="332" right="160" bottom="395"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;invertButton&quot;]" css="[automation-id=&quot;invertButton&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Reciprocal&quot;]" css="[name=&quot;Reciprocal&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;invertButton&quot; and @Name=&quot;Reciprocal&quot;]" css="[automation-id=&quot;invertButton&quot;][name=&quot;Reciprocal&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="58" type="Button" depth="5" class_path="calculator.calculator.navview.standard_functions" section="number_pad" name="Square" clean_name="square" camel_case="square" pascal_case="Square" automation_id="xpower2Button" interactive="False">
+                          <properties control_type="Button" name="Square" automation_id="xpower2Button" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 42]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="161" top="332" right="257" bottom="395"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;xpower2Button&quot;]" css="[automation-id=&quot;xpower2Button&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Square&quot;]" css="[name=&quot;Square&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;xpower2Button&quot; and @Name=&quot;Square&quot;]" css="[automation-id=&quot;xpower2Button&quot;][name=&quot;Square&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="59" type="Button" depth="5" class_path="calculator.calculator.navview.standard_functions" section="number_pad" name="Square root" clean_name="square_root" camel_case="squareRoot" pascal_case="SquareRoot" automation_id="squareRootButton" interactive="False">
+                          <properties control_type="Button" name="Square root" automation_id="squareRootButton" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 43]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="260" top="332" right="356" bottom="395"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;squareRootButton&quot;]" css="[automation-id=&quot;squareRootButton&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Square root&quot;]" css="[name=&quot;Square root&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;squareRootButton&quot; and @Name=&quot;Square root&quot;]" css="[automation-id=&quot;squareRootButton&quot;][name=&quot;Square root&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                      </children>
+                    </ui_element>
+                    <ui_element id="60" type="Group" depth="4" class_path="calculator.calculator.navview.standard_operators" section="general_controls" name="Standard operators" clean_name="standard_operators" camel_case="standardOperators" pascal_case="StandardOperators" automation_id="StandardOperators" interactive="False">
+                      <properties control_type="Group" name="Standard operators" automation_id="StandardOperators" class_name="NamedContainerAutomationPeer" process_id="16056" runtime_id="[42, 3279422, 4, 15]" framework_id="XAML" is_enabled="True" is_visible="True" depth="4">
+                        <rectangle left="358" top="332" right="454" bottom="660"/>
+                      </properties>
+                      <locators>
+                        <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;StandardOperators&quot;]" css="[automation-id=&quot;StandardOperators&quot;]" priority="1" reliability="high"/>
+                        <locator strategy="name" xpath="//*[@Name=&quot;Standard operators&quot;]" css="[name=&quot;Standard operators&quot;]" priority="2" reliability="medium"/>
+                        <locator strategy="combined" xpath="//*[@AutomationId=&quot;StandardOperators&quot; and @Name=&quot;Standard operators&quot;]" css="[automation-id=&quot;StandardOperators&quot;][name=&quot;Standard operators&quot;]" priority="1" reliability="very_high"/>
+                        <locator strategy="class" xpath="//*[@ClassName=&quot;NamedContainerAutomationPeer&quot;]" css=".NamedContainerAutomationPeer" priority="4" reliability="low"/>
+                        <locator strategy="control_type" xpath="//*[@ControlType=&quot;Group&quot;]" css="[control-type=&quot;Group&quot;]" priority="5" reliability="very_low"/>
+                      </locators>
+                      <children>
+                        <ui_element id="61" type="Button" depth="5" class_path="calculator.calculator.navview.standard_operators" section="number_pad" name="Divide by" clean_name="divide_by" camel_case="divideBy" pascal_case="DivideBy" automation_id="divideButton" interactive="False">
+                          <properties control_type="Button" name="Divide by" automation_id="divideButton" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 47]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="358" top="332" right="454" bottom="395"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;divideButton&quot;]" css="[automation-id=&quot;divideButton&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Divide by&quot;]" css="[name=&quot;Divide by&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;divideButton&quot; and @Name=&quot;Divide by&quot;]" css="[automation-id=&quot;divideButton&quot;][name=&quot;Divide by&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="62" type="Button" depth="5" class_path="calculator.calculator.navview.standard_operators" section="number_pad" name="Multiply by" clean_name="multiply_by" camel_case="multiplyBy" pascal_case="MultiplyBy" automation_id="multiplyButton" interactive="False">
+                          <properties control_type="Button" name="Multiply by" automation_id="multiplyButton" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 48]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="358" top="399" right="454" bottom="462"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;multiplyButton&quot;]" css="[automation-id=&quot;multiplyButton&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Multiply by&quot;]" css="[name=&quot;Multiply by&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;multiplyButton&quot; and @Name=&quot;Multiply by&quot;]" css="[automation-id=&quot;multiplyButton&quot;][name=&quot;Multiply by&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="63" type="Button" depth="5" class_path="calculator.calculator.navview.standard_operators" section="number_pad" name="Minus" clean_name="minus" camel_case="minus" pascal_case="Minus" automation_id="minusButton" interactive="False">
+                          <properties control_type="Button" name="Minus" automation_id="minusButton" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 49]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="358" top="464" right="454" bottom="527"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;minusButton&quot;]" css="[automation-id=&quot;minusButton&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Minus&quot;]" css="[name=&quot;Minus&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;minusButton&quot; and @Name=&quot;Minus&quot;]" css="[automation-id=&quot;minusButton&quot;][name=&quot;Minus&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="64" type="Button" depth="5" class_path="calculator.calculator.navview.standard_operators" section="number_pad" name="Plus" clean_name="plus" camel_case="plus" pascal_case="Plus" automation_id="plusButton" interactive="False">
+                          <properties control_type="Button" name="Plus" automation_id="plusButton" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 50]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="358" top="530" right="454" bottom="593"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;plusButton&quot;]" css="[automation-id=&quot;plusButton&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Plus&quot;]" css="[name=&quot;Plus&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;plusButton&quot; and @Name=&quot;Plus&quot;]" css="[automation-id=&quot;plusButton&quot;][name=&quot;Plus&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="65" type="Button" depth="5" class_path="calculator.calculator.navview.standard_operators" section="number_pad" name="Equals" clean_name="equals" camel_case="equals" pascal_case="Equals" automation_id="equalButton" interactive="False">
+                          <properties control_type="Button" name="Equals" automation_id="equalButton" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 51]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="358" top="596" right="454" bottom="660"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;equalButton&quot;]" css="[automation-id=&quot;equalButton&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Equals&quot;]" css="[name=&quot;Equals&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;equalButton&quot; and @Name=&quot;Equals&quot;]" css="[automation-id=&quot;equalButton&quot;][name=&quot;Equals&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                      </children>
+                    </ui_element>
+                    <ui_element id="66" type="Group" depth="4" class_path="calculator.calculator.navview.number_pad" section="number_pad" name="Number pad" clean_name="number_pad" camel_case="numberPad" pascal_case="NumberPad" automation_id="NumberPad" interactive="False">
+                      <properties control_type="Group" name="Number pad" automation_id="NumberPad" class_name="NamedContainerAutomationPeer" process_id="16056" runtime_id="[42, 3279422, 4, 16]" framework_id="XAML" is_enabled="False" is_visible="True" depth="4">
+                        <rectangle left="64" top="398" right="356" bottom="660"/>
+                      </properties>
+                      <locators>
+                        <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;NumberPad&quot;]" css="[automation-id=&quot;NumberPad&quot;]" priority="1" reliability="high"/>
+                        <locator strategy="name" xpath="//*[@Name=&quot;Number pad&quot;]" css="[name=&quot;Number pad&quot;]" priority="2" reliability="medium"/>
+                        <locator strategy="combined" xpath="//*[@AutomationId=&quot;NumberPad&quot; and @Name=&quot;Number pad&quot;]" css="[automation-id=&quot;NumberPad&quot;][name=&quot;Number pad&quot;]" priority="1" reliability="very_high"/>
+                        <locator strategy="class" xpath="//*[@ClassName=&quot;NamedContainerAutomationPeer&quot;]" css=".NamedContainerAutomationPeer" priority="4" reliability="low"/>
+                        <locator strategy="control_type" xpath="//*[@ControlType=&quot;Group&quot;]" css="[control-type=&quot;Group&quot;]" priority="5" reliability="very_low"/>
+                      </locators>
+                      <children>
+                        <ui_element id="67" type="Button" depth="5" class_path="calculator.calculator.navview.number_pad" section="number_pad" name="Zero" clean_name="zero" camel_case="zero" pascal_case="Zero" automation_id="num0Button" interactive="False">
+                          <properties control_type="Button" name="Zero" automation_id="num0Button" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 57]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="161" top="597" right="257" bottom="660"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;num0Button&quot;]" css="[automation-id=&quot;num0Button&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Zero&quot;]" css="[name=&quot;Zero&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;num0Button&quot; and @Name=&quot;Zero&quot;]" css="[automation-id=&quot;num0Button&quot;][name=&quot;Zero&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="68" type="Button" depth="5" class_path="calculator.calculator.navview.number_pad" section="number_pad" name="One" clean_name="one" camel_case="one" pascal_case="One" automation_id="num1Button" interactive="False">
+                          <properties control_type="Button" name="One" automation_id="num1Button" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 58]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="64" top="530" right="160" bottom="594"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;num1Button&quot;]" css="[automation-id=&quot;num1Button&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;One&quot;]" css="[name=&quot;One&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;num1Button&quot; and @Name=&quot;One&quot;]" css="[automation-id=&quot;num1Button&quot;][name=&quot;One&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="69" type="Button" depth="5" class_path="calculator.calculator.navview.number_pad" section="number_pad" name="Two" clean_name="two" camel_case="two" pascal_case="Two" automation_id="num2Button" interactive="False">
+                          <properties control_type="Button" name="Two" automation_id="num2Button" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 59]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="161" top="530" right="257" bottom="594"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;num2Button&quot;]" css="[automation-id=&quot;num2Button&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Two&quot;]" css="[name=&quot;Two&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;num2Button&quot; and @Name=&quot;Two&quot;]" css="[automation-id=&quot;num2Button&quot;][name=&quot;Two&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="70" type="Button" depth="5" class_path="calculator.calculator.navview.number_pad" section="number_pad" name="Three" clean_name="three" camel_case="three" pascal_case="Three" automation_id="num3Button" interactive="False">
+                          <properties control_type="Button" name="Three" automation_id="num3Button" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 60]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="260" top="530" right="356" bottom="594"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;num3Button&quot;]" css="[automation-id=&quot;num3Button&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Three&quot;]" css="[name=&quot;Three&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;num3Button&quot; and @Name=&quot;Three&quot;]" css="[automation-id=&quot;num3Button&quot;][name=&quot;Three&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="71" type="Button" depth="5" class_path="calculator.calculator.navview.number_pad" section="number_pad" name="Four" clean_name="four" camel_case="four" pascal_case="Four" automation_id="num4Button" interactive="False">
+                          <properties control_type="Button" name="Four" automation_id="num4Button" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 61]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="64" top="465" right="160" bottom="528"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;num4Button&quot;]" css="[automation-id=&quot;num4Button&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Four&quot;]" css="[name=&quot;Four&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;num4Button&quot; and @Name=&quot;Four&quot;]" css="[automation-id=&quot;num4Button&quot;][name=&quot;Four&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="72" type="Button" depth="5" class_path="calculator.calculator.navview.number_pad" section="number_pad" name="Five" clean_name="five" camel_case="five" pascal_case="Five" automation_id="num5Button" interactive="False">
+                          <properties control_type="Button" name="Five" automation_id="num5Button" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 62]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="161" top="465" right="257" bottom="528"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;num5Button&quot;]" css="[automation-id=&quot;num5Button&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Five&quot;]" css="[name=&quot;Five&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;num5Button&quot; and @Name=&quot;Five&quot;]" css="[automation-id=&quot;num5Button&quot;][name=&quot;Five&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="73" type="Button" depth="5" class_path="calculator.calculator.navview.number_pad" section="number_pad" name="Six" clean_name="six" camel_case="six" pascal_case="Six" automation_id="num6Button" interactive="False">
+                          <properties control_type="Button" name="Six" automation_id="num6Button" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 63]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="260" top="465" right="356" bottom="528"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;num6Button&quot;]" css="[automation-id=&quot;num6Button&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Six&quot;]" css="[name=&quot;Six&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;num6Button&quot; and @Name=&quot;Six&quot;]" css="[automation-id=&quot;num6Button&quot;][name=&quot;Six&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="74" type="Button" depth="5" class_path="calculator.calculator.navview.number_pad" section="number_pad" name="Seven" clean_name="seven" camel_case="seven" pascal_case="Seven" automation_id="num7Button" interactive="False">
+                          <properties control_type="Button" name="Seven" automation_id="num7Button" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 64]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="64" top="398" right="160" bottom="461"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;num7Button&quot;]" css="[automation-id=&quot;num7Button&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Seven&quot;]" css="[name=&quot;Seven&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;num7Button&quot; and @Name=&quot;Seven&quot;]" css="[automation-id=&quot;num7Button&quot;][name=&quot;Seven&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="75" type="Button" depth="5" class_path="calculator.calculator.navview.number_pad" section="number_pad" name="Eight" clean_name="eight" camel_case="eight" pascal_case="Eight" automation_id="num8Button" interactive="False">
+                          <properties control_type="Button" name="Eight" automation_id="num8Button" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 65]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="161" top="398" right="257" bottom="461"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;num8Button&quot;]" css="[automation-id=&quot;num8Button&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Eight&quot;]" css="[name=&quot;Eight&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;num8Button&quot; and @Name=&quot;Eight&quot;]" css="[automation-id=&quot;num8Button&quot;][name=&quot;Eight&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="76" type="Button" depth="5" class_path="calculator.calculator.navview.number_pad" section="number_pad" name="Nine" clean_name="nine" camel_case="nine" pascal_case="Nine" automation_id="num9Button" interactive="False">
+                          <properties control_type="Button" name="Nine" automation_id="num9Button" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 66]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="260" top="398" right="356" bottom="461"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;num9Button&quot;]" css="[automation-id=&quot;num9Button&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Nine&quot;]" css="[name=&quot;Nine&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;num9Button&quot; and @Name=&quot;Nine&quot;]" css="[automation-id=&quot;num9Button&quot;][name=&quot;Nine&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                        <ui_element id="77" type="Button" depth="5" class_path="calculator.calculator.navview.number_pad" section="number_pad" name="Decimal separator" clean_name="decimal_separator" camel_case="decimalSeparator" pascal_case="DecimalSeparator" automation_id="decimalSeparatorButton" interactive="False">
+                          <properties control_type="Button" name="Decimal separator" automation_id="decimalSeparatorButton" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 67]" framework_id="XAML" is_enabled="False" is_visible="True" depth="5">
+                            <rectangle left="260" top="597" right="356" bottom="660"/>
+                          </properties>
+                          <locators>
+                            <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;decimalSeparatorButton&quot;]" css="[automation-id=&quot;decimalSeparatorButton&quot;]" priority="1" reliability="high"/>
+                            <locator strategy="name" xpath="//*[@Name=&quot;Decimal separator&quot;]" css="[name=&quot;Decimal separator&quot;]" priority="2" reliability="medium"/>
+                            <locator strategy="combined" xpath="//*[@AutomationId=&quot;decimalSeparatorButton&quot; and @Name=&quot;Decimal separator&quot;]" css="[automation-id=&quot;decimalSeparatorButton&quot;][name=&quot;Decimal separator&quot;]" priority="1" reliability="very_high"/>
+                            <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                          </locators>
+                        </ui_element>
+                      </children>
+                    </ui_element>
+                    <ui_element id="78" type="Button" depth="4" class_path="calculator.calculator.navview" section="number_pad" name="Positive negative" clean_name="positive_negative" camel_case="positiveNegative" pascal_case="PositiveNegative" automation_id="negateButton" interactive="False">
+                      <properties control_type="Button" name="Positive negative" automation_id="negateButton" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 17]" framework_id="XAML" is_enabled="False" is_visible="True" depth="4">
+                        <rectangle left="64" top="598" right="160" bottom="661"/>
+                      </properties>
+                      <locators>
+                        <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;negateButton&quot;]" css="[automation-id=&quot;negateButton&quot;]" priority="1" reliability="high"/>
+                        <locator strategy="name" xpath="//*[@Name=&quot;Positive negative&quot;]" css="[name=&quot;Positive negative&quot;]" priority="2" reliability="medium"/>
+                        <locator strategy="combined" xpath="//*[@AutomationId=&quot;negateButton&quot; and @Name=&quot;Positive negative&quot;]" css="[automation-id=&quot;negateButton&quot;][name=&quot;Positive negative&quot;]" priority="1" reliability="very_high"/>
+                        <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                        <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                      </locators>
+                    </ui_element>
+                  </children>
+                </ui_element>
+                <ui_element id="79" type="Text" depth="3" class_path="calculator.calculator" section="general_controls" name="Standard Calculator mode" clean_name="standard_calculator_mode" camel_case="standardCalculatorMode" pascal_case="StandardCalculatorMode" automation_id="Header" interactive="False">
+                  <properties control_type="Text" name="Standard Calculator mode" automation_id="Header" class_name="TextBlock" process_id="16056" runtime_id="[42, 3279422, 4, 6]" framework_id="XAML" is_enabled="True" is_visible="True" depth="3">
+                    <rectangle left="119" top="52" right="222" bottom="86"/>
+                  </properties>
+                  <locators>
+                    <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;Header&quot;]" css="[automation-id=&quot;Header&quot;]" priority="1" reliability="high"/>
+                    <locator strategy="name" xpath="//*[@Name=&quot;Standard Calculator mode&quot;]" css="[name=&quot;Standard Calculator mode&quot;]" priority="2" reliability="medium"/>
+                    <locator strategy="combined" xpath="//*[@AutomationId=&quot;Header&quot; and @Name=&quot;Standard Calculator mode&quot;]" css="[automation-id=&quot;Header&quot;][name=&quot;Standard Calculator mode&quot;]" priority="1" reliability="very_high"/>
+                    <locator strategy="class" xpath="//*[@ClassName=&quot;TextBlock&quot;]" css=".TextBlock" priority="4" reliability="low"/>
+                    <locator strategy="control_type" xpath="//*[@ControlType=&quot;Text&quot;]" css="[control-type=&quot;Text&quot;]" priority="5" reliability="very_low"/>
+                  </locators>
+                </ui_element>
+                <ui_element id="80" type="Button" depth="3" class_path="calculator.calculator" section="number_pad" name="Keep on top" clean_name="keep_on_top" camel_case="keepOnTop" pascal_case="KeepOnTop" automation_id="NormalAlwaysOnTopButton" interactive="True">
+                  <properties control_type="Button" name="Keep on top" automation_id="NormalAlwaysOnTopButton" class_name="Button" process_id="16056" runtime_id="[42, 3279422, 4, 7]" framework_id="XAML" is_enabled="True" is_visible="True" depth="3">
+                    <rectangle left="234" top="51" right="274" bottom="91"/>
+                  </properties>
+                  <test_actions>
+                    <action method="click"/>
+                    <action method="verify_enabled"/>
+                    <action method="verify_text"/>
+                  </test_actions>
+                  <locators>
+                    <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;NormalAlwaysOnTopButton&quot;]" css="[automation-id=&quot;NormalAlwaysOnTopButton&quot;]" priority="1" reliability="high"/>
+                    <locator strategy="name" xpath="//*[@Name=&quot;Keep on top&quot;]" css="[name=&quot;Keep on top&quot;]" priority="2" reliability="medium"/>
+                    <locator strategy="combined" xpath="//*[@AutomationId=&quot;NormalAlwaysOnTopButton&quot; and @Name=&quot;Keep on top&quot;]" css="[automation-id=&quot;NormalAlwaysOnTopButton&quot;][name=&quot;Keep on top&quot;]" priority="1" reliability="very_high"/>
+                    <locator strategy="class" xpath="//*[@ClassName=&quot;Button&quot;]" css=".Button" priority="4" reliability="low"/>
+                    <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                  </locators>
+                </ui_element>
+                <ui_element id="81" type="Button" depth="3" class_path="calculator.calculator" section="general_controls" name="Close" clean_name="close" camel_case="close" pascal_case="Close" automation_id="LightDismiss" interactive="False">
+                  <properties control_type="Button" name="Close" automation_id="LightDismiss" class_name="SplitViewLightDismiss" process_id="16056" runtime_id="[42, 3279422, 4, 83]" framework_id="XAML" is_enabled="True" is_visible="False" depth="3">
+                    <rectangle left="0" top="0" right="0" bottom="0"/>
+                  </properties>
+                  <locators>
+                    <locator strategy="automation_id" xpath="//*[@AutomationId=&quot;LightDismiss&quot;]" css="[automation-id=&quot;LightDismiss&quot;]" priority="1" reliability="high"/>
+                    <locator strategy="name" xpath="//*[@Name=&quot;Close&quot;]" css="[name=&quot;Close&quot;]" priority="2" reliability="medium"/>
+                    <locator strategy="combined" xpath="//*[@AutomationId=&quot;LightDismiss&quot; and @Name=&quot;Close&quot;]" css="[automation-id=&quot;LightDismiss&quot;][name=&quot;Close&quot;]" priority="1" reliability="very_high"/>
+                    <locator strategy="class" xpath="//*[@ClassName=&quot;SplitViewLightDismiss&quot;]" css=".SplitViewLightDismiss" priority="4" reliability="low"/>
+                    <locator strategy="control_type" xpath="//*[@ControlType=&quot;Button&quot;]" css="[control-type=&quot;Button&quot;]" priority="5" reliability="very_low"/>
+                  </locators>
+                </ui_element>
+              </children>
+            </ui_element>
+          </children>
+        </ui_element>
+        <ui_element id="82" type="Pane" depth="1" class_path="" section="general_controls" interactive="False">
+          <properties control_type="Pane" name="" automation_id="" class_name="ApplicationFrameInputSinkWindow" process_id="24024" runtime_id="[42, 331114]" framework_id="Win32" is_enabled="True" is_visible="True" handle="331114" depth="1">
+            <rectangle left="59" top="41" right="459" bottom="666"/>
+          </properties>
+          <locators>
+            <locator strategy="class" xpath="//*[@ClassName=&quot;ApplicationFrameInputSinkWindow&quot;]" css=".ApplicationFrameInputSinkWindow" priority="4" reliability="low"/>
+            <locator strategy="control_type" xpath="//*[@ControlType=&quot;Pane&quot;]" css="[control-type=&quot;Pane&quot;]" priority="5" reliability="very_low"/>
+          </locators>
+        </ui_element>
+      </children>
+    </ui_element>
+  </ui_hierarchy>
+  <page_sections>
+    <section name="window_controls" element_count="5">
+      <element_ref id="0" type="Window" name="Calculator"/>
+      <element_ref id="1" type="Window" name="Calculator"/>
+      <element_ref id="7" type="Window" name="Calculator"/>
+      <element_ref id="8" type="Window" name="Pop-up"/>
+      <element_ref id="13" type="Window" name=""/>
+    </section>
+    <section name="navigation" element_count="6">
+      <element_ref id="2" type="MenuBar" name="System"/>
+      <element_ref id="10" type="Custom" name=""/>
+      <element_ref id="11" type="Button" name="Close Navigation"/>
+      <element_ref id="14" type="Pane" name=""/>
+      <element_ref id="15" type="Group" name=""/>
+      <element_ref id="38" type="Group" name=""/>
+    </section>
+    <section name="general_controls" element_count="36">
+      <element_ref id="3" type="MenuItem" name="System"/>
+      <element_ref id="4" type="Button" name="Minimize Calculator"/>
+      <element_ref id="5" type="Button" name="Maximize Calculator"/>
+      <element_ref id="6" type="Button" name="Close Calculator"/>
+      <element_ref id="9" type="Text" name="Calculator"/>
+      <element_ref id="12" type="Text" name=""/>
+      <element_ref id="16" type="Text" name="Calculator"/>
+      <element_ref id="17" type="ListItem" name="Standard Calculator"/>
+      <element_ref id="18" type="ListItem" name="Scientific Calculator"/>
+      <element_ref id="19" type="ListItem" name="Graphing Calculator"/>
+      <element_ref id="20" type="ListItem" name="Programmer Calculator"/>
+      <element_ref id="21" type="ListItem" name="Date calculation Calculator"/>
+      <element_ref id="22" type="Text" name="Converter"/>
+      <element_ref id="23" type="ListItem" name="Currency Converter"/>
+      <element_ref id="24" type="ListItem" name="Volume Converter"/>
+      <element_ref id="25" type="ListItem" name="Length Converter"/>
+      <element_ref id="26" type="ListItem" name="Weight and mass Converter"/>
+      <element_ref id="27" type="ListItem" name="Temperature Converter"/>
+      <element_ref id="28" type="ListItem" name="Energy Converter"/>
+      <element_ref id="29" type="ListItem" name="Area Converter"/>
+      <element_ref id="30" type="ListItem" name="Speed Converter"/>
+      <element_ref id="31" type="ListItem" name="Time Converter"/>
+      <element_ref id="32" type="ListItem" name="Power Converter"/>
+      <element_ref id="33" type="ListItem" name="Data Converter"/>
+      <element_ref id="34" type="ListItem" name="Pressure Converter"/>
+      <element_ref id="35" type="ListItem" name="Angle Converter"/>
+      <element_ref id="36" type="ScrollBar" name="Vertical"/>
+      <element_ref id="37" type="Pane" name=""/>
+      <element_ref id="39" type="ListItem" name="Settings"/>
+      <element_ref id="40" type="Group" name=""/>
+      <element_ref id="51" type="Group" name="Display controls"/>
+      <element_ref id="56" type="Group" name="Standard functions"/>
+      <element_ref id="60" type="Group" name="Standard operators"/>
+      <element_ref id="79" type="Text" name="Standard Calculator mode"/>
+      <element_ref id="81" type="Button" name="Close"/>
+      <element_ref id="82" type="Pane" name=""/>
+    </section>
+    <section name="display_area" element_count="2">
+      <element_ref id="41" type="Text" name="Expression is "/>
+      <element_ref id="42" type="Text" name="Display is 0"/>
+    </section>
+    <section name="number_pad" element_count="27">
+      <element_ref id="43" type="Button" name="Open history flyout"/>
+      <element_ref id="52" type="Button" name="Percent"/>
+      <element_ref id="53" type="Button" name="Clear entry"/>
+      <element_ref id="54" type="Button" name="Clear"/>
+      <element_ref id="55" type="Button" name="Backspace"/>
+      <element_ref id="57" type="Button" name="Reciprocal"/>
+      <element_ref id="58" type="Button" name="Square"/>
+      <element_ref id="59" type="Button" name="Square root"/>
+      <element_ref id="61" type="Button" name="Divide by"/>
+      <element_ref id="62" type="Button" name="Multiply by"/>
+      <element_ref id="63" type="Button" name="Minus"/>
+      <element_ref id="64" type="Button" name="Plus"/>
+      <element_ref id="65" type="Button" name="Equals"/>
+      <element_ref id="66" type="Group" name="Number pad"/>
+      <element_ref id="67" type="Button" name="Zero"/>
+      <element_ref id="68" type="Button" name="One"/>
+      <element_ref id="69" type="Button" name="Two"/>
+      <element_ref id="70" type="Button" name="Three"/>
+      <element_ref id="71" type="Button" name="Four"/>
+      <element_ref id="72" type="Button" name="Five"/>
+      <element_ref id="73" type="Button" name="Six"/>
+      <element_ref id="74" type="Button" name="Seven"/>
+      <element_ref id="75" type="Button" name="Eight"/>
+      <element_ref id="76" type="Button" name="Nine"/>
+      <element_ref id="77" type="Button" name="Decimal separator"/>
+      <element_ref id="78" type="Button" name="Positive negative"/>
+      <element_ref id="80" type="Button" name="Keep on top"/>
+    </section>
+    <section name="memory_operations" element_count="7">
+      <element_ref id="44" type="Group" name="Memory controls"/>
+      <element_ref id="45" type="Button" name="Clear all memory"/>
+      <element_ref id="46" type="Button" name="Memory recall"/>
+      <element_ref id="47" type="Button" name="Memory add"/>
+      <element_ref id="48" type="Button" name="Memory subtract"/>
+      <element_ref id="49" type="Button" name="Memory store"/>
+      <element_ref id="50" type="Button" name="Open memory flyout"/>
+    </section>
+  </page_sections>
+  <interactive_elements total_count="7">
+    <section name="general_controls" count="4">
+      <interactive_element xml_id="3" type="MenuItem" name="System" automation_id=""/>
+      <interactive_element xml_id="4" type="Button" name="Minimize Calculator" automation_id="Minimize"/>
+      <interactive_element xml_id="5" type="Button" name="Maximize Calculator" automation_id="Maximize"/>
+      <interactive_element xml_id="6" type="Button" name="Close Calculator" automation_id="Close"/>
+    </section>
+    <section name="navigation" count="1">
+      <interactive_element xml_id="11" type="Button" name="Close Navigation" automation_id="TogglePaneButton"/>
+    </section>
+    <section name="number_pad" count="2">
+      <interactive_element xml_id="43" type="Button" name="Open history flyout" automation_id="HistoryButton"/>
+      <interactive_element xml_id="80" type="Button" name="Keep on top" automation_id="NormalAlwaysOnTopButton"/>
+    </section>
+  </interactive_elements>
+  <locator_recommendations>
+    <best_practices>
+      <practice priority="1">Prefer AutomationId over Name for stability</practice>
+      <practice priority="2">Use combined selectors (AutomationId + Name) for maximum reliability</practice>
+      <practice priority="3">Avoid ClassName-only selectors as they can be fragile</practice>
+      <practice priority="4">Consider xpath with contains() for partial text matches</practice>
+      <practice priority="5">Implement wait strategies for dynamic content</practice>
+    </best_practices>
+  </locator_recommendations>
+</test_automation_model>

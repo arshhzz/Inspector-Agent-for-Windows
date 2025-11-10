@@ -1,0 +1,1727 @@
+{
+  "identifier": "notepad",
+  "timestamp": "20251107-122134",
+  "mode": "interactive",
+  "max_interactions_allowed": 500,
+  "root": {
+    "control_type": "Window",
+    "name": "a.zip.txt - Notepad",
+    "automation_id": "",
+    "class_name": "Notepad",
+    "process_id": 14744,
+    "runtime_id": [
+      42,
+      1313604
+    ],
+    "framework_id": "Win32",
+    "rectangle": {
+      "left": 80,
+      "top": 80,
+      "right": 848,
+      "bottom": 556
+    },
+    "is_enabled": true,
+    "is_visible": true,
+    "handle": 1313604,
+    "actions_performed": [],
+    "depth": 0,
+    "children": [
+      {
+        "control_type": "Pane",
+        "name": "",
+        "automation_id": "",
+        "class_name": "Microsoft.UI.Content.DesktopChildSiteBridge",
+        "process_id": 14744,
+        "runtime_id": [
+          42,
+          199748
+        ],
+        "framework_id": "Win32",
+        "rectangle": {
+          "left": 819,
+          "top": 173,
+          "right": 837,
+          "bottom": 508
+        },
+        "is_enabled": true,
+        "is_visible": true,
+        "handle": 199748,
+        "actions_performed": [],
+        "depth": 1,
+        "children": [
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "InputSiteWindowClass",
+            "process_id": 14744,
+            "runtime_id": [
+              42,
+              134310
+            ],
+            "framework_id": "XAML",
+            "rectangle": {
+              "left": 819,
+              "top": 173,
+              "right": 837,
+              "bottom": 508
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 134310,
+            "actions_performed": [],
+            "depth": 2,
+            "children": [
+              {
+                "control_type": "Pane",
+                "name": "",
+                "automation_id": "ScrollViewer",
+                "class_name": "ScrollViewer",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  134310,
+                  4,
+                  1
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 819,
+                  "top": 173,
+                  "right": 836,
+                  "bottom": 508
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": [
+                  {
+                    "control_type": "ScrollBar",
+                    "name": "Vertical",
+                    "automation_id": "VerticalScrollBar",
+                    "class_name": "ScrollBar",
+                    "process_id": 14744,
+                    "runtime_id": [
+                      42,
+                      134310,
+                      4,
+                      2
+                    ],
+                    "framework_id": "XAML",
+                    "rectangle": {
+                      "left": 0,
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0
+                    },
+                    "is_enabled": true,
+                    "is_visible": false,
+                    "handle": null,
+                    "actions_performed": [],
+                    "depth": 4,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "control_type": "Pane",
+        "name": "",
+        "automation_id": "",
+        "class_name": "NotepadTextBox",
+        "process_id": 14744,
+        "runtime_id": [
+          42,
+          134266
+        ],
+        "framework_id": "Win32",
+        "rectangle": {
+          "left": 88,
+          "top": 173,
+          "right": 840,
+          "bottom": 508
+        },
+        "is_enabled": true,
+        "is_visible": true,
+        "handle": 134266,
+        "actions_performed": [],
+        "depth": 1,
+        "children": [
+          {
+            "control_type": "Document",
+            "name": "Text editor",
+            "automation_id": "",
+            "class_name": "RichEditD2DPT",
+            "process_id": 14744,
+            "runtime_id": [
+              42,
+              134200
+            ],
+            "framework_id": "Win32",
+            "rectangle": {
+              "left": 88,
+              "top": 173,
+              "right": 840,
+              "bottom": 508
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 134200,
+            "actions_performed": [],
+            "depth": 2,
+            "children": [
+              {
+                "control_type": "ScrollBar",
+                "name": "Vertical",
+                "automation_id": "NonClientVerticalScrollBar",
+                "class_name": "",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  134200,
+                  3,
+                  -2147483647,
+                  134200,
+                  -5,
+                  0
+                ],
+                "framework_id": "",
+                "rectangle": {
+                  "left": 819,
+                  "top": 173,
+                  "right": 840,
+                  "bottom": 508
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": [
+                  {
+                    "control_type": "Button",
+                    "name": "Line up",
+                    "automation_id": "UpButton",
+                    "class_name": "",
+                    "process_id": 14744,
+                    "runtime_id": [
+                      42,
+                      134200,
+                      3,
+                      -2147483647,
+                      134200,
+                      -5,
+                      1
+                    ],
+                    "framework_id": "",
+                    "rectangle": {
+                      "left": 819,
+                      "top": 173,
+                      "right": 840,
+                      "bottom": 194
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "actions_performed": [],
+                    "depth": 4,
+                    "children": []
+                  },
+                  {
+                    "control_type": "Thumb",
+                    "name": "Position",
+                    "automation_id": "ScrollbarThumb",
+                    "class_name": "",
+                    "process_id": 14744,
+                    "runtime_id": [
+                      42,
+                      134200,
+                      3,
+                      -2147483647,
+                      134200,
+                      -5,
+                      3
+                    ],
+                    "framework_id": "",
+                    "rectangle": {
+                      "left": 819,
+                      "top": 194,
+                      "right": 840,
+                      "bottom": 214
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "actions_performed": [],
+                    "depth": 4,
+                    "children": []
+                  },
+                  {
+                    "control_type": "Button",
+                    "name": "Page down",
+                    "automation_id": "DownPageButton",
+                    "class_name": "",
+                    "process_id": 14744,
+                    "runtime_id": [
+                      42,
+                      134200,
+                      3,
+                      -2147483647,
+                      134200,
+                      -5,
+                      4
+                    ],
+                    "framework_id": "",
+                    "rectangle": {
+                      "left": 819,
+                      "top": 214,
+                      "right": 840,
+                      "bottom": 487
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "actions_performed": [],
+                    "depth": 4,
+                    "children": []
+                  },
+                  {
+                    "control_type": "Button",
+                    "name": "Line down",
+                    "automation_id": "DownButton",
+                    "class_name": "",
+                    "process_id": 14744,
+                    "runtime_id": [
+                      42,
+                      134200,
+                      3,
+                      -2147483647,
+                      134200,
+                      -5,
+                      5
+                    ],
+                    "framework_id": "",
+                    "rectangle": {
+                      "left": 819,
+                      "top": 487,
+                      "right": 840,
+                      "bottom": 508
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "actions_performed": [],
+                    "depth": 4,
+                    "children": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "control_type": "Pane",
+        "name": "",
+        "automation_id": "",
+        "class_name": "Microsoft.UI.Content.DesktopChildSiteBridge",
+        "process_id": 14744,
+        "runtime_id": [
+          42,
+          134282
+        ],
+        "framework_id": "Win32",
+        "rectangle": {
+          "left": 138,
+          "top": 92,
+          "right": 617,
+          "bottom": 132
+        },
+        "is_enabled": true,
+        "is_visible": true,
+        "handle": 134282,
+        "actions_performed": [],
+        "depth": 1,
+        "children": [
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "InputSiteWindowClass",
+            "process_id": 14744,
+            "runtime_id": [
+              42,
+              134288
+            ],
+            "framework_id": "XAML",
+            "rectangle": {
+              "left": 138,
+              "top": 92,
+              "right": 617,
+              "bottom": 132
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 134288,
+            "actions_performed": [],
+            "depth": 2,
+            "children": [
+              {
+                "control_type": "Tab",
+                "name": "",
+                "automation_id": "Tabs",
+                "class_name": "Microsoft.UI.Xaml.Controls.TabView",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  134288,
+                  4,
+                  3
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 138,
+                  "top": 92,
+                  "right": 617,
+                  "bottom": 132
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": [
+                  {
+                    "control_type": "List",
+                    "name": "",
+                    "automation_id": "TabListView",
+                    "class_name": "ListView",
+                    "process_id": 14744,
+                    "runtime_id": [
+                      42,
+                      134288,
+                      4,
+                      5
+                    ],
+                    "framework_id": "XAML",
+                    "rectangle": {
+                      "left": 140,
+                      "top": 92,
+                      "right": 572,
+                      "bottom": 132
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "actions_performed": [],
+                    "depth": 4,
+                    "children": [
+                      {
+                        "control_type": "TabItem",
+                        "name": "Total Entries 58. Modified.",
+                        "automation_id": "",
+                        "class_name": "ListViewItem",
+                        "process_id": 14744,
+                        "runtime_id": [
+                          42,
+                          134288,
+                          4,
+                          7
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 0,
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0
+                        },
+                        "is_enabled": true,
+                        "is_visible": false,
+                        "handle": null,
+                        "actions_performed": [
+                          "selected_tab"
+                        ],
+                        "depth": 5,
+                        "children": [
+                          {
+                            "control_type": "Text",
+                            "name": "Total Entries 58",
+                            "automation_id": "",
+                            "class_name": "TextBlock",
+                            "process_id": 14744,
+                            "runtime_id": [
+                              42,
+                              134288,
+                              4,
+                              12
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 205,
+                              "top": 102,
+                              "right": 247,
+                              "bottom": 121
+                            },
+                            "is_enabled": true,
+                            "is_visible": true,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "control_type": "TabItem",
+                        "name": "storage.sqlite. Unmodified.",
+                        "automation_id": "",
+                        "class_name": "ListViewItem",
+                        "process_id": 14744,
+                        "runtime_id": [
+                          42,
+                          134288,
+                          4,
+                          8
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 294,
+                          "top": 92,
+                          "right": 394,
+                          "bottom": 132
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "selected_tab"
+                        ],
+                        "depth": 5,
+                        "children": [
+                          {
+                            "control_type": "Text",
+                            "name": "storage.sqlite",
+                            "automation_id": "",
+                            "class_name": "TextBlock",
+                            "process_id": 14744,
+                            "runtime_id": [
+                              42,
+                              134288,
+                              4,
+                              14
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 370,
+                              "top": 11,
+                              "right": 463,
+                              "bottom": 30
+                            },
+                            "is_enabled": true,
+                            "is_visible": true,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "Button",
+                            "name": "Close Tab",
+                            "automation_id": "CloseButton",
+                            "class_name": "Button",
+                            "process_id": 14744,
+                            "runtime_id": [
+                              42,
+                              134288,
+                              4,
+                              15
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 612,
+                              "top": 6,
+                              "right": 652,
+                              "bottom": 36
+                            },
+                            "is_enabled": true,
+                            "is_visible": true,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "control_type": "TabItem",
+                        "name": "a.jar. Unmodified.",
+                        "automation_id": "",
+                        "class_name": "ListViewItem",
+                        "process_id": 14744,
+                        "runtime_id": [
+                          42,
+                          134288,
+                          4,
+                          9
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 659,
+                          "top": 1,
+                          "right": 959,
+                          "bottom": 41
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "selected_tab"
+                        ],
+                        "depth": 5,
+                        "children": [
+                          {
+                            "control_type": "Text",
+                            "name": "a.jar",
+                            "automation_id": "",
+                            "class_name": "TextBlock",
+                            "process_id": 14744,
+                            "runtime_id": [
+                              42,
+                              134288,
+                              4,
+                              17
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 670,
+                              "top": 11,
+                              "right": 699,
+                              "bottom": 30
+                            },
+                            "is_enabled": true,
+                            "is_visible": true,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "Button",
+                            "name": "Close Tab",
+                            "automation_id": "CloseButton",
+                            "class_name": "Button",
+                            "process_id": 14744,
+                            "runtime_id": [
+                              42,
+                              134288,
+                              4,
+                              18
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 912,
+                              "top": 6,
+                              "right": 952,
+                              "bottom": 36
+                            },
+                            "is_enabled": true,
+                            "is_visible": true,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "control_type": "TabItem",
+                        "name": "a.zip.txt. Unmodified.",
+                        "automation_id": "",
+                        "class_name": "ListViewItem",
+                        "process_id": 14744,
+                        "runtime_id": [
+                          42,
+                          134288,
+                          4,
+                          10
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 959,
+                          "top": 1,
+                          "right": 1259,
+                          "bottom": 41
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "selected_tab"
+                        ],
+                        "depth": 5,
+                        "children": [
+                          {
+                            "control_type": "Text",
+                            "name": "a.zip.txt",
+                            "automation_id": "",
+                            "class_name": "TextBlock",
+                            "process_id": 14744,
+                            "runtime_id": [
+                              42,
+                              134288,
+                              4,
+                              20
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 970,
+                              "top": 11,
+                              "right": 1022,
+                              "bottom": 30
+                            },
+                            "is_enabled": true,
+                            "is_visible": true,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "Button",
+                            "name": "Close Tab",
+                            "automation_id": "CloseButton",
+                            "class_name": "Button",
+                            "process_id": 14744,
+                            "runtime_id": [
+                              42,
+                              134288,
+                              4,
+                              21
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "control_type": "TabItem",
+                        "name": "a.zip.txt. Unmodified.",
+                        "automation_id": "",
+                        "class_name": "ListViewItem",
+                        "process_id": 14744,
+                        "runtime_id": [
+                          42,
+                          134288,
+                          4,
+                          11
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 1259,
+                          "top": 1,
+                          "right": 1559,
+                          "bottom": 41
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "selected_tab"
+                        ],
+                        "depth": 5,
+                        "children": [
+                          {
+                            "control_type": "Text",
+                            "name": "a.zip.txt",
+                            "automation_id": "",
+                            "class_name": "TextBlock",
+                            "process_id": 14744,
+                            "runtime_id": [
+                              42,
+                              134288,
+                              4,
+                              23
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 1270,
+                              "top": 11,
+                              "right": 1322,
+                              "bottom": 30
+                            },
+                            "is_enabled": true,
+                            "is_visible": true,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "Button",
+                            "name": "Close Tab",
+                            "automation_id": "CloseButton",
+                            "class_name": "Button",
+                            "process_id": 14744,
+                            "runtime_id": [
+                              42,
+                              134288,
+                              4,
+                              24
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 1512,
+                              "top": 6,
+                              "right": 1552,
+                              "bottom": 36
+                            },
+                            "is_enabled": true,
+                            "is_visible": true,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "control_type": "Button",
+                    "name": "Add New Tab",
+                    "automation_id": "AddButton",
+                    "class_name": "Button",
+                    "process_id": 14744,
+                    "runtime_id": [
+                      42,
+                      134288,
+                      4,
+                      6
+                    ],
+                    "framework_id": "XAML",
+                    "rectangle": {
+                      "left": 1567,
+                      "top": 7,
+                      "right": 1607,
+                      "bottom": 37
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "actions_performed": [],
+                    "depth": 4,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "control_type": "Pane",
+                "name": "Notepad automatically saves your progress. All your content will be available the next time you open Notepad.",
+                "automation_id": "TeachingTip",
+                "class_name": "Microsoft.UI.Xaml.Controls.TeachingTip",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  134288,
+                  4,
+                  4
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 0,
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0
+                },
+                "is_enabled": true,
+                "is_visible": false,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "control_type": "Pane",
+        "name": "",
+        "automation_id": "",
+        "class_name": "Microsoft.UI.Content.DesktopChildSiteBridge",
+        "process_id": 14744,
+        "runtime_id": [
+          42,
+          134296
+        ],
+        "framework_id": "Win32",
+        "rectangle": {
+          "left": -1,
+          "top": 41,
+          "right": 1921,
+          "bottom": 82
+        },
+        "is_enabled": true,
+        "is_visible": true,
+        "handle": 134296,
+        "actions_performed": [],
+        "depth": 1,
+        "children": [
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "InputSiteWindowClass",
+            "process_id": 14744,
+            "runtime_id": [
+              42,
+              134294
+            ],
+            "framework_id": "XAML",
+            "rectangle": {
+              "left": -1,
+              "top": 41,
+              "right": 1921,
+              "bottom": 82
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": 134294,
+            "actions_performed": [],
+            "depth": 2,
+            "children": [
+              {
+                "control_type": "MenuBar",
+                "name": "",
+                "automation_id": "MenuBar",
+                "class_name": "",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  134294,
+                  4,
+                  27
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": -1,
+                  "top": 41,
+                  "right": 198,
+                  "bottom": 81
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": [
+                  {
+                    "control_type": "MenuItem",
+                    "name": "File",
+                    "automation_id": "File",
+                    "class_name": "Microsoft.UI.Xaml.Controls.MenuBarItem",
+                    "process_id": 14744,
+                    "runtime_id": [
+                      42,
+                      134294,
+                      4,
+                      41
+                    ],
+                    "framework_id": "XAML",
+                    "rectangle": {
+                      "left": 4,
+                      "top": 41,
+                      "right": 56,
+                      "bottom": 81
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "actions_performed": [
+                      "expanded_menu"
+                    ],
+                    "depth": 4,
+                    "children": []
+                  },
+                  {
+                    "control_type": "MenuItem",
+                    "name": "Edit",
+                    "automation_id": "Edit",
+                    "class_name": "Microsoft.UI.Xaml.Controls.MenuBarItem",
+                    "process_id": 14744,
+                    "runtime_id": [
+                      42,
+                      134294,
+                      4,
+                      42
+                    ],
+                    "framework_id": "XAML",
+                    "rectangle": {
+                      "left": 66,
+                      "top": 41,
+                      "right": 121,
+                      "bottom": 81
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "actions_performed": [
+                      "expanded_menu"
+                    ],
+                    "depth": 4,
+                    "children": []
+                  },
+                  {
+                    "control_type": "MenuItem",
+                    "name": "View",
+                    "automation_id": "View",
+                    "class_name": "Microsoft.UI.Xaml.Controls.MenuBarItem",
+                    "process_id": 14744,
+                    "runtime_id": [
+                      42,
+                      134294,
+                      4,
+                      43
+                    ],
+                    "framework_id": "XAML",
+                    "rectangle": {
+                      "left": 131,
+                      "top": 41,
+                      "right": 193,
+                      "bottom": 81
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "actions_performed": [
+                      "expanded_menu"
+                    ],
+                    "depth": 4,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "control_type": "Button",
+                "name": "Headings",
+                "automation_id": "",
+                "class_name": "Microsoft.UI.Xaml.Controls.DropDownButton",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  134294,
+                  4,
+                  28
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 809,
+                  "top": 41,
+                  "right": 880,
+                  "bottom": 81
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": []
+              },
+              {
+                "control_type": "Button",
+                "name": "Lists",
+                "automation_id": "",
+                "class_name": "Microsoft.UI.Xaml.Controls.DropDownButton",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  134294,
+                  4,
+                  29
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 880,
+                  "top": 41,
+                  "right": 951,
+                  "bottom": 81
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": []
+              },
+              {
+                "control_type": "Button",
+                "name": "Bold (Ctrl+B)",
+                "automation_id": "",
+                "class_name": "ToggleButton",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  134294,
+                  4,
+                  30
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 951,
+                  "top": 41,
+                  "right": 991,
+                  "bottom": 81
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": []
+              },
+              {
+                "control_type": "Button",
+                "name": "Italic (Ctrl+I)",
+                "automation_id": "",
+                "class_name": "ToggleButton",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  134294,
+                  4,
+                  31
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 991,
+                  "top": 41,
+                  "right": 1030,
+                  "bottom": 81
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": []
+              },
+              {
+                "control_type": "Button",
+                "name": "Link (Ctrl+K)",
+                "automation_id": "",
+                "class_name": "ToggleButton",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  134294,
+                  4,
+                  32
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 1031,
+                  "top": 41,
+                  "right": 1071,
+                  "bottom": 81
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": []
+              },
+              {
+                "control_type": "Button",
+                "name": "Clear formatting (Ctrl+Space)",
+                "automation_id": "",
+                "class_name": "ToggleButton",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  134294,
+                  4,
+                  33
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 1071,
+                  "top": 41,
+                  "right": 1111,
+                  "bottom": 81
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": []
+              },
+              {
+                "control_type": "Button",
+                "name": "Copilot (Preview)",
+                "automation_id": "RewriteDropDownButton",
+                "class_name": "Microsoft.UI.Xaml.Controls.DropDownButton",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  134294,
+                  4,
+                  34
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 1752,
+                  "top": 41,
+                  "right": 1825,
+                  "bottom": 81
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": [
+                  {
+                    "control_type": "Image",
+                    "name": "",
+                    "automation_id": "",
+                    "class_name": "Image",
+                    "process_id": 14744,
+                    "runtime_id": [
+                      42,
+                      134294,
+                      4,
+                      56
+                    ],
+                    "framework_id": "XAML",
+                    "rectangle": {
+                      "left": 1766,
+                      "top": 50,
+                      "right": 1786,
+                      "bottom": 70
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "actions_performed": [],
+                    "depth": 4,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "control_type": "Button",
+                "name": "User avatar",
+                "automation_id": "AvatarButton",
+                "class_name": "Button",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  134294,
+                  4,
+                  35
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 1830,
+                  "top": 41,
+                  "right": 1868,
+                  "bottom": 81
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": []
+              },
+              {
+                "control_type": "Button",
+                "name": "Settings",
+                "automation_id": "SettingsButton",
+                "class_name": "Button",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  134294,
+                  4,
+                  38
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 1873,
+                  "top": 41,
+                  "right": 1910,
+                  "bottom": 81
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": []
+              },
+              {
+                "control_type": "Window",
+                "name": "",
+                "automation_id": "PrivacyTeachingTip",
+                "class_name": "Microsoft.UI.Xaml.Controls.TeachingTip",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  134294,
+                  4,
+                  39
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 0,
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0
+                },
+                "is_enabled": true,
+                "is_visible": false,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": []
+              },
+              {
+                "control_type": "Window",
+                "name": "",
+                "automation_id": "CowriterTeachingTip",
+                "class_name": "Microsoft.UI.Xaml.Controls.TeachingTip",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  134294,
+                  4,
+                  40
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 0,
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0
+                },
+                "is_enabled": true,
+                "is_visible": false,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "control_type": "Pane",
+        "name": "",
+        "automation_id": "",
+        "class_name": "Microsoft.UI.Content.DesktopChildSiteBridge",
+        "process_id": 14744,
+        "runtime_id": [
+          42,
+          134280
+        ],
+        "framework_id": "Win32",
+        "rectangle": {
+          "left": -1,
+          "top": 981,
+          "right": 1921,
+          "bottom": 1021
+        },
+        "is_enabled": false,
+        "is_visible": true,
+        "handle": 134280,
+        "actions_performed": [],
+        "depth": 1,
+        "children": [
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "InputSiteWindowClass",
+            "process_id": 14744,
+            "runtime_id": [
+              42,
+              1510192
+            ],
+            "framework_id": "XAML",
+            "rectangle": {
+              "left": -1,
+              "top": 981,
+              "right": 1921,
+              "bottom": 1021
+            },
+            "is_enabled": false,
+            "is_visible": true,
+            "handle": 1510192,
+            "actions_performed": [],
+            "depth": 2,
+            "children": [
+              {
+                "control_type": "Text",
+                "name": "Line 1,\nColumn 1",
+                "automation_id": "ContentTextBlock",
+                "class_name": "TextBlock",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  1510192,
+                  4,
+                  59
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 19,
+                  "top": 991,
+                  "right": 93,
+                  "bottom": 1011
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": []
+              },
+              {
+                "control_type": "Text",
+                "name": "6,653 characters",
+                "automation_id": "ContentTextBlock",
+                "class_name": "TextBlock",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  1510192,
+                  4,
+                  60
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 130,
+                  "top": 991,
+                  "right": 240,
+                  "bottom": 1011
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": []
+              },
+              {
+                "control_type": "Text",
+                "name": "Plain text",
+                "automation_id": "ContentTextBlock",
+                "class_name": "TextBlock",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  1510192,
+                  4,
+                  61
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 383,
+                  "top": 981,
+                  "right": 461,
+                  "bottom": 1021
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": []
+              },
+              {
+                "control_type": "Text",
+                "name": "Zoom",
+                "automation_id": "ContentTextBlock",
+                "class_name": "TextBlock",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  1510192,
+                  4,
+                  62
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 1458,
+                  "top": 991,
+                  "right": 1496,
+                  "bottom": 1011
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": []
+              },
+              {
+                "control_type": "Text",
+                "name": " Windows (CRLF)",
+                "automation_id": "ContentTextBlock",
+                "class_name": "TextBlock",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  1510192,
+                  4,
+                  63
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 1543,
+                  "top": 991,
+                  "right": 1656,
+                  "bottom": 1011
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": []
+              },
+              {
+                "control_type": "Text",
+                "name": " UTF-8",
+                "automation_id": "ContentTextBlock",
+                "class_name": "TextBlock",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  1510192,
+                  4,
+                  64
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 1753,
+                  "top": 991,
+                  "right": 1798,
+                  "bottom": 1011
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "control_type": "TitleBar",
+        "name": "",
+        "automation_id": "",
+        "class_name": "",
+        "process_id": 14744,
+        "runtime_id": [
+          42,
+          1313604,
+          3,
+          -2147483647,
+          1313604,
+          -2,
+          0
+        ],
+        "framework_id": "",
+        "rectangle": {
+          "left": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0
+        },
+        "is_enabled": true,
+        "is_visible": false,
+        "handle": null,
+        "actions_performed": [],
+        "depth": 1,
+        "children": [
+          {
+            "control_type": "MenuBar",
+            "name": "System",
+            "automation_id": "MenuBar",
+            "class_name": "",
+            "process_id": 14744,
+            "runtime_id": [
+              42,
+              1313604,
+              3,
+              -2147483646,
+              14744,
+              66229,
+              0
+            ],
+            "framework_id": "",
+            "rectangle": {
+              "left": 0,
+              "top": 0,
+              "right": 28,
+              "bottom": 28
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": null,
+            "actions_performed": [],
+            "depth": 2,
+            "children": [
+              {
+                "control_type": "MenuItem",
+                "name": "System",
+                "automation_id": "",
+                "class_name": "",
+                "process_id": 14744,
+                "runtime_id": [
+                  42,
+                  1313604,
+                  3,
+                  -2147483646,
+                  14744,
+                  66229,
+                  1
+                ],
+                "framework_id": "",
+                "rectangle": {
+                  "left": 0,
+                  "top": 0,
+                  "right": 28,
+                  "bottom": 28
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [
+                  "expanded_menu"
+                ],
+                "depth": 3,
+                "children": []
+              }
+            ]
+          },
+          {
+            "control_type": "Button",
+            "name": "Minimize",
+            "automation_id": "",
+            "class_name": "",
+            "process_id": 14744,
+            "runtime_id": [
+              42,
+              1313604,
+              3,
+              -2147483647,
+              1313604,
+              -2,
+              2
+            ],
+            "framework_id": "",
+            "rectangle": {
+              "left": 1740,
+              "top": 0,
+              "right": 1800,
+              "bottom": 36
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": null,
+            "actions_performed": [],
+            "depth": 2,
+            "children": []
+          },
+          {
+            "control_type": "Button",
+            "name": "Restore",
+            "automation_id": "",
+            "class_name": "",
+            "process_id": 14744,
+            "runtime_id": [
+              42,
+              1313604,
+              3,
+              -2147483647,
+              1313604,
+              -2,
+              3
+            ],
+            "framework_id": "",
+            "rectangle": {
+              "left": 1800,
+              "top": 0,
+              "right": 1859,
+              "bottom": 36
+            },
+            "is_enabled": false,
+            "is_visible": true,
+            "handle": null,
+            "actions_performed": [],
+            "depth": 2,
+            "children": []
+          },
+          {
+            "control_type": "Button",
+            "name": "Close",
+            "automation_id": "",
+            "class_name": "",
+            "process_id": 14744,
+            "runtime_id": [
+              42,
+              1313604,
+              3,
+              -2147483647,
+              1313604,
+              -2,
+              5
+            ],
+            "framework_id": "",
+            "rectangle": {
+              "left": 1859,
+              "top": 0,
+              "right": 1920,
+              "bottom": 36
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": null,
+            "actions_performed": [],
+            "depth": 2,
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "statistics": {
+    "total_interactions_performed": 9,
+    "exploration_complete": true
+  }
+}

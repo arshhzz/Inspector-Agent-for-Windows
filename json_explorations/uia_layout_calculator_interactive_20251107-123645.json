@@ -1,0 +1,2451 @@
+{
+  "identifier": "calculator",
+  "timestamp": "20251107-123645",
+  "mode": "interactive",
+  "max_interactions_allowed": 200,
+  "root": {
+    "control_type": "Window",
+    "name": "Calculator",
+    "automation_id": "",
+    "class_name": "ApplicationFrameWindow",
+    "process_id": 24024,
+    "runtime_id": [
+      42,
+      658754
+    ],
+    "framework_id": "Win32",
+    "rectangle": {
+      "left": 50,
+      "top": 0,
+      "right": 468,
+      "bottom": 675
+    },
+    "is_enabled": true,
+    "is_visible": true,
+    "handle": 658754,
+    "actions_performed": [],
+    "depth": 0,
+    "children": [
+      {
+        "control_type": "Window",
+        "name": "Calculator",
+        "automation_id": "TitleBar",
+        "class_name": "ApplicationFrameTitleBarWindow",
+        "process_id": 24024,
+        "runtime_id": [
+          42,
+          724274
+        ],
+        "framework_id": "Win32",
+        "rectangle": {
+          "left": 226,
+          "top": 1,
+          "right": 459,
+          "bottom": 41
+        },
+        "is_enabled": true,
+        "is_visible": true,
+        "handle": 724274,
+        "actions_performed": [],
+        "depth": 1,
+        "children": [
+          {
+            "control_type": "MenuBar",
+            "name": "System",
+            "automation_id": "SystemMenuBar",
+            "class_name": "",
+            "process_id": 24024,
+            "runtime_id": [
+              42,
+              724274,
+              4,
+              0
+            ],
+            "framework_id": "",
+            "rectangle": {
+              "left": 0,
+              "top": 0,
+              "right": 0,
+              "bottom": 0
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": null,
+            "actions_performed": [],
+            "depth": 2,
+            "children": [
+              {
+                "control_type": "MenuItem",
+                "name": "System",
+                "automation_id": "",
+                "class_name": "",
+                "process_id": 24024,
+                "runtime_id": [
+                  42,
+                  724274,
+                  4,
+                  65535
+                ],
+                "framework_id": "",
+                "rectangle": {
+                  "left": 0,
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [
+                  "expanded_menu"
+                ],
+                "depth": 3,
+                "ui_change_detected": {
+                  "children_before": 0,
+                  "children_after": 0,
+                  "new_elements_revealed": 0,
+                  "ui_changed": false
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "control_type": "Button",
+            "name": "Minimize Calculator",
+            "automation_id": "Minimize",
+            "class_name": "",
+            "process_id": 24024,
+            "runtime_id": [
+              42,
+              724274,
+              4,
+              1
+            ],
+            "framework_id": "",
+            "rectangle": {
+              "left": 288,
+              "top": 1,
+              "right": 345,
+              "bottom": 41
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": null,
+            "actions_performed": [
+              "button_skipped_not_safe"
+            ],
+            "depth": 2,
+            "ui_change_detected": {
+              "children_before": 0,
+              "children_after": 0,
+              "new_elements_revealed": 0,
+              "ui_changed": false
+            },
+            "children": []
+          },
+          {
+            "control_type": "Button",
+            "name": "Maximize Calculator",
+            "automation_id": "Maximize",
+            "class_name": "",
+            "process_id": 24024,
+            "runtime_id": [
+              42,
+              724274,
+              4,
+              2
+            ],
+            "framework_id": "",
+            "rectangle": {
+              "left": 345,
+              "top": 1,
+              "right": 402,
+              "bottom": 41
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": null,
+            "actions_performed": [
+              "button_skipped_not_safe"
+            ],
+            "depth": 2,
+            "ui_change_detected": {
+              "children_before": 0,
+              "children_after": 0,
+              "new_elements_revealed": 0,
+              "ui_changed": false
+            },
+            "children": []
+          },
+          {
+            "control_type": "Button",
+            "name": "Close Calculator",
+            "automation_id": "Close",
+            "class_name": "",
+            "process_id": 24024,
+            "runtime_id": [
+              42,
+              724274,
+              4,
+              3
+            ],
+            "framework_id": "",
+            "rectangle": {
+              "left": 402,
+              "top": 1,
+              "right": 459,
+              "bottom": 41
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": null,
+            "actions_performed": [
+              "button_skipped_not_safe"
+            ],
+            "depth": 2,
+            "ui_change_detected": {
+              "children_before": 0,
+              "children_after": 0,
+              "new_elements_revealed": 0,
+              "ui_changed": false
+            },
+            "children": []
+          }
+        ]
+      },
+      {
+        "control_type": "Window",
+        "name": "Calculator",
+        "automation_id": "",
+        "class_name": "Windows.UI.Core.CoreWindow",
+        "process_id": 16056,
+        "runtime_id": [
+          42,
+          3279422
+        ],
+        "framework_id": "XAML",
+        "rectangle": {
+          "left": 59,
+          "top": 1,
+          "right": 459,
+          "bottom": 666
+        },
+        "is_enabled": true,
+        "is_visible": true,
+        "handle": 3279422,
+        "actions_performed": [],
+        "depth": 1,
+        "children": [
+          {
+            "control_type": "Window",
+            "name": "Pop-up",
+            "automation_id": "",
+            "class_name": "Popup",
+            "process_id": 16056,
+            "runtime_id": [
+              42,
+              3279422,
+              4,
+              81
+            ],
+            "framework_id": "XAML",
+            "rectangle": {
+              "left": 59,
+              "top": 1,
+              "right": 459,
+              "bottom": 41
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": null,
+            "actions_performed": [],
+            "depth": 2,
+            "children": []
+          },
+          {
+            "control_type": "Text",
+            "name": "Calculator",
+            "automation_id": "AppName",
+            "class_name": "TextBlock",
+            "process_id": 16056,
+            "runtime_id": [
+              42,
+              3279422,
+              4,
+              2
+            ],
+            "framework_id": "XAML",
+            "rectangle": {
+              "left": 119,
+              "top": 11,
+              "right": 188,
+              "bottom": 31
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": null,
+            "actions_performed": [],
+            "depth": 2,
+            "children": []
+          },
+          {
+            "control_type": "Custom",
+            "name": "",
+            "automation_id": "NavView",
+            "class_name": "",
+            "process_id": 16056,
+            "runtime_id": [
+              42,
+              3279422,
+              4,
+              3
+            ],
+            "framework_id": "XAML",
+            "rectangle": {
+              "left": 59,
+              "top": 41,
+              "right": 459,
+              "bottom": 666
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": null,
+            "actions_performed": [],
+            "depth": 2,
+            "children": [
+              {
+                "control_type": "Button",
+                "name": "Close Navigation",
+                "automation_id": "TogglePaneButton",
+                "class_name": "Button",
+                "process_id": 16056,
+                "runtime_id": [
+                  42,
+                  3279422,
+                  4,
+                  4
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 64,
+                  "top": 49,
+                  "right": 114,
+                  "bottom": 94
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [
+                  "clicked_button"
+                ],
+                "depth": 3,
+                "ui_change_detected": {
+                  "children_before": 1,
+                  "children_after": 1,
+                  "new_elements_revealed": 0,
+                  "ui_changed": false
+                },
+                "children": [
+                  {
+                    "control_type": "Text",
+                    "name": "",
+                    "automation_id": "PaneTitleTextBlock",
+                    "class_name": "TextBlock",
+                    "process_id": 16056,
+                    "runtime_id": [
+                      42,
+                      3279422,
+                      4,
+                      8
+                    ],
+                    "framework_id": "XAML",
+                    "rectangle": {
+                      "left": 0,
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0
+                    },
+                    "is_enabled": true,
+                    "is_visible": false,
+                    "handle": null,
+                    "actions_performed": [],
+                    "depth": 4,
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "control_type": "Window",
+                "name": "",
+                "automation_id": "PaneRoot",
+                "class_name": "SplitViewPane",
+                "process_id": 16056,
+                "runtime_id": [
+                  42,
+                  3279422,
+                  4,
+                  82
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 0,
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0
+                },
+                "is_enabled": true,
+                "is_visible": false,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": [
+                  {
+                    "control_type": "Pane",
+                    "name": "",
+                    "automation_id": "MenuItemsScrollViewer",
+                    "class_name": "ScrollViewer",
+                    "process_id": 16056,
+                    "runtime_id": [
+                      42,
+                      3279422,
+                      4,
+                      84
+                    ],
+                    "framework_id": "XAML",
+                    "rectangle": {
+                      "left": 0,
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0
+                    },
+                    "is_enabled": true,
+                    "is_visible": false,
+                    "handle": null,
+                    "actions_performed": [],
+                    "depth": 4,
+                    "children": [
+                      {
+                        "control_type": "Group",
+                        "name": "",
+                        "automation_id": "MenuItemsHost",
+                        "class_name": "",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          86
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 0,
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0
+                        },
+                        "is_enabled": true,
+                        "is_visible": false,
+                        "handle": null,
+                        "actions_performed": [],
+                        "depth": 5,
+                        "children": [
+                          {
+                            "control_type": "Text",
+                            "name": "Calculator",
+                            "automation_id": "HeaderText",
+                            "class_name": "TextBlock",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              88
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "ListItem",
+                            "name": "Standard Calculator",
+                            "automation_id": "Standard",
+                            "class_name": "Microsoft.UI.Xaml.Controls.NavigationViewItem",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              90
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "ListItem",
+                            "name": "Scientific Calculator",
+                            "automation_id": "Scientific",
+                            "class_name": "Microsoft.UI.Xaml.Controls.NavigationViewItem",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              91
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "ListItem",
+                            "name": "Graphing Calculator",
+                            "automation_id": "Graphing",
+                            "class_name": "Microsoft.UI.Xaml.Controls.NavigationViewItem",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              92
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "ListItem",
+                            "name": "Programmer Calculator",
+                            "automation_id": "Programmer",
+                            "class_name": "Microsoft.UI.Xaml.Controls.NavigationViewItem",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              93
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "ListItem",
+                            "name": "Date calculation Calculator",
+                            "automation_id": "Date",
+                            "class_name": "Microsoft.UI.Xaml.Controls.NavigationViewItem",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              94
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "Text",
+                            "name": "Converter",
+                            "automation_id": "HeaderText",
+                            "class_name": "TextBlock",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              95
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "ListItem",
+                            "name": "Currency Converter",
+                            "automation_id": "Currency",
+                            "class_name": "Microsoft.UI.Xaml.Controls.NavigationViewItem",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              97
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "ListItem",
+                            "name": "Volume Converter",
+                            "automation_id": "Volume",
+                            "class_name": "Microsoft.UI.Xaml.Controls.NavigationViewItem",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              98
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "ListItem",
+                            "name": "Length Converter",
+                            "automation_id": "Length",
+                            "class_name": "Microsoft.UI.Xaml.Controls.NavigationViewItem",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              99
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "ListItem",
+                            "name": "Weight and mass Converter",
+                            "automation_id": "Weight",
+                            "class_name": "Microsoft.UI.Xaml.Controls.NavigationViewItem",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              100
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "ListItem",
+                            "name": "Temperature Converter",
+                            "automation_id": "Temperature",
+                            "class_name": "Microsoft.UI.Xaml.Controls.NavigationViewItem",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              101
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "ListItem",
+                            "name": "Energy Converter",
+                            "automation_id": "Energy",
+                            "class_name": "Microsoft.UI.Xaml.Controls.NavigationViewItem",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              102
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "ListItem",
+                            "name": "Area Converter",
+                            "automation_id": "Area",
+                            "class_name": "Microsoft.UI.Xaml.Controls.NavigationViewItem",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              103
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "ListItem",
+                            "name": "Speed Converter",
+                            "automation_id": "Speed",
+                            "class_name": "Microsoft.UI.Xaml.Controls.NavigationViewItem",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              104
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "ListItem",
+                            "name": "Time Converter",
+                            "automation_id": "Time",
+                            "class_name": "Microsoft.UI.Xaml.Controls.NavigationViewItem",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              105
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "ListItem",
+                            "name": "Power Converter",
+                            "automation_id": "Power",
+                            "class_name": "Microsoft.UI.Xaml.Controls.NavigationViewItem",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              106
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "ListItem",
+                            "name": "Data Converter",
+                            "automation_id": "Data",
+                            "class_name": "Microsoft.UI.Xaml.Controls.NavigationViewItem",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              107
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "ListItem",
+                            "name": "Pressure Converter",
+                            "automation_id": "Pressure",
+                            "class_name": "Microsoft.UI.Xaml.Controls.NavigationViewItem",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              108
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          },
+                          {
+                            "control_type": "ListItem",
+                            "name": "Angle Converter",
+                            "automation_id": "Angle",
+                            "class_name": "Microsoft.UI.Xaml.Controls.NavigationViewItem",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              109
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          }
+                        ]
+                      },
+                      {
+                        "control_type": "ScrollBar",
+                        "name": "Vertical",
+                        "automation_id": "VerticalScrollBar",
+                        "class_name": "ScrollBar",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          87
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 0,
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0
+                        },
+                        "is_enabled": true,
+                        "is_visible": false,
+                        "handle": null,
+                        "actions_performed": [],
+                        "depth": 5,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "control_type": "Pane",
+                    "name": "",
+                    "automation_id": "FooterItemsScrollViewer",
+                    "class_name": "ScrollViewer",
+                    "process_id": 16056,
+                    "runtime_id": [
+                      42,
+                      3279422,
+                      4,
+                      85
+                    ],
+                    "framework_id": "XAML",
+                    "rectangle": {
+                      "left": 0,
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0
+                    },
+                    "is_enabled": true,
+                    "is_visible": false,
+                    "handle": null,
+                    "actions_performed": [],
+                    "depth": 4,
+                    "children": [
+                      {
+                        "control_type": "Group",
+                        "name": "",
+                        "automation_id": "FooterMenuItemsHost",
+                        "class_name": "",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          146
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 0,
+                          "top": 0,
+                          "right": 0,
+                          "bottom": 0
+                        },
+                        "is_enabled": true,
+                        "is_visible": false,
+                        "handle": null,
+                        "actions_performed": [],
+                        "depth": 5,
+                        "children": [
+                          {
+                            "control_type": "ListItem",
+                            "name": "Settings",
+                            "automation_id": "SettingsItem",
+                            "class_name": "Microsoft.UI.Xaml.Controls.NavigationViewItem",
+                            "process_id": 16056,
+                            "runtime_id": [
+                              42,
+                              3279422,
+                              4,
+                              147
+                            ],
+                            "framework_id": "XAML",
+                            "rectangle": {
+                              "left": 0,
+                              "top": 0,
+                              "right": 0,
+                              "bottom": 0
+                            },
+                            "is_enabled": true,
+                            "is_visible": false,
+                            "handle": null,
+                            "actions_performed": [],
+                            "depth": 6,
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "control_type": "Group",
+                "name": "",
+                "automation_id": "",
+                "class_name": "LandmarkTarget",
+                "process_id": 16056,
+                "runtime_id": [
+                  42,
+                  3279422,
+                  4,
+                  5
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 59,
+                  "top": 51,
+                  "right": 459,
+                  "bottom": 661
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": [
+                  {
+                    "control_type": "Text",
+                    "name": "Expression is ",
+                    "automation_id": "CalculatorExpression",
+                    "class_name": "",
+                    "process_id": 16056,
+                    "runtime_id": [
+                      42,
+                      3279422,
+                      4,
+                      9
+                    ],
+                    "framework_id": "XAML",
+                    "rectangle": {
+                      "left": 0,
+                      "top": 0,
+                      "right": 0,
+                      "bottom": 0
+                    },
+                    "is_enabled": true,
+                    "is_visible": false,
+                    "handle": null,
+                    "actions_performed": [],
+                    "depth": 4,
+                    "children": []
+                  },
+                  {
+                    "control_type": "Text",
+                    "name": "Display is 0",
+                    "automation_id": "CalculatorResults",
+                    "class_name": "",
+                    "process_id": 16056,
+                    "runtime_id": [
+                      42,
+                      3279422,
+                      4,
+                      10
+                    ],
+                    "framework_id": "XAML",
+                    "rectangle": {
+                      "left": 59,
+                      "top": 130,
+                      "right": 459,
+                      "bottom": 224
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "actions_performed": [],
+                    "depth": 4,
+                    "children": []
+                  },
+                  {
+                    "control_type": "Button",
+                    "name": "Open history flyout",
+                    "automation_id": "HistoryButton",
+                    "class_name": "Button",
+                    "process_id": 16056,
+                    "runtime_id": [
+                      42,
+                      3279422,
+                      4,
+                      11
+                    ],
+                    "framework_id": "XAML",
+                    "rectangle": {
+                      "left": 409,
+                      "top": 51,
+                      "right": 449,
+                      "bottom": 91
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "actions_performed": [
+                      "clicked_button"
+                    ],
+                    "depth": 4,
+                    "ui_change_detected": {
+                      "children_before": 0,
+                      "children_after": 0,
+                      "new_elements_revealed": 0,
+                      "ui_changed": false
+                    },
+                    "children": []
+                  },
+                  {
+                    "control_type": "Group",
+                    "name": "Memory controls",
+                    "automation_id": "MemoryPanel",
+                    "class_name": "NamedContainerAutomationPeer",
+                    "process_id": 16056,
+                    "runtime_id": [
+                      42,
+                      3279422,
+                      4,
+                      12
+                    ],
+                    "framework_id": "XAML",
+                    "rectangle": {
+                      "left": 64,
+                      "top": 225,
+                      "right": 455,
+                      "bottom": 263
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "actions_performed": [],
+                    "depth": 4,
+                    "children": [
+                      {
+                        "control_type": "Button",
+                        "name": "Clear all memory",
+                        "automation_id": "ClearMemoryButton",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          21
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 64,
+                          "top": 225,
+                          "right": 127,
+                          "bottom": 263
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "click_failed: (-2147220992, None, (None, None, None, 0, None))",
+                          "button_interaction_failed"
+                        ],
+                        "depth": 5,
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Memory recall",
+                        "automation_id": "MemRecall",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          22
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 129,
+                          "top": 225,
+                          "right": 192,
+                          "bottom": 263
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "click_failed: (-2147220992, None, (None, None, None, 0, None))",
+                          "button_interaction_failed"
+                        ],
+                        "depth": 5,
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Memory add",
+                        "automation_id": "MemPlus",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          23
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 194,
+                          "top": 225,
+                          "right": 257,
+                          "bottom": 263
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "click_failed: (-2147220992, None, (None, None, None, 0, None))",
+                          "button_interaction_failed"
+                        ],
+                        "depth": 5,
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Memory subtract",
+                        "automation_id": "MemMinus",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          24
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 260,
+                          "top": 225,
+                          "right": 323,
+                          "bottom": 263
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "click_failed: (-2147220992, None, (None, None, None, 0, None))",
+                          "button_interaction_failed"
+                        ],
+                        "depth": 5,
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Memory store",
+                        "automation_id": "memButton",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          25
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 326,
+                          "top": 225,
+                          "right": 389,
+                          "bottom": 263
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "click_failed: (-2147220992, None, (None, None, None, 0, None))",
+                          "button_interaction_failed"
+                        ],
+                        "depth": 5,
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Open memory flyout",
+                        "automation_id": "MemoryButton",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          26
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 392,
+                          "top": 225,
+                          "right": 455,
+                          "bottom": 263
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "click_failed: (-2147220992, None, (None, None, None, 0, None))",
+                          "button_interaction_failed"
+                        ],
+                        "depth": 5,
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "control_type": "Group",
+                    "name": "Display controls",
+                    "automation_id": "DisplayControls",
+                    "class_name": "NamedContainerAutomationPeer",
+                    "process_id": 16056,
+                    "runtime_id": [
+                      42,
+                      3279422,
+                      4,
+                      13
+                    ],
+                    "framework_id": "XAML",
+                    "rectangle": {
+                      "left": 64,
+                      "top": 266,
+                      "right": 454,
+                      "bottom": 329
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "actions_performed": [],
+                    "depth": 4,
+                    "children": [
+                      {
+                        "control_type": "Button",
+                        "name": "Percent",
+                        "automation_id": "percentButton",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          33
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 64,
+                          "top": 266,
+                          "right": 160,
+                          "bottom": 329
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Clear entry",
+                        "automation_id": "clearEntryButton",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          34
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 161,
+                          "top": 266,
+                          "right": 257,
+                          "bottom": 329
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Clear",
+                        "automation_id": "clearButton",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          35
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 260,
+                          "top": 266,
+                          "right": 356,
+                          "bottom": 329
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Backspace",
+                        "automation_id": "backSpaceButton",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          36
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 358,
+                          "top": 266,
+                          "right": 454,
+                          "bottom": 329
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "control_type": "Group",
+                    "name": "Standard functions",
+                    "automation_id": "StandardFunctions",
+                    "class_name": "NamedContainerAutomationPeer",
+                    "process_id": 16056,
+                    "runtime_id": [
+                      42,
+                      3279422,
+                      4,
+                      14
+                    ],
+                    "framework_id": "XAML",
+                    "rectangle": {
+                      "left": 64,
+                      "top": 332,
+                      "right": 356,
+                      "bottom": 395
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "actions_performed": [],
+                    "depth": 4,
+                    "children": [
+                      {
+                        "control_type": "Button",
+                        "name": "Reciprocal",
+                        "automation_id": "invertButton",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          41
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 64,
+                          "top": 332,
+                          "right": 160,
+                          "bottom": 395
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Square",
+                        "automation_id": "xpower2Button",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          42
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 161,
+                          "top": 332,
+                          "right": 257,
+                          "bottom": 395
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Square root",
+                        "automation_id": "squareRootButton",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          43
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 260,
+                          "top": 332,
+                          "right": 356,
+                          "bottom": 395
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "control_type": "Group",
+                    "name": "Standard operators",
+                    "automation_id": "StandardOperators",
+                    "class_name": "NamedContainerAutomationPeer",
+                    "process_id": 16056,
+                    "runtime_id": [
+                      42,
+                      3279422,
+                      4,
+                      15
+                    ],
+                    "framework_id": "XAML",
+                    "rectangle": {
+                      "left": 358,
+                      "top": 332,
+                      "right": 454,
+                      "bottom": 660
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "actions_performed": [],
+                    "depth": 4,
+                    "children": [
+                      {
+                        "control_type": "Button",
+                        "name": "Divide by",
+                        "automation_id": "divideButton",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          47
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 358,
+                          "top": 332,
+                          "right": 454,
+                          "bottom": 395
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Multiply by",
+                        "automation_id": "multiplyButton",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          48
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 358,
+                          "top": 399,
+                          "right": 454,
+                          "bottom": 462
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Minus",
+                        "automation_id": "minusButton",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          49
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 358,
+                          "top": 464,
+                          "right": 454,
+                          "bottom": 527
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Plus",
+                        "automation_id": "plusButton",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          50
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 358,
+                          "top": 530,
+                          "right": 454,
+                          "bottom": 593
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Equals",
+                        "automation_id": "equalButton",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          51
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 358,
+                          "top": 596,
+                          "right": 454,
+                          "bottom": 660
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "control_type": "Group",
+                    "name": "Number pad",
+                    "automation_id": "NumberPad",
+                    "class_name": "NamedContainerAutomationPeer",
+                    "process_id": 16056,
+                    "runtime_id": [
+                      42,
+                      3279422,
+                      4,
+                      16
+                    ],
+                    "framework_id": "XAML",
+                    "rectangle": {
+                      "left": 64,
+                      "top": 398,
+                      "right": 356,
+                      "bottom": 660
+                    },
+                    "is_enabled": false,
+                    "is_visible": true,
+                    "handle": null,
+                    "actions_performed": [],
+                    "depth": 4,
+                    "children": [
+                      {
+                        "control_type": "Button",
+                        "name": "Zero",
+                        "automation_id": "num0Button",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          57
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 161,
+                          "top": 597,
+                          "right": 257,
+                          "bottom": 660
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "One",
+                        "automation_id": "num1Button",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          58
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 64,
+                          "top": 530,
+                          "right": 160,
+                          "bottom": 594
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Two",
+                        "automation_id": "num2Button",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          59
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 161,
+                          "top": 530,
+                          "right": 257,
+                          "bottom": 594
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Three",
+                        "automation_id": "num3Button",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          60
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 260,
+                          "top": 530,
+                          "right": 356,
+                          "bottom": 594
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Four",
+                        "automation_id": "num4Button",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          61
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 64,
+                          "top": 465,
+                          "right": 160,
+                          "bottom": 528
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Five",
+                        "automation_id": "num5Button",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          62
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 161,
+                          "top": 465,
+                          "right": 257,
+                          "bottom": 528
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Six",
+                        "automation_id": "num6Button",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          63
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 260,
+                          "top": 465,
+                          "right": 356,
+                          "bottom": 528
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Seven",
+                        "automation_id": "num7Button",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          64
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 64,
+                          "top": 398,
+                          "right": 160,
+                          "bottom": 461
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Eight",
+                        "automation_id": "num8Button",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          65
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 161,
+                          "top": 398,
+                          "right": 257,
+                          "bottom": 461
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Nine",
+                        "automation_id": "num9Button",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          66
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 260,
+                          "top": 398,
+                          "right": 356,
+                          "bottom": 461
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      },
+                      {
+                        "control_type": "Button",
+                        "name": "Decimal separator",
+                        "automation_id": "decimalSeparatorButton",
+                        "class_name": "Button",
+                        "process_id": 16056,
+                        "runtime_id": [
+                          42,
+                          3279422,
+                          4,
+                          67
+                        ],
+                        "framework_id": "XAML",
+                        "rectangle": {
+                          "left": 260,
+                          "top": 597,
+                          "right": 356,
+                          "bottom": 660
+                        },
+                        "is_enabled": false,
+                        "is_visible": true,
+                        "handle": null,
+                        "actions_performed": [
+                          "button_skipped_not_safe"
+                        ],
+                        "depth": 5,
+                        "ui_change_detected": {
+                          "children_before": 0,
+                          "children_after": 0,
+                          "new_elements_revealed": 0,
+                          "ui_changed": false
+                        },
+                        "children": []
+                      }
+                    ]
+                  },
+                  {
+                    "control_type": "Button",
+                    "name": "Positive negative",
+                    "automation_id": "negateButton",
+                    "class_name": "Button",
+                    "process_id": 16056,
+                    "runtime_id": [
+                      42,
+                      3279422,
+                      4,
+                      17
+                    ],
+                    "framework_id": "XAML",
+                    "rectangle": {
+                      "left": 64,
+                      "top": 598,
+                      "right": 160,
+                      "bottom": 661
+                    },
+                    "is_enabled": false,
+                    "is_visible": true,
+                    "handle": null,
+                    "actions_performed": [
+                      "button_skipped_not_safe"
+                    ],
+                    "depth": 4,
+                    "ui_change_detected": {
+                      "children_before": 0,
+                      "children_after": 0,
+                      "new_elements_revealed": 0,
+                      "ui_changed": false
+                    },
+                    "children": []
+                  }
+                ]
+              },
+              {
+                "control_type": "Text",
+                "name": "Standard Calculator mode",
+                "automation_id": "Header",
+                "class_name": "TextBlock",
+                "process_id": 16056,
+                "runtime_id": [
+                  42,
+                  3279422,
+                  4,
+                  6
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 119,
+                  "top": 52,
+                  "right": 222,
+                  "bottom": 86
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [],
+                "depth": 3,
+                "children": []
+              },
+              {
+                "control_type": "Button",
+                "name": "Keep on top",
+                "automation_id": "NormalAlwaysOnTopButton",
+                "class_name": "Button",
+                "process_id": 16056,
+                "runtime_id": [
+                  42,
+                  3279422,
+                  4,
+                  7
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 234,
+                  "top": 51,
+                  "right": 274,
+                  "bottom": 91
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "actions_performed": [
+                  "button_skipped_not_safe"
+                ],
+                "depth": 3,
+                "ui_change_detected": {
+                  "children_before": 0,
+                  "children_after": 0,
+                  "new_elements_revealed": 0,
+                  "ui_changed": false
+                },
+                "children": []
+              },
+              {
+                "control_type": "Button",
+                "name": "Close",
+                "automation_id": "LightDismiss",
+                "class_name": "SplitViewLightDismiss",
+                "process_id": 16056,
+                "runtime_id": [
+                  42,
+                  3279422,
+                  4,
+                  83
+                ],
+                "framework_id": "XAML",
+                "rectangle": {
+                  "left": 0,
+                  "top": 0,
+                  "right": 0,
+                  "bottom": 0
+                },
+                "is_enabled": true,
+                "is_visible": false,
+                "handle": null,
+                "actions_performed": [
+                  "button_skipped_not_safe"
+                ],
+                "depth": 3,
+                "ui_change_detected": {
+                  "children_before": 0,
+                  "children_after": 0,
+                  "new_elements_revealed": 0,
+                  "ui_changed": false
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "control_type": "Pane",
+        "name": "",
+        "automation_id": "",
+        "class_name": "ApplicationFrameInputSinkWindow",
+        "process_id": 24024,
+        "runtime_id": [
+          42,
+          331114
+        ],
+        "framework_id": "Win32",
+        "rectangle": {
+          "left": 59,
+          "top": 41,
+          "right": 459,
+          "bottom": 666
+        },
+        "is_enabled": true,
+        "is_visible": true,
+        "handle": 331114,
+        "actions_performed": [],
+        "depth": 1,
+        "children": []
+      }
+    ]
+  },
+  "statistics": {
+    "total_interactions_performed": 32,
+    "exploration_complete": true
+  }
+}

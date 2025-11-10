@@ -1,0 +1,14 @@
+{
+  "identifier": "Notion",
+  "timestamp": "20251110-122411",
+  "exploration_type": "deep_recursive_failed",
+  "error": "Connection failed: Could not connect to application: Notion",
+  "statistics": {
+    "total_interactions": 0,
+    "elements_visited": 0
+  },
+  "exploration_log": [
+    "[12:23:56] Starting deep exploration of: Notion",
+    "[12:24:11] Exploration failed: Connection failed: Could not connect to application: Notion"
+  ]
+}

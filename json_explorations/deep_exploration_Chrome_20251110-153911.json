@@ -1,0 +1,246 @@
+{
+  "identifier": "Chrome",
+  "timestamp": "20251110-153911",
+  "exploration_type": "deep_recursive",
+  "configuration": {
+    "max_depth": 40,
+    "max_interactions": 5000,
+    "delay": 0.2,
+    "timeout": 120
+  },
+  "statistics": {
+    "total_interactions": 1,
+    "elements_visited": 8,
+    "exploration_duration": 17.38,
+    "elements_per_second": 0.46,
+    "interactions_per_minute": 3.45
+  },
+  "exploration_log": [
+    "[15:38:54] Starting deep exploration of: Chrome",
+    "[15:39:07] ✓ Connected to application",
+    "[15:39:07] Starting recursive exploration...",
+    "[15:39:07] Exploring Window 'Claude - Google Chrome' at depth 0",
+    "[15:39:07] Exploring Pane '' at depth 1",
+    "[15:39:07] Exploring Pane 'Claude - Google Chrome' at depth 1",
+    "[15:39:07] Exploring Pane '' at depth 2",
+    "[15:39:07] Exploring Pane '' at depth 3",
+    "[15:39:07] Exploring Pane '' at depth 4",
+    "[15:39:07] Exploring Button 'Minimise' at depth 5",
+    "[15:39:07] Interacting with Button: 'Minimise'",
+    "[15:39:07] ✓ Clicked Button: 'Minimise'",
+    "[15:39:09] 🔍 Exploring opened Pane: '<bound method BaseWrapper.window_text of <uiawrapper.UIAWrapper - '', Pane, -4796755012888996569>>'",
+    "[15:39:09] Exploring Pane '' at depth 0",
+    "[15:39:09] ✅ Finished exploring Pane: '<bound method BaseWrapper.window_text of <uiawrapper.UIAWrapper - '', Pane, -4796755012888996569>>'",
+    "[15:39:11] No major navigation elements found to explore",
+    "[15:39:11] 🔍 Final check for any new windows opened during exploration"
+  ],
+  "root": {
+    "control_type": "Window",
+    "name": "Claude - Google Chrome",
+    "automation_id": "",
+    "class_name": "Chrome_WidgetWin_1",
+    "process_id": 17320,
+    "runtime_id": [
+      42,
+      1510254
+    ],
+    "framework_id": "Win32",
+    "rectangle": {
+      "left": 463,
+      "top": 19,
+      "right": 1778,
+      "bottom": 1019
+    },
+    "is_enabled": true,
+    "is_visible": true,
+    "handle": 1510254,
+    "interactions_performed": [],
+    "children_revealed": 0,
+    "depth": 0,
+    "exploration_signature": "Window|Claude - Google Chrome||Chrome_WidgetWin_1|(42, 1510254)",
+    "children": [
+      {
+        "control_type": "Pane",
+        "name": "",
+        "automation_id": "",
+        "class_name": "Intermediate D3D Window",
+        "process_id": 24244,
+        "runtime_id": [
+          42,
+          723764
+        ],
+        "framework_id": "Win32",
+        "rectangle": {
+          "left": 472,
+          "top": 19,
+          "right": 1769,
+          "bottom": 1010
+        },
+        "is_enabled": false,
+        "is_visible": true,
+        "handle": 723764,
+        "interactions_performed": [],
+        "children_revealed": 0,
+        "depth": 1,
+        "exploration_signature": "Pane|||Intermediate D3D Window|(42, 723764)",
+        "children": []
+      },
+      {
+        "control_type": "Pane",
+        "name": "Claude - Google Chrome",
+        "automation_id": "",
+        "class_name": "BrowserRootView",
+        "process_id": 17320,
+        "runtime_id": [
+          42,
+          1510254,
+          4,
+          0,
+          0,
+          73
+        ],
+        "framework_id": "Chrome",
+        "rectangle": {
+          "left": 471,
+          "top": 18,
+          "right": 1769,
+          "bottom": 1010
+        },
+        "is_enabled": true,
+        "is_visible": true,
+        "handle": null,
+        "interactions_performed": [],
+        "children_revealed": 0,
+        "depth": 1,
+        "exploration_signature": "Pane|Claude - Google Chrome||BrowserRootView|(42, 1510254, 4, 0, 0, 73)",
+        "children": [
+          {
+            "control_type": "Pane",
+            "name": "",
+            "automation_id": "",
+            "class_name": "NonClientView",
+            "process_id": 17320,
+            "runtime_id": [
+              42,
+              1510254,
+              4,
+              0,
+              0,
+              75
+            ],
+            "framework_id": "Chrome",
+            "rectangle": {
+              "left": 471,
+              "top": 18,
+              "right": 1769,
+              "bottom": 1010
+            },
+            "is_enabled": true,
+            "is_visible": true,
+            "handle": null,
+            "interactions_performed": [],
+            "children_revealed": 0,
+            "depth": 2,
+            "exploration_signature": "Pane|||NonClientView|(42, 1510254, 4, 0, 0, 75)",
+            "children": [
+              {
+                "control_type": "Pane",
+                "name": "",
+                "automation_id": "",
+                "class_name": "BrowserFrameViewWin",
+                "process_id": 17320,
+                "runtime_id": [
+                  42,
+                  1510254,
+                  4,
+                  0,
+                  0,
+                  76
+                ],
+                "framework_id": "Chrome",
+                "rectangle": {
+                  "left": 471,
+                  "top": 18,
+                  "right": 1769,
+                  "bottom": 1010
+                },
+                "is_enabled": true,
+                "is_visible": true,
+                "handle": null,
+                "interactions_performed": [],
+                "children_revealed": 0,
+                "depth": 3,
+                "exploration_signature": "Pane|||BrowserFrameViewWin|(42, 1510254, 4, 0, 0, 76)",
+                "children": [
+                  {
+                    "control_type": "Pane",
+                    "name": "",
+                    "automation_id": "",
+                    "class_name": "BrowserCaptionButtonContainer",
+                    "process_id": 17320,
+                    "runtime_id": [
+                      42,
+                      1510254,
+                      4,
+                      0,
+                      0,
+                      79
+                    ],
+                    "framework_id": "Chrome",
+                    "rectangle": {
+                      "left": 1597,
+                      "top": 20,
+                      "right": 1769,
+                      "bottom": 69
+                    },
+                    "is_enabled": true,
+                    "is_visible": true,
+                    "handle": null,
+                    "interactions_performed": [],
+                    "children_revealed": 0,
+                    "depth": 4,
+                    "exploration_signature": "Pane|||BrowserCaptionButtonContainer|(42, 1510254, 4, 0, 0, 79)",
+                    "children": [
+                      {
+                        "control_type": "Button",
+                        "name": "Minimise",
+                        "automation_id": "view_1",
+                        "class_name": "WindowsCaptionButton",
+                        "process_id": 17320,
+                        "runtime_id": [
+                          42,
+                          1510254,
+                          4,
+                          0,
+                          0,
+                          77
+                        ],
+                        "framework_id": "Chrome",
+                        "rectangle": {
+                          "left": 1597,
+                          "top": 20,
+                          "right": 1654,
+                          "bottom": 69
+                        },
+                        "is_enabled": true,
+                        "is_visible": true,
+                        "handle": null,
+                        "interactions_performed": [
+                          "expanded/activated"
+                        ],
+                        "children_revealed": 0,
+                        "depth": 5,
+                        "exploration_signature": "Button|Minimise|view_1|WindowsCaptionButton|(42, 1510254, 4, 0, 0, 77)",
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
